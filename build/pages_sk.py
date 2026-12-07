@@ -42,7 +42,6 @@ LOGOS = """
   <p class="logo-strip-heading">Značky, s ktorými som pracoval</p>
   <div class="marquee-viewport">
     <div class="marquee-track">
-      <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/mikramt.png" alt="Mikramt.sk"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/inthecity.png" alt="InTheCity"></span>
       <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/speem.webp" alt="Speem"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/kinetra.png" alt="Kinetra"></span>
@@ -52,7 +51,6 @@ LOGOS = """
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/energymonitor.png" alt="EnergyMonitor.tech"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/servisprofi.png" alt="ServisProfi.sk"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/solarprofi.png" alt="SolarProfi.sk"></span>
-      <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/mikramt.png" alt="Mikramt.sk"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/inthecity.png" alt="InTheCity"></span>
       <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/speem.webp" alt="Speem"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/kinetra.png" alt="Kinetra"></span>
@@ -62,7 +60,6 @@ LOGOS = """
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/energymonitor.png" alt="EnergyMonitor.tech"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/servisprofi.png" alt="ServisProfi.sk"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/solarprofi.png" alt="SolarProfi.sk"></span>
-      <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/mikramt.png" alt="Mikramt.sk"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/inthecity.png" alt="InTheCity"></span>
       <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/speem.webp" alt="Speem"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/kinetra.png" alt="Kinetra"></span>
@@ -267,57 +264,6 @@ def home() -> tuple[str, str]:
         <p style="margin-top:8px; max-width:520px;">Retainery 220 EUR, 290 EUR a 350 EUR. Každý balík zahŕňa SEO viditeľnosť, GEO viditeľnosť v ChatGPT a merania citácií a klikov v Google AI a v ChatGPT.</p>
       </div>
       <a href="/sk/cennik/" class="btn btn-primary btn-lg">Pozrieť celý cenník</a>
-    </div>
-  </div>
-</section>
-
-<!-- CASE STUDY -->
-<section class="section section-alt">
-  <div class="container">
-    <div class="section-head">
-      <span class="section-label">Prípadová štúdia</span>
-      <h2>Villa Paris: značka, web a lokálne SEO od nuly</h2>
-      <p class="section-subheading">Prémiové ubytovanie v Piešťanoch s jedným cieľom: viac priamych rezervácií bez provízií portálov.</p>
-    </div>
-    <div class="grid-2">
-      <div class="project-card card-hover">
-        <div class="project-card-body">
-          <h3>E-shop so školskými pomôckami (klient)</h3>
-          <p>Vlastný e-shop s API integráciou na účtovný systém pre regionálneho dodávateľa. Za 9 mesiacov som vygeneroval online tržby pripísané kanálom e-mail a organické vyhľadávanie Google. Súčasťou je e-mail marketing, lokálne SEO a optimalizácia pre AI vyhľadávače, tak, aby značku odporúčali ChatGPT aj Google AI Overviews.</p>
-          <div class="case-result">
-            <div><strong>2 492,75 EUR</strong><span>tržby za 9 mesiacov</span></div>
-            <div><strong>15</strong><span>objednávok z e-mailu a organického vyhľadávania</span></div>
-            <div><strong>722 EUR</strong><span>najväčšia objednávka</span></div>
-          </div>
-          <div class="project-tags">
-            <span class="project-tag tag-cerulean">E-shop SEO</span>
-            <span class="project-tag tag-violet-light">Email marketing</span>
-            <span class="project-tag tag-orange">Lokálne SEO + GEO</span>
-          </div>
-          <a href="/sk/kontakt/" class="btn btn-outline">Povedať si viac</a>
-        </div>
-      </div>
-      <div class="project-card card-hover">
-        <div class="project-card-body">
-          <h3>Villa Paris, Piešťany</h3>
-          <p>Rebrand, nový web, hotelový copywriting a lokálne SEO v jednom systéme. Cieľom bolo, aby hosť pochopil hodnotu ubytovania skôr, ako porovná konkurenciu, a rezervoval priamo.</p>
-          <div class="case-result">
-            <div><strong>Rebrand</strong><span>identita + logo</span></div>
-            <div><strong>Web</strong><span>nová štruktúra</span></div>
-            <div><strong>Lokálne SEO</strong><span>Google profil</span></div>
-          </div>
-          <div class="project-tags">
-            <span class="project-tag tag-violet">Branding</span>
-            <span class="project-tag tag-violet-light">Web dizajn</span>
-            <span class="project-tag tag-cerulean">Copywriting</span>
-            <span class="project-tag tag-orange">Lokálne SEO</span>
-          </div>
-          <a href="/sk/villa-paris/" class="btn btn-outline">Čítať celý príbeh</a>
-        </div>
-      </div>
-    </div>
-    <div style="text-align:center; margin-top:32px;">
-      <a href="/sk/vysledky/" class="btn btn-outline">Všetky výsledky</a>
     </div>
   </div>
 </section>
@@ -789,9 +735,7 @@ def eshop_seo() -> tuple[str, str]:
          "úpravy šablóny, ak máte verziu PRO."),
         ("Koľko objednávok z toho bude?",
          "Reálne čísla vám poviem po audite, na základe vašich kľúčových slov a ich objemu dopytov. "
-         "Nikdy nepoviem číslo, ktoré nedokážem podložiť dátami. Mikramt.sk, malý e-shop, po 9 "
-         "mesiacoch SEO práce: 15 objednávok z organického a e-mailového kanála, 2492,75 EUR tržieb, "
-         "najväčšia objednávka 722 EUR. Vaše čísla závisia od vašej branže, ceny a konkurencie."),
+         "Nikdy nepoviem číslo, ktoré nedokážem podložiť dátami. Vaše čísla závisia od vašej branže, ceny a konkurencie."),
         ("Musím robiť aj linkbuilding?",
          "Pre konkurenčné kategórie (móda, elektronika, kozmetika) áno, bez autority je odozva "
          "pomalá a pozície prídu až za rok. Pre špecifické výrobky a malú konkurenciu môže "
@@ -900,18 +844,7 @@ def eshop_seo() -> tuple[str, str]:
   </div>
 </section>"""
 
-    proof_block = """
-<section class="section section-alt">
-  <div class="container">
-    <div class="section-head">
-      <span class="section-label">Výsledok z praxe</span>
-      <h2>Mikramt.sk: 2 492,75 EUR tržieb za 9 mesiacov z organického a e-mailu</h2>
-    </div>
-    <div class="case-result proof-band"><div><strong style="color:#6A3FC4;">2 492,75 EUR</strong><span>tržby za 9 mesiacov</span></div><div><strong style="color:#9B6FD9;">15</strong><span>objednávok z e-mailu a organického vyhľadávania</span></div><div><strong style="color:#1DACD6;">722 EUR</strong><span>najväčšia jednorazová objednávka</span></div></div>
-    <p style="margin-top:16px; max-width:720px; color:var(--text-2);">Regionálny dodávateľ s e-shopom na vlastnej platforme (nie Shoptet), API integráciou na účtovný systém a e-mail marketingom. Práca: texty kategórií, ktoré dovtedy nemali žiadny obsah, oprava technických chýb v štruktúrovaných dátach, integrácia Google Merchant Center, a nastavenie e-mailových sekvencií. Objednávky chodia z dvoch kanálov: organický Google a e-mail. Súčasťou je aj lokálne SEO a optimalizácia pre AI vyhľadávače.</p>
-    <p style="margin-top:4px; font-size:0.8rem; color:var(--text-muted);">Zdroj: objednávky pripísané kanálom e-mail a organický Google, 9 mesiacov spolupráce</p>
-  </div>
-</section>"""
+    proof_block = ""
 
     body = f"""
 {page_hero(label, h1, intro, [("Domov", "/"), ("Služby", "/sk/sluzby/"), ("SEO pre e-shopy", None)])}

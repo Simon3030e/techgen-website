@@ -88,7 +88,6 @@ EN_LOGOS = """
   <p class="logo-strip-heading">Brands I have worked with</p>
   <div class="marquee-viewport">
     <div class="marquee-track">
-      <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/mikramt.png" alt="Mikramt.sk"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/inthecity.png" alt="InTheCity"></span>
       <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/speem.webp" alt="Speem"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/kinetra.png" alt="Kinetra"></span>
@@ -98,7 +97,6 @@ EN_LOGOS = """
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/energymonitor.png" alt="EnergyMonitor.tech"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/servisprofi.png" alt="ServisProfi.sk"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/solarprofi.png" alt="SolarProfi.sk"></span>
-      <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/mikramt.png" alt="Mikramt.sk"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/inthecity.png" alt="InTheCity"></span>
       <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/speem.webp" alt="Speem"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/kinetra.png" alt="Kinetra"></span>
@@ -108,7 +106,6 @@ EN_LOGOS = """
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/energymonitor.png" alt="EnergyMonitor.tech"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/servisprofi.png" alt="ServisProfi.sk"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/solarprofi.png" alt="SolarProfi.sk"></span>
-      <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/mikramt.png" alt="Mikramt.sk"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/inthecity.png" alt="InTheCity"></span>
       <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/speem.webp" alt="Speem"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/kinetra.png" alt="Kinetra"></span>
@@ -284,56 +281,6 @@ def en_home() -> tuple[str, str]:
   </div>
 </section>
 
-<section class="section section-alt">
-  <div class="container">
-    <div class="section-head">
-      <span class="section-label">Case study</span>
-      <h2>Villa Paris: brand, website and local SEO from scratch</h2>
-      <p class="section-subheading">Premium accommodation in Piestany with one goal: more direct bookings without portal commissions.</p>
-    </div>
-    <div class="grid-2">
-      <div class="project-card card-hover">
-        <div class="project-card-body">
-          <h3>School supplies e-shop (client)</h3>
-          <p>A custom e-shop with an API integration to the accounting system for a regional supplier. Over 9 months I generated online revenue credited to the e-mail and organic Google channels. The scope includes e-mail marketing, local SEO and AI search optimization, so ChatGPT and Google AI Overviews recommend the brand.</p>
-          <div class="case-result">
-            <div><strong>2,492.75 EUR</strong><span>revenue over 9 months</span></div>
-            <div><strong>15</strong><span>orders from e-mail and organic search</span></div>
-            <div><strong>722 EUR</strong><span>largest order</span></div>
-          </div>
-          <div class="project-tags">
-            <span class="project-tag tag-cerulean">E-commerce SEO</span>
-            <span class="project-tag tag-violet-light">E-mail marketing</span>
-            <span class="project-tag tag-orange">Local SEO + GEO</span>
-          </div>
-          <a href="/en/contact/" class="btn btn-outline">Ask me about it</a>
-        </div>
-      </div>
-      <div class="project-card card-hover">
-        <div class="project-card-body">
-          <h3>Villa Paris, Piestany</h3>
-          <p>Rebrand, new website, hospitality copywriting and local SEO in one system. The goal: a guest understands the value of the stay before comparing competitors and books directly.</p>
-          <div class="case-result">
-            <div><strong>Rebrand</strong><span>identity + logo</span></div>
-            <div><strong>Website</strong><span>new structure</span></div>
-            <div><strong>Local SEO</strong><span>Google profile</span></div>
-          </div>
-          <div class="project-tags">
-            <span class="project-tag tag-violet">Branding</span>
-            <span class="project-tag tag-violet-light">Web design</span>
-            <span class="project-tag tag-cerulean">Copywriting</span>
-            <span class="project-tag tag-orange">Local SEO</span>
-          </div>
-          <a href="/en/villa-paris/" class="btn btn-outline">Read the full story</a>
-        </div>
-      </div>
-    </div>
-    <div style="text-align:center; margin-top:32px;">
-      <a href="/en/portfolio/" class="btn btn-outline">All results</a>
-    </div>
-  </div>
-</section>
-
 <section class="section">
   <div class="container">
     <div class="section-head"><span class="section-label">FAQ</span><h2>Most asked questions</h2></div>
@@ -432,7 +379,7 @@ def en_services() -> tuple[str, str]:
       <tr><td><strong>Product schema JSON-LD</strong></td><td>Automatic, attributes missing</td><td>Via Yoast or RankMath</td><td>Must code JSON-LD</td></tr>
       <tr><td><strong>Merchant Center feed</strong></td><td>Auto-feed via add-on</td><td>WC Product Feed plugin</td><td>Custom feed generator</td></tr>
     </table>
-    <p style="margin-top:16px; max-width:720px; color:var(--text-2);">Real result: Mikramt.sk, a small e-shop on a custom platform, after 9 months of SEO work: 15 orders from organic and email channels, 2492.75 EUR revenue, largest single order 722 EUR. Work included category texts (previously empty), structured data fixes, Google Merchant Center integration, and email sequences. Most e-shops need 6 to 18 months to see full organic potential, depending on competition and existing authority.</p>
+    <p style="margin-top:16px; max-width:720px; color:var(--text-2);">Most e-shops need 6 to 18 months to see full organic potential, depending on competition and existing authority.</p>
   </div>
 </section>"""
 
@@ -920,13 +867,6 @@ def en_portfolio() -> tuple[str, str]:
             caption="E-shop with energy monitoring products. Orders came in even before the one-time project was finished: the site gets orders from organic search while the rework is still running. Average position 10.0, CTR 6.2 %. After the new version launches, we expect multiplied growth.",
             source="Google Search Console, January to September 2026",
             partner="flamia", market="en"),
-        result_block(
-            title="Villa Paris, Piestany (SK)", period="rebrand + web + local SEO",
-            nums=[],
-            chart="",
-            caption="Premium accommodation. Rebrand, new website, hospitality copywriting and local SEO in one system. Brand and website delivered in cooperation with Flamia Studio. Goal: more direct bookings without portal commissions.",
-            source="project story at /en/villa-paris/",
-            partner="flamia", market="en"),
     ])
     body = f"""
 {page_hero("Portfolio", "How I helped clients grow in Google and AI search",
@@ -944,7 +884,7 @@ def en_portfolio() -> tuple[str, str]:
       <h2>What continuing cooperation says</h2>
       <p class="section-subheading">The best testimonial is the fact that clients stay. I provide client contacts on request and quote them only with their consent.</p>
     </div>
-    <div class="grid-3">
+    <div class="grid-2">
       <div class="benefit-card card-hover">
         <span class="benefit-icon">{gicon("grow", "#9B6FD9", 26)}</span>
         <h3>E-shop: cooperation continues</h3>
@@ -954,11 +894,6 @@ def en_portfolio() -> tuple[str, str]:
         <span class="benefit-icon">{gicon("ai", "#6A3FC4", 26)}</span>
         <h3>Electrical service: monthly cooperation runs</h3>
         <p>991 clicks and 96 citations in AI answers in the last 28 days. The report comes out every month with numbers.</p>
-      </div>
-      <div class="benefit-card card-hover">
-        <span class="benefit-icon">{gicon("pin", "#F75940", 26)}</span>
-        <h3>Villa Paris: project runs with Flamia Studio</h3>
-        <p>Rebrand, website and local SEO in one system. We do the brand and website together with Flamia Studio.</p>
       </div>
     </div>
   </div>
@@ -976,63 +911,6 @@ def en_portfolio() -> tuple[str, str]:
 
 
 ALL = [en_home(), en_services(), en_pricing(), en_about(), en_contact(), en_faq(), en_portfolio()]
-
-
-def en_villa_paris() -> tuple[str, str]:
-    body = f"""
-{page_hero("Case study · Branding &amp; Web", "Villa Paris: a brand and website built from scratch",
-           "Premium accommodation in Piestany had a great product but no brand. We solved it with identity, website, hospitality copywriting and local SEO as one system.",
-           [("Home", "/en/"), ("Portfolio", "/en/portfolio/"), ("Villa Paris", None)])}
-
-<div class="partner-band" style="justify-content:center; padding:0 20px;">
-  <span class="project-tag tag-violet"><a href="https://flamia.studio" target="_blank" rel="noopener noreferrer" style="color:inherit;">In cooperation with Flamia Studio</a></span>
-  <span class="project-tag tag-violet-light">Web design and development: Flamia Studio</span>
-  <span class="project-tag tag-cerulean">SEO, copywriting and local SEO: Nokto Studio</span>
-</div>
-<section class="section">
-  <div class="container">
-    <div class="grid-2" style="align-items:start;">
-      <div class="prose">
-        <span class="section-label">Problem</span>
-        <h2 style="margin-top:8px;">Great location. Zero presentation.</h2>
-        <p>Villa Paris offers real value: a peaceful setting in Piestany, proximity to the spa center and ADELI Medical Center, comfortable rooms, and a family atmosphere. But the visual identity and digital presence communicated none of it.</p>
-        <p>Visitors arrived on the website and could not quickly understand what made the property worth booking. The brand looked generic, and the copy did not answer the questions people ask before booking. Reservations were lost before a conversation even started.</p>
-        <h2>Solution: one system, four areas</h2>
-        <h3>Brand identity redesign</h3>
-        <p>A new visual system: logo, color palette, typography. Built to feel warm, premium, and instantly recognizable.</p>
-        <h3>Website rebuild</h3>
-        <p>A reworked structure focused on clarity and booking conversion from the first scroll. Fast loading, a simple path to reservation, with mobile experience as a priority.</p>
-        <h3>Hospitality copywriting</h3>
-        <p>Guest-oriented texts that answer real pre-booking questions: location, comfort, and what to expect on arrival.</p>
-        <h3>Local SEO</h3>
-        <p>Google Business Profile set up properly, local keywords for Piestany and spa stays, so guests searching for exactly this kind of accommodation find Villa Paris.</p>
-      </div>
-      <div class="card">
-        <span class="section-label">Project scope</span>
-        <ul class="deliv-list">
-          <li><span class="check">✓</span><span>Brand redesign: logo, colors, and typography.</span></li>
-          <li><span class="check">✓</span><span>New website: structure, design, speed.</span></li>
-          <li><span class="check">✓</span><span>Guest-oriented hospitality copywriting.</span></li>
-          <li><span class="check">✓</span><span>Local SEO: Google Business Profile, local queries.</span></li>
-          <li><span class="check">✓</span><span>Measurement: bookings and their sources.</span></li>
-        </ul>
-        <div style="margin-top:22px;">
-          <a href="/en/contact/?audit=1" class="btn btn-primary">Free website audit</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="section section-alt">
-  <div class="container">
-    {cta_band("Want a brand and website that sell?", "Free audit and 30 minutes of time. I reply personally within 24 hours.", "en")}
-  </div>
-</section>
-"""
-    html = base(market="en", path="villa-paris/", title="Villa Paris Piestany: rebrand, web and local SEO | Nokto Studio",
-                desc="Case study: how Nokto Studio built Villa Paris from the ground up. Brand identity, new website, hospitality copywriting, and local SEO for premium accommodation in Piestany.",
-                canonical=BASE + "/en/villa-paris/", body=body, prefix="../..", extra_head=ORG_SCHEMA)
-    return ("en/villa-paris/index.html", html)
 
 
 def en_privacy() -> tuple[str, str]:
@@ -1092,4 +970,4 @@ def en_terms() -> tuple[str, str]:
     return ("en/terms/index.html", html)
 
 
-ALL = ALL + [en_villa_paris(), en_privacy(), en_terms()]
+ALL = ALL + [en_privacy(), en_terms()]

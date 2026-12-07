@@ -51,7 +51,6 @@ add(sk.cennik())
 add(sk2.jak_pracujeme())
 add(sk2.vysledky())
 add(sk2.vysledky_redirect())
-add(sk2.villa_paris())
 add(sk2.faq())
 add(sk2.o_nas())
 add(sk2.kontakt())
@@ -105,7 +104,6 @@ add(en.en_faq())
 add(en2.en_blog())
 add(en2.blog_post_ecommerce())
 add(en2.blog_post_audit())
-add(en.en_villa_paris())
 add(en.en_privacy())
 add(en.en_terms())
 
@@ -136,7 +134,6 @@ SK_ENTRIES = [
     ("sluzby/linkbuilding/",              "0.7"),
     ("jak-pracujeme/",      "0.8"),
     ("vysledky/",           "0.7"),
-    ("villa-paris/",        "0.6"),
     ("faq/",                "0.6"),
     ("o-nas/",              "0.6"),
     ("kontakt/",            "0.6"),
@@ -179,7 +176,6 @@ EN_ENTRIES = [
     ("blog/",        "0.5"),
     ("blog/ecommerce-seo/", "0.5"),
     ("blog/seo-audit-guide/", "0.5"),
-    ("villa-paris/", "0.6"),
     ("privacy/",     "0.2"),
     ("terms/",       "0.2"),
 ]

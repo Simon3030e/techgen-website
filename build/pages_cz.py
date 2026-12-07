@@ -38,7 +38,6 @@ CZ_LOGOS = """
   <p class="logo-strip-heading">Značky, se kterými jsem pracoval</p>
   <div class="marquee-viewport">
     <div class="marquee-track">
-      <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/mikramt.png" alt="Mikramt.sk"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/inthecity.png" alt="InTheCity"></span>
       <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/speem.webp" alt="Speem"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/kinetra.png" alt="Kinetra"></span>
@@ -48,7 +47,6 @@ CZ_LOGOS = """
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/energymonitor.png" alt="EnergyMonitor.tech"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/servisprofi.png" alt="ServisProfi.cz"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/solarprofi.png" alt="SolarProfi.cz"></span>
-      <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/mikramt.png" alt="Mikramt.sk"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/inthecity.png" alt="InTheCity"></span>
       <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/speem.webp" alt="Speem"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/kinetra.png" alt="Kinetra"></span>
@@ -58,7 +56,6 @@ CZ_LOGOS = """
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/energymonitor.png" alt="EnergyMonitor.tech"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/servisprofi.png" alt="ServisProfi.cz"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/solarprofi.png" alt="SolarProfi.cz"></span>
-      <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/mikramt.png" alt="Mikramt.sk"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/inthecity.png" alt="InTheCity"></span>
       <span class="logo-badge"><img loading="lazy" class="logo-inv" src="/assets/img/logos/speem.webp" alt="Speem"></span>
       <span class="logo-badge"><img loading="lazy" src="/assets/img/logos/kinetra.png" alt="Kinetra"></span>
@@ -272,57 +269,6 @@ def cz_home() -> tuple[str, str]:
   </div>
 </section>
 
-
-<!-- CASE STUDY -->
-<section class="section section-alt">
-  <div class="container">
-    <div class="section-head">
-      <span class="section-label">Případová studie</span>
-      <h2>Villa Paris: značka, web a lokální SEO od nuly</h2>
-      <p class="section-subheading">Prémiové ubytování v Piešťanech s jediným cílem: více přímých rezervací bez provizí portálů.</p>
-    </div>
-    <div class="grid-2">
-      <div class="project-card card-hover">
-        <div class="project-card-body">
-          <h3>E-shop se školními pomůckami (klient)</h3>
-          <p>Vlastní e-shop s API integrací na účetní systém pro regionálního dodavatele. Za 9 měsíců jsem vygeneroval online tržby připsané kanálům e-mail a organické vyhledávání Google. Součástí je e-mail marketing, lokální SEO a optimalizace pro AI vyhledávače, tak aby značku doporučovaly ChatGPT i Google AI Overviews.</p>
-          <div class="case-result">
-            <div><strong>2 492,75 EUR</strong><span>tržby za 9 měsíců</span></div>
-            <div><strong>15</strong><span>objednávek z e-mailu a organického vyhledávání</span></div>
-            <div><strong>722 EUR</strong><span>největší objednávka</span></div>
-          </div>
-          <div class="project-tags">
-            <span class="project-tag tag-cerulean">E-shop SEO</span>
-            <span class="project-tag tag-violet-light">E-mail marketing</span>
-            <span class="project-tag tag-orange">Lokální SEO + GEO</span>
-          </div>
-          <a href="/cz/kontakt/" class="btn btn-outline">Chci vědět víc</a>
-        </div>
-      </div>
-      <div class="project-card card-hover">
-        <div class="project-card-body">
-          <h3>Villa Paris, Piešťany</h3>
-          <p>Rebrand, nový web, hotelový copywriting a lokální SEO v jednom systému. Cílem bylo, aby host pochopil hodnotu ubytování dřív, než porovná konkurenci, a rezervoval přímo.</p>
-          <div class="case-result">
-            <div><strong>Rebrand</strong><span>identita + logo</span></div>
-            <div><strong>Web</strong><span>nová struktura</span></div>
-            <div><strong>Lokální SEO</strong><span>firemní profil</span></div>
-          </div>
-          <div class="project-tags">
-            <span class="project-tag tag-violet">Branding</span>
-            <span class="project-tag tag-violet-light">Web design</span>
-            <span class="project-tag tag-cerulean">Copywriting</span>
-            <span class="project-tag tag-orange">Lokální SEO</span>
-          </div>
-          <a href="/sk/villa-paris/" class="btn btn-outline">Číst celý příběh (SK)</a>
-        </div>
-      </div>
-    </div>
-    <div style="text-align:center; margin-top:32px;">
-      <a href="/cz/vysledky/" class="btn btn-outline">Všechny výsledky</a>
-    </div>
-  </div>
-</section>
 
 <!-- FAQ -->
 <section class="section">
@@ -750,9 +696,7 @@ def cz_eshop_seo() -> tuple[str, str]:
          "šablony, pokud máte verzi PRO."),
         ("Kolik objednávek z toho bude?",
          "Reálná čísla vám řeknu po auditu, na základě vašich klíčových slov a jejich objemu poptávky. "
-         "Nikdy nenabídnu číslo, které nedokážu podpořit daty. Mikramt.sk, menší e-shop, po 9 "
-         "měsících SEO práce: 15 objednávek z organického a e-mailového kanálu, 2492,75 EUR tržeb, "
-         "největší objednávka 722 EUR. Vaše čísla závisí na vašem oboru, ceně a konkurenci."),
+         "Nikdy nenabídnu číslo, které nedokážu podpořit daty. Vaše čísla závisí na vašem oboru, ceně a konkurenci."),
         ("Musím dělat i linkbuilding?",
          "Pro konkurenční kategorie (móda, elektronika, kosmetika) ano, bez autority je odezva "
          "pomalá a pozice přijdou až za rok. Pro specifické výrobky a malou konkurenci může "
@@ -858,18 +802,7 @@ def cz_eshop_seo() -> tuple[str, str]:
   </div>
 </section>"""
 
-    proof_block = """
-<section class="section section-alt">
-  <div class="container">
-    <div class="section-head">
-      <span class="section-label">Výsledek z praxe</span>
-      <h2>Mikramt.sk: 2 492,75 EUR tržeb za 9 měsíců z organického a e-mailu</h2>
-    </div>
-    <div class="case-result proof-band"><div><strong style="color:#6A3FC4;">2 492,75 EUR</strong><span>tržby za 9 měsíců</span></div><div><strong style="color:#9B6FD9;">15</strong><span>objednávek z e-mailu a organického vyhledávání</span></div><div><strong style="color:#1DACD6;">722 EUR</strong><span>největší jednorázová objednávka</span></div></div>
-    <p style="margin-top:16px; max-width:720px; color:var(--text-2);">Regionální dodavatel s e-shopem na vlastní platformě (ne Shoptet), API integrací na účetní systém a e-mail marketingem. Práce: texty kategorií, které dosud neměly žádný obsah, oprava technických chyb ve strukturovaných datech, integrace Google Merchant Center, a nastavení e-mailových sekvencí. Objednávky chodí ze dvou kanálů: organický Google a e-mail. Součástí je i lokální SEO a optimalizace pro AI vyhledávače.</p>
-    <p style="margin-top:4px; font-size:0.8rem; color:var(--text-muted);">Zdroj: objednávky připsané do kanálů e-mail a organický Google, 9 měsíců spolupráce</p>
-  </div>
-</section>"""
+    proof_block = ""
 
     body = f"""
 {page_hero(label, h1, intro, [("Domů", "/cz/"), ("Služby", "/cz/sluzby/"), ("SEO pro e-shopy", None)])}
@@ -1751,13 +1684,6 @@ def cz_vysledky() -> tuple[str, str]:
             caption="E-shop s produkty pro monitorování energie. Zakázky přišly ještě před dokončením one-time projektu: web dostává objednávky z organického vyhledávání i přesto, že rework teprve probíhá. Pozice v průměru 10,0, CTR 6,2 %. Po nasazení nové verze očekáváme násobný růst.",
             source="Google Search Console, leden až září 2026",
             partner="flamia", market="cz"),
-        result_block(
-            title="Villa Paris, Piešťany (SK)", period="rebrand + web + lokální SEO",
-            nums=[],
-            chart="",
-            caption="Premium ubytování. Rebrand, nový web, hotelový copywriting a lokální SEO v jednom systému. Značku a web děláme ve spolupráci s Flamia Studio. Cíl: více přímých rezervací bez provizí portálů.",
-            source="příběh projektu na /sk/villa-paris/ (SK)",
-            partner="flamia", market="cz"),
     ])
     body = f"""
 {page_hero("Výsledky", "Ako jsem pomohl zákazníkům růst v Google a AI vyhledávání",
@@ -1780,7 +1706,7 @@ def cz_vysledky() -> tuple[str, str]:
       <h2>Co říká pokračování spoluprací</h2>
       <p class="section-subheading">Nejlepší reference je fakt, že zákazníci zůstávají. Kontakty na klienty poskytnu na žádost, cituji je jen s jejich souhlasem.</p>
     </div>
-    <div class="grid-3">
+    <div class="grid-2">
       <div class="benefit-card card-hover">
         <span class="benefit-icon">{gicon("grow", "#9B6FD9", 26)}</span>
         <h3>E-shop: spolupráce pokračuje</h3>
@@ -1790,11 +1716,6 @@ def cz_vysledky() -> tuple[str, str]:
         <span class="benefit-icon">{gicon("ai", "#6A3FC4", 26)}</span>
         <h3>Elektroservis: měsíční spolupráce běží</h3>
         <p>991 kliků a 96 citací v AI odpovědích za posledních 28 dní. Report vychází každý měsíc s čísly.</p>
-      </div>
-      <div class="benefit-card card-hover">
-        <span class="benefit-icon">{gicon("pin", "#F75940", 26)}</span>
-        <h3>Villa Paris: projekt běží s Flamia Studio</h3>
-        <p>Rebrand, web a lokální SEO v jednom systému. Značku a web děláme ve spolupráci s Flamia Studio.</p>
       </div>
     </div>
   </div>

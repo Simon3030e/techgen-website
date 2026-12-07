@@ -37,7 +37,7 @@ SK_PATHS = {
     "sluzby/seo-pre-ai-vyhladavace/", "sluzby/seo-pre-eshopy/", "sluzby/seo-audit/",
     "sluzby/seo-pre-wordpress/",
     "sluzby/linkbuilding/", "cennik/", "jak-pracujeme/", "vysledky/",
-    "villa-paris/", "faq/", "o-nas/", "kontakt/", "blog/", "privacy/", "terms/",
+    "faq/", "o-nas/", "kontakt/", "blog/", "privacy/", "terms/",
     "blog/seo-pre-eshop/", "blog/seo-audit-co-to-je/",
 }
 CZ_PATHS = {
@@ -50,13 +50,13 @@ CZ_PATHS = {
 }
 EN_PATHS = {
     "", "services/", "pricing/", "about/", "contact/", "faq/", "blog/", "portfolio/",
-    "villa-paris/", "privacy/", "terms/",
+    "privacy/", "terms/",
     "blog/ecommerce-seo/", "blog/seo-audit-guide/",
 }
 LANG_PATHS = {"sk": SK_PATHS, "cz": CZ_PATHS, "en": EN_PATHS}
 
 # SK <-> CZ hreflang pairs. Every SK path here has a 1:1 CZ equivalent.
-# Paths missing from this map (villa-paris/, o-nas/) get self-canonical only.
+# Paths missing from this map (o-nas/) get self-canonical only.
 HREFLANG_PAIR = {
     "": "",
     "cennik/": "cenik/",
@@ -96,7 +96,6 @@ EN_PAIR = {
     "faq/": "faq/",
     "blog/": "blog/",
     "vysledky/": "portfolio/",
-    "villa-paris/": "villa-paris/",
     "privacy/": "privacy/",
     "terms/": "terms/",
     "blog/seo-pre-eshop/": "blog/ecommerce-seo/",

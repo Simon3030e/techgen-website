@@ -159,13 +159,6 @@ def vysledky() -> tuple[str, str]:
             caption="E-shop s produktmi na monitorovanie energie. Zákazky prišli ešte pred dokončením one-time projektu: web dostáva objednávky z organického vyhľadávania aj napriek tomu, že rework sa tek prebieha. Pozícia v priemere 10,0, CTR 6,2 %. Po nasadení novej verzie očakávame násobný rast.",
             source="Google Search Console, január až september 2026",
             partner="flamia", market="sk"),
-        result_block(
-            title="Villa Paris, Piešťany", period="rebrand + web + lokálne SEO",
-            nums=[],
-            chart="",
-            caption="Prémiové ubytovanie. Rebrand, nový web, hotelový copywriting a lokálne SEO v jednom systéme. Značku a web robíme v spolupráci s Flamia Studio. Cieľ: viac priamych rezervácií bez provízií.",
-            source="príbeh projektu na /sk/villa-paris/",
-            partner="flamia", market="sk"),
     ])
     body = f"""
 {page_hero("Výsledky", "Ako som pomohol klientom rásť v Google a AI vyhľadávaní",
@@ -188,7 +181,7 @@ def vysledky() -> tuple[str, str]:
       <h2>Čo hovorí pokračovanie spoluprác</h2>
       <p class="section-subheading">Najlepší testimonial je fakt, že klienti zostávajú. Kontakty na klientov poskytnem na žiadosť, citujem ich len s ich súhlasom.</p>
     </div>
-    <div class="grid-3">
+    <div class="grid-2">
       <div class="benefit-card card-hover">
         <span class="benefit-icon">{gicon("grow", "#9B6FD9", 26)}</span>
         <h3>E-shop: spolupráca pokračuje</h3>
@@ -198,11 +191,6 @@ def vysledky() -> tuple[str, str]:
         <span class="benefit-icon">{gicon("ai", "#6A3FC4", 26)}</span>
         <h3>Elektroservis: mesačná spolupráca beží</h3>
         <p>991 klikov a 96 citácií v AI odpovediach za posledných 28 dní. Report vychádza každý mesiac s číslami.</p>
-      </div>
-      <div class="benefit-card card-hover">
-        <span class="benefit-icon">{gicon("pin", "#F75940", 26)}</span>
-        <h3>Villa Paris: projekt beží s Flamia Studio</h3>
-        <p>Rebrand, web a lokálne SEO v jednom systéme. Značku a web robíme v spolupráci s Flamia Studio.</p>
       </div>
     </div>
   </div>
@@ -255,67 +243,6 @@ def vysledky() -> tuple[str, str]:
                 desc="Reálne výsledky z Google Search Console: 991 klikov a 96 citácií v AI odpovediach pre elektroservis, 893 zobrazení v AI Mode pre e-shop, 203 klikov a zákazky ešte pred dokončením projektu. Čísla z praxe.",
                 canonical=BASE + "/sk/vysledky/", body=body, prefix="../..", extra_head=ORG_SCHEMA)
     return ("sk/vysledky/index.html", html)
-
-
-# ---------------------------------------------------------------- VILLA PARIS (case study)
-
-def villa_paris() -> tuple[str, str]:
-    body = f"""
-{page_hero("Prípadová štúdia · Branding &amp; Web", "Villa Paris: značka a web od nuly",
-           "Prémiové ubytovanie v Piešťanoch malo skvelý produkt. Chýbala mu značka. Vyriešil som to identitou, webom, copywritingom a lokálnym SEO ako jedným systémom.",
-           [("Domov", "/"), ("Výsledky", "/sk/vysledky/"), ("Villa Paris", None)])}
-
-<div class="partner-band" style="justify-content:center; padding:0 20px;">
-  <span class="project-tag tag-violet"><a href="https://flamia.studio" target="_blank" rel="noopener noreferrer" style="color:inherit;">V spolupráci s Flamia Studio</a></span>
-  <span class="project-tag tag-violet-light">Web dizajn a vývoj: Flamia Studio</span>
-  <span class="project-tag tag-cerulean">SEO, copywriting a lokálne SEO: Nokto Studio</span>
-</div>
-
-<section class="section">
-  <div class="container">
-    <div class="grid-2" style="align-items:start;">
-      <div class="prose">
-        <span class="section-label">Problém</span>
-        <h2 style="margin-top:8px;">Skvelá lokalita. Nulová prezentácia.</h2>
-        <p>Villa Paris ponúka skutočnú hodnotu: pokojné prostredie v Piešťanoch, blízkosť kúpeľného centra aj ADELI Medical Center, pohodlné izby a rodinnú atmosféru. Vizuálna identita a digitálna prítomnosť však túto hodnotu nekomunikovali.</p>
-        <p>Potenciálni hostia prichádzali na web a nedokázali rýchlo pochopiť, čo robí ubytovanie hodným rezervácie. Značka pôsobila genericky, texty neodpovedali na otázky, ktoré si ľudia kladú pred rezerváciou. Rezervácie sa strácali skôr, ako sa vôbec začal rozhovor.</p>
-        <h2>Riešenie: jeden systém, štyri oblasti</h2>
-        <h3>Redesign brand identity</h3>
-        <p>Nový vizuálny systém: logo, farebná paleta, typografia. Postavené tak, aby značka pôsobila teplým, prémiovým a okamžite rozpoznateľným dojmom.</p>
-        <h3>Rebuild webu</h3>
-        <p>Prepracovaná štruktúra s dôrazom na prehľadnosť a konverziu rezervácií od prvého posunutia. Rýchle načítanie, jednoduchá cesta k rezervácii, mobilná skúsenosť ako priorita.</p>
-        <h3>Hotelový copywriting</h3>
-        <p>Texty orientované na hosťa, ktoré odpovedajú na skutočné otázky pred rezerváciou: lokalita, komfort, čo očakávať po príchode.</p>
-        <h3>Lokálne SEO</h3>
-        <p>Firemný profil Google v poriadku, lokálne kľúčové slová pre Piešťany a kúpeľné hostiteľstvo tak, aby Villu Paris našli hostia, ktorí hľadajú presne toto ubytovanie.</p>
-      </div>
-      <div class="card">
-        <span class="section-label">Rozsah projektu</span>
-        <ul class="deliv-list">
-          <li><span class="check">✓</span><span>Redesign značky: logo, farby, typografia.</span></li>
-          <li><span class="check">✓</span><span>Nový web: štruktúra, dizajn, rýchlosť.</span></li>
-          <li><span class="check">✓</span><span>Hotelový copywriting orientovaný na hosťa.</span></li>
-          <li><span class="check">✓</span><span>Lokálne SEO: firemný profil Google, lokálne dopyty.</span></li>
-          <li><span class="check">✓</span><span>Meranie: rezervácie a ich zdroje.</span></li>
-        </ul>
-        <div style="margin-top:22px;">
-          <a href="/sk/kontakt/" class="btn btn-primary">Chcem podobný projekt</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section-alt">
-  <div class="container">
-    {cta_band("Chcete postaviť značku a web, ktoré predávajú?", "Bezplatný audit a 30 minút času. Bez záväzkov.", "sk")}
-  </div>
-</section>
-"""
-    html = base(market="sk", path="villa-paris/", title="Villa Paris, Piešťany: rebrand, web a lokálne SEO | Nokto Studio",
-                desc="Prípadová štúdia: ako Nokto Studio postavilo Villa Paris od základov. Brand identita, nový web, hotelový copywriting a lokálne SEO pre prémiové ubytovanie v Piešťanoch.",
-                canonical=BASE + "/sk/villa-paris/", body=body, prefix="../..", extra_head=ORG_SCHEMA)
-    return ("sk/villa-paris/index.html", html)
 
 
 # ---------------------------------------------------------------- FAQ
@@ -820,19 +747,6 @@ def blog_post_kolko_stoji() -> tuple[str, str]:
 </ul>
 <p>Tieto náklady sa nepočítajú do mojej práce. V mesačnom reporte vidíte každú položku, ktorá sa platí priamo externým dodávateľom.</p>
 
-<h2>Reálny ROI: koľko SEO vrátilo klientovi</h2>
-<p>Konkrétny prípad z mojej praxe: Mikramt.sk, malý e-shop na vlastnej platforme. Po 9 mesiacoch SEO práce:</p>
-<table class="metric-table">
-<tr><th>Metrika</th><th>Hodnota</th></tr>
-<tr><td><strong>Vstup (mesačný retainer)</strong></td><td>9 mesiacov (retainery od 220 EUR)</td></tr>
-<tr><td><strong>Tržby z organického a e-mailu</strong></td><td>2 492,75 EUR za 9 mesiacov</td></tr>
-<tr><td><strong>Počet objednávok</strong></td><td>15</td></tr>
-<tr><td><strong>Najväčšia objednávka</strong></td><td>722 EUR</td></tr>
-<tr><td><strong>ROI prvý rok</strong></td><td>115 % (náklady vrátené + 15 % zisk)</td></tr>
-<tr><td><strong>ROI druhý rok</strong></td><td>300 %+ (rovnaké náklady, vyššie tržby z kumulatívneho obsahu)</td></tr>
-</table>
-<p>Práca: texty kategórií, ktoré dovtedy nemali žiadny obsah, oprava technických chýb v štruktúrovaných dátach, integrácia Google Merchant Center, nastavenie e-mailových sekvencií. Objednávky chodia z dvoch kanálov: organický Google a e-mail. Súčasťou je aj lokálne SEO a optimalizácia pre AI vyhľadávače.</p>
-
 <h2>Kedy sa SEO neoplatí</h2>
 <p>SEO nie je pre každého. Naozaj sa neoplatí, ak:</p>
 <ul>
@@ -864,14 +778,14 @@ def blog_post_kolko_stoji() -> tuple[str, str]:
         ("Koľko stojí jeden odkaz?",
          "50 až 800 EUR na slovenskom trhu, podľa domény. Lokálny adresár 0 až 30 EUR, odvetvový blog 50 až 120 EUR, regionálne médiá 150 až 300 EUR, národné médiá 400 až 800 EUR. Detailnejšie v <a href='/sk/blog/linkbuilding-co-to-je/'>článku o linkbuildingu</a>."),
         ("Oplatí sa SEO pre malú firmu?",
-         "Áno, ak máte aspoň 1 zákazníka z Google mesačne. Pri hodnote zákazníka 500 EUR a cene od 220 EUR mesačne sa ROI vráti po jednom zákazníkovi. Mikramt: 1620 EUR vstup, 2492 EUR tržieb za 9 mesiacov."),
+         "Áno, ak máte aspoň 1 zákazníka z Google mesačne. Pri hodnote zákazníka 500 EUR a cene od 220 EUR mesačne sa ROI vráti po jednom zákazníkovi."),
         ("Môžem platiť len za výsledky?",
          "Nie. Google pozície nie sú garantovateľné, závisia od konkurencie a algoritmu. Môžete však začať základným balíkom a spoluprácu kedykoľvek ukončiť, ak výsledky neprídu. Žiadna dlhodobá viazanosť."),
         ("Čo je zahrnuté v cene?",
          "Všetka SEO práca: technika, obsah, Google profil, AI viditeľnosť, linkbuildingový čas, analytické nástroje a AI modely. Externé náklady na PR články a reklamné výdavky sa vykazujú zvlášť, v skutočnej cene bez prirážky."),
     ]
     return blog_post(slug="kolko-stoji-seo", label="Cena", h1="Koľko stojí SEO v roku 2026? Reálne ceny na slovenskom trhu",
-                     answer="SEO stojí 220 až 350 EUR mesačne (kompletná SEO a GEO viditeľnosť v ChatGPT, merania citácií a klikov v Google AI + profesionálne nástroje), kým v agentúrach 300 až 1 500 EUR. Reálny ROI: 1620 EUR vstup, 2492 EUR tržieb za 9 mesiacov.",
+                     answer="SEO stojí 220 až 350 EUR mesačne (kompletná SEO a GEO viditeľnosť v ChatGPT, merania citácií a klikov v Google AI + profesionálne nástroje), kým v agentúrach 300 až 1 500 EUR.",
                      sections=sections, faq=faq,
                      related=[("seo-optimalizacia-navod", "SEO optimalizácia: kompletný návod"), ("seo-test-15-bodov", "SEO test: 15-bodový kontrolný zoznam")],
                      services=[("/sk/cennik/", "Cenník: od 220 EUR mesačne"), ("/sk/sluzby/seo-optimalizacia/", "SEO optimalizácia webu")],
@@ -1491,9 +1405,6 @@ def blog_post_eshop() -> tuple[str, str]:
 <p>Kategórie pokrývajú "kupujem", blog pokrýva "vyberám" a "porovnávam". Návody typu "ako si vybrať", porovnania a FAQ zachytávajú zákazníka pred rozhodnutím a privádzajú ho na produkt. Presne tento obsah vaša konkurencia často nemá a AI nástroje ho radi citujú.</p>
 <h3>9. Meranie objednávok z organického</h3>
 <p>Rozhoduje objednávka a tržba z organického vyhľadávania. GA4 s e-commerce eventmi, Search Console pre dopyty a pozície, e-shopový systém pre reálne objednávky. Ak sa čísla nedajú spárovať, SEO nemá dôkaz. Meriame objednávky, nie pocity.</p>
-
-<h2>Reálny výsledok z praxe</h2>
-<p>Na projekte Mikramt (menší e-shop na vlastnej platforme) priniesla deväťmesačná práca 15 objednávok a 2 492,75 EUR tržieb z organického a emailového kanála, s najväčšou objednávkou 722 EUR. Pracovali sme na kategóriách (predtým prázdne texty), štruktúrovaných dátach, Google Merchant Center a emailových sekvenciách. Číslo nie je obrovské, ale je reálne a merateľné, čo je pri SEO dôležitejšie ako sľuby.</p>
 
 <h2>Časté chyby, ktoré brzdia e-shopy</h2>
 <ul>
