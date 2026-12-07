@@ -339,7 +339,7 @@
 .cta-phone-line a { color: #fff; font-weight: 700; text-decoration: none; }
 .cta-phone-line a:hover { text-decoration: underline; }
 .nav-phone-btn { white-space: nowrap; }
-@media (max-width: 1080px) { .nav-phone-btn { display: none; } }
+@media (max-width: 1024px) { .nav-phone-btn { display: none; } }
 /* slider chart height guard: donut/square svgs must not stretch to full width */
 .rs-chart svg[width="200"] { width: 200px !important; height: 200px !important; }
 .rs-chart { display: flex; justify-content: center; }

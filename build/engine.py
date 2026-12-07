@@ -183,7 +183,7 @@ def nav_items(market: str) -> list[tuple[str, str]]:
         ])
         rest = [("Cenník", "/sk/cennik/"), ("Ako pracujem", "/sk/jak-pracujeme/"),
                 ("Výsledky", "/sk/vysledky/"), ("Blog", "/sk/blog/"),
-                ("Kontaktujte ma", "/sk/kontakt/")]
+                ("Kontakt", "/sk/kontakt/")]
     elif market == "cz":
         svc = ("Služby", "/cz/sluzby/", [
             ("/cz/sluzby/seo-pre-ai-vyhledavace/", "AI viditelnost"),
@@ -196,7 +196,7 @@ def nav_items(market: str) -> list[tuple[str, str]]:
         ])
         rest = [("Ceník", "/cz/cenik/"), ("Jak pracuji", "/cz/jak-pracujeme/"),
                 ("Výsledky", "/cz/vysledky/"), ("Blog", "/cz/blog/"),
-                ("Kontaktujte mě", "/cz/kontakt/")]
+                ("Kontakt", "/cz/kontakt/")]
     else:
         svc = ("Services", "/en/services/", [
             ("/en/services/#ai", "AI visibility"),
@@ -209,7 +209,7 @@ def nav_items(market: str) -> list[tuple[str, str]]:
         ])
         rest = [("Pricing", "/en/pricing/"), ("How I work", "/en/about/"),
                 ("Results", "/en/portfolio/"), ("Blog", "/en/blog/"),
-                ("Contact me", "/en/contact/")]
+                ("Contact", "/en/contact/")]
     return [svc] + rest
 
 
