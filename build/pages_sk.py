@@ -17,7 +17,7 @@ TRUST_STATS = """
   <div class="container">
     <div class="trust-grid">
       <div class="trust-stat reveal" data-delay="100">
-        <span class="trust-num tn-violet">220&nbsp;EUR</span>
+        <span class="trust-num tn-violet">180&nbsp;EUR</span>
         <span class="trust-label">mesačne na web,<br>bez viazanosti</span>
       </div>
       <div class="trust-stat reveal" data-delay="200">
@@ -169,7 +169,7 @@ def home() -> tuple[str, str]:
     sub = ("Volám sa Šimon Štermenský a SEO robím pre podnikateľov bez platenej reklamy: "
            "pomáham klientom rásť v Google a AI vyhľadávaní písaním obsahu a opravami "
            "technických vecí na webe, tak aby vás zákazníci našli, keď hľadajú vaše "
-           "produkty a služby. Mesačná suma na web od 220 EUR mesačne, "
+           "produkty a služby. Mesačná suma na web od 180 EUR mesačne, "
            "bez viazanosti, s reportom, ktorému rozumiete.")
 
     body = f"""
@@ -255,13 +255,13 @@ def home() -> tuple[str, str]:
   <div class="container">
     <div class="section-head">
       <span class="section-label">Cenník</span>
-      <h2>Mesačné retainery od 220 EUR. Platíte len za výsledky.</h2>
-      <p class="section-subheading">Retainery 220 EUR, 290 EUR a 350 EUR mesačne. SEO viditeľnosť, GEO v ChatGPT a merania citácií a klikov v Google AI a ChatGPT.</p>
+      <h2>Mesačné retainery od 180 EUR. Platíte len za výsledky.</h2>
+      <p class="section-subheading">Retainery 180 EUR, 220 EUR a 290 EUR mesačne. SEO viditeľnosť, GEO v ChatGPT a merania citácií a klikov v Google AI a ChatGPT.</p>
     </div>
     <div class="rate-band">
       <div>
-        <div class="rate-big">od 220 EUR <small>mesačne na web</small></div>
-        <p style="margin-top:8px; max-width:520px;">Retainery 220 EUR, 290 EUR a 350 EUR. Každý balík zahŕňa SEO viditeľnosť, GEO viditeľnosť v ChatGPT a merania citácií a klikov v Google AI a v ChatGPT.</p>
+        <div class="rate-big">od 180 EUR <small>mesačne na web</small></div>
+        <p style="margin-top:8px; max-width:520px;">Retainery 180 EUR, 220 EUR a 290 EUR. Každý balík zahŕňa SEO viditeľnosť, GEO viditeľnosť v ChatGPT a merania citácií a klikov v Google AI a v ChatGPT.</p>
       </div>
       <a href="/sk/cennik/" class="btn btn-primary btn-lg">Pozrieť celý cenník</a>
     </div>
@@ -326,7 +326,7 @@ def home() -> tuple[str, str]:
     faq_schema_html = faq_schema(HOME_FAQ, BASE + "/")
     html = base(
         market="sk", path="", title="Nokto Studio | SEO agentúra pre podnikateľov: Google aj ChatGPT",
-        desc="SEO agentúra pre podnikateľov. Zákazníci z Google a Google Máp, odporúčania v ChatGPT a AI nástrojoch, viac predaja na e-shope. Retainery od 220 EUR mesačne, bezplatný audit.",
+        desc="SEO agentúra pre podnikateľov. Zákazníci z Google a Google Máp, odporúčania v ChatGPT a AI nástrojoch, viac predaja na e-shope. Retainery od 180 EUR mesačne, bezplatný audit.",
         canonical=BASE + "/", body=body, prefix="",
         extra_head=ORG_SCHEMA + faq_schema_html,
     )
@@ -335,7 +335,7 @@ def home() -> tuple[str, str]:
 
 HOME_FAQ = [
     ("Koľko stojí SEO optimalizácia webu?",
-     "Mesačné retainery sú 220 EUR, 290 EUR a 350 EUR podľa zvoleného rozsahu. Každý balík zahŕňa SEO viditeľnosť, GEO viditeľnosť v ChatGPT a merania citácií a klikov v Google AI a v ChatGPT, prémiové nástroje a reporting. Presný rozsah vám potvrdím v pláne po bezplatnom audite."),
+     "Mesačné retainery sú 180 EUR, 220 EUR a 290 EUR podľa zvoleného rozsahu. Každý balík zahŕňa SEO viditeľnosť, GEO viditeľnosť v ChatGPT a merania citácií a klikov v Google AI a v ChatGPT, prémiové nástroje a reporting. Presný rozsah vám potvrdím v pláne po bezplatnom audite."),
     ("Ako dlho trvá, kým SEO prinesie výsledky?",
      "Prvé pohyby vidíte na menej konkurenčných kľúčových slovách zvyčajne za 2 až 4 mesiace. Na hlavné dotazy v konkurenčných odvetviach trvá 6 až 12 mesiacov. Reálne termíny vám poviem už v audite."),
     ("Budem vidieť, za čo platím?",
@@ -352,7 +352,7 @@ HOME_FAQ = [
 def sluzby() -> tuple[str, str]:
     body = f"""
 {page_hero("Služby", "Služby, ktoré vám privedú zákazníkov",
-           "Od technického SEO po AI viditeľnosť. Každá služba je súčasťou mesačného retainera od 220 EUR, rozsah dohodnete v pláne.",
+           "Od technického SEO po AI viditeľnosť. Každá služba je súčasťou mesačného retainera od 180 EUR, rozsah dohodnete v pláne.",
            [("Domov", "/"), ("Služby", None)])}
 <section class="section">
   <div class="container">
@@ -368,7 +368,7 @@ def sluzby() -> tuple[str, str]:
 """
     html = base(
         market="sk", path="sluzby/", title="Služby: SEO, Mapy, AI viditeľnosť, e-shopy | Nokto Studio",
-        desc="SEO optimalizácia webu, lokálne SEO a Google firemný profil, SEO pre AI vyhľadávače, e-shop SEO, audit, linkbuilding a e-mail marketing. Retainery od 220 EUR mesačne.",
+        desc="SEO optimalizácia webu, lokálne SEO a Google firemný profil, SEO pre AI vyhľadávače, e-shop SEO, audit, linkbuilding a e-mail marketing. Retainery od 180 EUR mesačne.",
         canonical=BASE + "/sk/sluzby/", body=body, prefix="../..", extra_head=ORG_SCHEMA,
     )
     return ("sk/sluzby/index.html", html)
@@ -433,7 +433,7 @@ def _service_page(*, path: str, title: str, desc: str, label: str, h1: str,
     <div class="case-result proof-band">
       <div><strong>Pre koho</strong><span>{' '.join(for_who[:1]).split('.')[0][:80] or 'firmy a e-shopy'}</span></div>
       <div><strong>Časový odhad</strong><span>{time_estimate}</span></div>
-      <div><strong>Cena</strong><span>Mesačné retainery od 220 EUR, vykazované v reporte</span></div>
+      <div><strong>Cena</strong><span>Mesačné retainery od 180 EUR, vykazované v reporte</span></div>
       <div><strong>Ďalší krok</strong><span><a href="/sk/kontakt/" style="color:var(--brand-primary-deep); font-weight:700;">Bezplatný vstupný audit</a></span></div>
     </div>
   </div>
@@ -443,7 +443,7 @@ def _service_page(*, path: str, title: str, desc: str, label: str, h1: str,
   <div class="container">
     <div class="rate-band">
       <div>
-        <div class="rate-big">od 220 EUR <small>mesačne na web · kedykoľvek skončíte</small></div>
+        <div class="rate-big">od 180 EUR <small>mesačne na web · kedykoľvek skončíte</small></div>
         <p style="margin-top:8px; max-width:520px;">Časový odhad tejto služby: {time_estimate}, podľa rozsahu webu a konkurencie.</p>
       </div>
       <div class="hero-ctas">
@@ -479,9 +479,9 @@ def seo_optimalizacia() -> tuple[str, str]:
     return _service_page(
         path="sluzby/seo-optimalizacia/", slug="seo-optimalizacia",
         title="SEO optimalizácia webu a webstránok | Nokto Studio",
-        desc="SEO optimalizácia webstránok: technika, obsah, kľúčové slová. Pozície v Google, ktoré privedú zákazníkov. Retainery od 220 EUR mesačne, bezplatný audit.",
+        desc="SEO optimalizácia webstránok: technika, obsah, kľúčové slová. Pozície v Google, ktoré privedú zákazníkov. Retainery od 180 EUR mesačne, bezplatný audit.",
         label="Služba · SEO optimalizácia",
-        time_estimate="Základný balík 220 EUR, rastový web 290 EUR, e-shop alebo autorita 350 EUR mesačne",
+        time_estimate="Základný balík 180 EUR, rastový web 220 EUR, e-shop alebo autorita 290 EUR mesačne",
         h1="SEO optimalizácia, ktorá privedie zákazníkov",
         intro="Zákazník, ktorý vás hľadá v Google, je najlacnejší zákazník. Web postavím tak, aby mu Google rozumel a zaradil ho vyššie a návštevníci odchádzali s odpoveďou, nie s otáznikom.",
         for_who=[
@@ -500,7 +500,7 @@ def seo_optimalizacia() -> tuple[str, str]:
         ],
         faq=[
             ("Aký rozsah mesačne vyžaduje SEO optimalizácia?",
-             "Menší web zvládnem v základnom balíku (retainer 220 EUR), rastový web v balíku Rast (290 EUR) a e-shop či autoritu v balíku 350 EUR. Balíky pokrývajú SEO viditeľnosť, GEO viditeľnosť v ChatGPT, merania citácií a klikov v Google AI a ChatGPT, nástroje a reporting. Presný rozsah potvrdím v pláne po audite."),
+             "Menší web zvládnem v základnom balíku (retainer 180 EUR), rastový web v balíku Rast (220 EUR) a e-shop či autoritu v balíku 290 EUR. Balíky pokrývajú SEO viditeľnosť, GEO viditeľnosť v ChatGPT, merania citácií a klikov v Google AI a ChatGPT, nástroje a reporting. Presný rozsah potvrdím v pláne po audite."),
             ("Za aký čas sa objavia prvé výsledky?",
              "Prvé pohyby na menej konkurenčných dotazoch za 2 až 4 mesiace, na hlavné dotazy 6 až 12 mesiacov. Záleží na konkurencii a stave webu."),
             ("Robíte aj obsah? Nemám čas písať.",
@@ -534,7 +534,7 @@ def lodalne_seo() -> tuple[str, str]:
     return _service_page(
         path="sluzby/lodalne-seo/", slug="lodalne-seo",
         title="Lokálne SEO a firemný profil Google Mapy | Nokto Studio",
-        desc="Lokálne SEO: Google firemný profil, Google Mapy, hodnotenia a lokálne kľúčové slová. Zákazníci z okolia vás nájdu prví. Retainery od 220 EUR.",
+        desc="Lokálne SEO: Google firemný profil, Google Mapy, hodnotenia a lokálne kľúčové slová. Zákazníci z okolia vás nájdu prví. Retainery od 180 EUR.",
         label="Služba · Lokálne SEO",
         time_estimate="Kompletné nastavenie profilu a následná mesačná správa",
         h1="Lokálne SEO: zákazníci z okolia vás nájdu prví",
@@ -644,7 +644,7 @@ def seo_wordpress() -> tuple[str, str]:
     return _service_page(
         path="sluzby/seo-pre-wordpress/", slug="seo-pre-wordpress",
         title="SEO pre WordPress: optimalizácia, ktorú Google ocení | Nokto Studio",
-        desc="SEO pre WordPress: rýchlosť, Rank Math alebo Yoast, štruktúra, schéma a interné prelinkovanie. Retainery od 220 EUR mesačne, bezplatný audit.",
+        desc="SEO pre WordPress: rýchlosť, Rank Math alebo Yoast, štruktúra, schéma a interné prelinkovanie. Retainery od 180 EUR mesačne, bezplatný audit.",
         label="Služba · SEO pre WordPress",
         time_estimate="Vstupné technické nastavenie a audit, potom mesačná optimalizácia",
         h1="SEO pre WordPress, z ktorého chodia dopyty",
@@ -667,7 +667,7 @@ def seo_wordpress() -> tuple[str, str]:
             ("Rank Math alebo Yoast? Ktorý plugin je lepší?",
              "Rank Math pre nové weby: viac funkcií v bezplatnej verzii (komplexná schéma, AI assistant, rýchlejšia sitemap). Yoast pre existujúce weby: ak funguje, nemá zmysel migrovať. Nikdy nie oba naraz, sú v konflikte a generujú duplicitné meta tagy."),
             ("Koľko stojí SEO pre WordPress?",
-             "Práce realizujeme v rámci mesačných retainerov od 220 EUR mesačne. Presný odporúčaný balíček potvrdím po bezplatnom vstupnom audite."),
+             "Práce realizujeme v rámci mesačných retainerov od 180 EUR mesačne. Presný odporúčaný balíček potvrdím po bezplatnom vstupnom audite."),
             ("Mám WooCommerce e-shop. Platí to aj pre mňa?",
              "Áno. WooCommerce riešim ako e-shop: produktová schéma, kategórie, feed do Google Merchant Center a Heureka. Viac o tom na stránke <a href='/sk/sluzby/seo-pre-eshopy/'>SEO pre e-shopy</a>."),
             ("Budete inštalovať pluginy do môjho webu?",
@@ -698,13 +698,13 @@ def eshop_seo() -> tuple[str, str]:
     url = BASE + "/sk/sluzby/seo-pre-eshopy/"
     title = "SEO pre e-shopy: Shoptet, WooCommerce, Google Shopping | Nokto Studio"
     desc = ("SEO pre e-shopy: kategórie, produkty, Shoptet technické problémy, Google Merchant Center, "
-            "Heureka a Marketplace. Reálne tržby z organického vyhľadávania, retainery od 220 EUR mesačne.")
+            "Heureka a Marketplace. Reálne tržby z organického vyhľadávania, retainery od 180 EUR mesačne.")
     label = "Služba · SEO pre e-shopy"
     h1 = "SEO pre e-shopy: viac objednávok z Google bez platenia za každý klik"
     intro = ("SEO pre e-shop je optimalizácia kategórií, produktov a technickej štruktúry tak, aby "
              "zákazník, ktorý hľadá konkrétny produkt, našiel vás v Google a nezobral ho konkurentovi. "
              "Nemerám návštevnosť, merám objednávky a tržby z organického kanála. Pre Shoptet, "
-             "WooCommerce aj vlastné platformy. Mesačné retainery 220 EUR, 290 EUR a 350 EUR mesačne "
+             "WooCommerce aj vlastné platformy. Mesačné retainery 180 EUR, 220 EUR a 290 EUR mesačne "
              "pokrývajú SEO viditeľnosť, GEO viditeľnosť v ChatGPT, merania citácií a klikov, nástroje a AI modely, "
              "podľa veľkosti katalógu a konkurencie.")
 
@@ -882,8 +882,8 @@ def eshop_seo() -> tuple[str, str]:
     </div>
     <div class="case-result proof-band">
       <div><strong>Pre koho</strong><span>E-shopy na Shoptete, WooCommerci aj vlastnej platforme</span></div>
-      <div><strong>Časový odhad</strong><span>Retainery 220, 290 a 350 EUR mesačne, 6 mesiacov minimálne</span></div>
-      <div><strong>Cena</strong><span>Retainery od 220 EUR mesačne, linkbuilding a reklamné výdavky zvlášť</span></div>
+      <div><strong>Časový odhad</strong><span>Retainery 180, 220 a 290 EUR mesačne, 6 mesiacov minimálne</span></div>
+      <div><strong>Cena</strong><span>Retainery od 180 EUR mesačne, linkbuilding a reklamné výdavky zvlášť</span></div>
       <div><strong>Ďalší krok</strong><span><a href="/sk/kontakt/" style="color:var(--brand-primary-deep); font-weight:700;">Bezplatný vstupný audit e-shopu</a></span></div>
     </div>
   </div>
@@ -893,8 +893,8 @@ def eshop_seo() -> tuple[str, str]:
   <div class="container">
     <div class="rate-band">
       <div>
-        <div class="rate-big">od 220 EUR <small>mesačne na web · kedykoľvek skončíte</small></div>
-        <p style="margin-top:8px; max-width:520px;">Mesačné retainery 220 EUR, 290 EUR a 350 EUR podľa rozsahu e-shopu a konkurencie. Každý balík zahŕňa SEO viditeľnosť, GEO viditeľnosť v ChatGPT a merania citácií a klikov v Google AI a v ChatGPT.</p>
+        <div class="rate-big">od 180 EUR <small>mesačne na web · kedykoľvek skončíte</small></div>
+        <p style="margin-top:8px; max-width:520px;">Mesačné retainery 180 EUR, 220 EUR a 290 EUR podľa rozsahu e-shopu a konkurencie. Každý balík zahŕňa SEO viditeľnosť, GEO viditeľnosť v ChatGPT a merania citácií a klikov v Google AI a v ChatGPT.</p>
       </div>
       <div class="hero-ctas">
         <a href="/sk/kontakt/" class="btn btn-primary btn-lg">Bezplatný hovor</a>
@@ -938,14 +938,14 @@ def audit_seo() -> tuple[str, str]:
     url = BASE + "/sk/sluzby/seo-audit/"
     title = "SEO audit webu: hodnotenie, analýza a akčný plán | Nokto Studio"
     desc = ("SEO audit webu s konkrétnym zoznamom chýb a šancí. Technika, obsah, kľúčové slová, "
-            "konkurencia. Vstupný audit zdarma do 3 dní, detailný od 220 EUR.")
+            "konkurencia. Vstupný audit zdarma do 3 dní, detailný od 180 EUR.")
     label = "Služba · SEO audit"
     h1 = "SEO audit: hodnotenie vášho webu s akčným plánom, nie PDF na polici"
     intro = ("SEO audit je systematické hodnotenie webu, ktoré odpovie na tri otázky: prečo sa "
              "vám nedarí v Google, čo presne treba opraviť, a v akom poradí. Začínam bezplatným "
              "vstupným auditom, ktorý máte do troch dní: 10 najväčších problémov a šancí na jednej "
              "strane. Detailný audit je akčný plán s hodinami a prioritami, nie 60-stranové PDF. "
-             "Detailný audit stojí od 220 EUR podľa rozsahu, alebo je súčasťou prvého mesiaca spolupráce.")
+             "Detailný audit stojí od 180 EUR podľa rozsahu, alebo je súčasťou prvého mesiaca spolupráce.")
 
     who = [
         "Neviete, prečo váš web neprináša zákazníkov z Google, hoci naň pravidelne pridávate.",
@@ -972,9 +972,9 @@ def audit_seo() -> tuple[str, str]:
          "akom poradí to riešiť. Bez auditu strávite mesiace úsilím, ktoré možno smeruje zlým "
          "smerom. Audit vás ochráni pred zbytočnou investíciou a povie vám, čo skutočne funguje."),
         ("Koľko stojí SEO audit?",
-         "Vstupný audit je zdarma, máte ho do 3 pracovných dní. Detailný audit stojí od 220 EUR "
-         "podľa rozsahu webu. Pre menší web s 20 stranami od 220 EUR, pre e-shop s 500 produktmi "
-         "od 290 EUR. Pri pokračujúcej spolupráci je audit súčasťou prvého mesiaca."),
+         "Vstupný audit je zdarma, máte ho do 3 pracovných dní. Detailný audit stojí od 180 EUR "
+         "podľa rozsahu webu. Pre menší web s 20 stranami od 180 EUR, pre e-shop s 500 produktmi "
+         "od 220 EUR. Pri pokračujúcej spolupráci je audit súčasťou prvého mesiaca."),
         ("Čo obsahuje detailný SEO audit?",
          "Technická časť: rýchlosť (Core Web Vitals), indexácia, sitemap, robots.txt, kanonizácia, "
          "chyby 404, štruktúrované dáta. Obsahová časť: ktoré stránky majú reálny dopyt, ktoré "
@@ -998,7 +998,7 @@ def audit_seo() -> tuple[str, str]:
         ("Môžete urobiť audit aj webu, ktorý sa práve plánuje postaviť?",
          "Áno, audit pred vývojom je najlacnejší spôsob, ako predísť technickým dlhom. Nahliadnem "
          "do wireframov alebo prototypu a pripravím zoznam požiadaviek pre vývojára: URL "
-         "štruktúra, štruktúrované dáta, rýchlosť, hreflang, CMS nastavenia. Cena od 220 EUR (v cene retainera), "
+         "štruktúra, štruktúrované dáta, rýchlosť, hreflang, CMS nastavenia. Cena od 180 EUR (v cene retainera), "
          "ušetrí vám desiatky tisíc eur na prerábaní webu po launchi."),
     ]
 
@@ -1088,7 +1088,7 @@ def audit_seo() -> tuple[str, str]:
       <p class="section-subheading">Vstupný audit vám povie, či má zmysel investovať do SEO. Detailný audit vám povie presne čo a ako robiť.</p>
     </div>
     <table class="metric-table">
-      <tr><th>Čo dostanete</th><th>Vstupný audit (zdarma)</th><th>Detailný audit (od 220 EUR)</th></tr>
+      <tr><th>Čo dostanete</th><th>Vstupný audit (zdarma)</th><th>Detailný audit (od 180 EUR)</th></tr>
       <tr><td><strong>Trvanie</strong></td><td>1 až 3 pracovné dni</td><td>7 až 14 pracovných dní</td></tr>
       <tr><td><strong>Rozsah</strong></td><td>10 najväčších problémov a šancí na 1 strane</td><td>40+ bodov, úlohy s hodinami a prioritami</td></tr>
       <tr><td><strong>Kľúčové slová</strong></td><td>5 hlavných, s objemom a intentom</td><td>30 až 100 kľúčových slov, SERP analýza, konkurencia</td></tr>
@@ -1149,7 +1149,7 @@ def audit_seo() -> tuple[str, str]:
     <div class="case-result proof-band">
       <div><strong>Pre koho</strong><span>Web, ktorý neprerazil v Google a neviete prečo</span></div>
       <div><strong>Časový odhad</strong><span>Vstupný audit do 3 dní, detailný 7 až 14 dní</span></div>
-      <div><strong>Cena</strong><span>Vstupný zdarma, detailný od 220 EUR</span></div>
+      <div><strong>Cena</strong><span>Vstupný zdarma, detailný od 180 EUR</span></div>
       <div><strong>Ďalší krok</strong><span><a href="/sk/kontakt/" style="color:var(--brand-primary-deep); font-weight:700;">Objednať bezplatný vstupný audit</a></span></div>
     </div>
   </div>
@@ -1160,7 +1160,7 @@ def audit_seo() -> tuple[str, str]:
     <div class="rate-band">
       <div>
         <div class="rate-big">Bezplatný vstupný audit <small>do 3 pracovných dní</small></div>
-        <p style="margin-top:8px; max-width:520px;">10 najväčších problémov a šancí vášho webu na jednej strane. Detailný audit od 220 EUR, ak sa rozhodnete pokračovať.</p>
+        <p style="margin-top:8px; max-width:520px;">10 najväčších problémov a šancí vášho webu na jednej strane. Detailný audit od 180 EUR, ak sa rozhodnete pokračovať.</p>
       </div>
       <div class="hero-ctas">
         <a href="/sk/kontakt/" class="btn btn-primary btn-lg">Chcem audit</a>
@@ -1203,14 +1203,14 @@ def linkbuilding() -> tuple[str, str]:
     url = BASE + "/sk/sluzby/linkbuilding/"
     title = "Linkbuilding: čo to je, koľko stojí a ako ho robím bezpečne | Nokto Studio"
     desc = ("Linkbuilding pre slovenské a české weby. Čo to je, koľko stojí odkaz (50 až 300 EUR), "
-            "aké domény fungujú a aké Google sankcionuje. Retainery od 220 EUR mesačne, transparentné vykazovanie.")
+            "aké domény fungujú a aké Google sankcionuje. Retainery od 180 EUR mesačne, transparentné vykazovanie.")
     label = "Služba · Linkbuilding"
     h1 = "Linkbuilding: čo to je, koľko stojí a ako ho robím bezpečne"
     intro = ("Linkbuilding je získavanie spätných odkazov z iných webov na váš. Google ich berie ako "
              "odporúčanie: čím viac relevantných odkazov z kvalitných domén smeruje na vás, tým vyššie "
              "vo vyhľadávaní sa zaradíte. Robím len odkazy z reálnych slovenských a českých domén, "
              "nikdy zo spamových sietí. Za každý odkaz platíte skutočnú cenu, ktorú mi účtuje redakcia, "
-             "bez prirážky. Linkbuilding realizujem v rámci mesačných retainerov od 220 EUR.")
+             "bez prirážky. Linkbuilding realizujem v rámci mesačných retainerov od 180 EUR.")
 
     who = [
         "Máte technicky v poriadku web aj obsah, ale pozície v Google stoja na mieste.",
@@ -1236,7 +1236,7 @@ def linkbuilding() -> tuple[str, str]:
          "Google profil, firmy.sk). Spamové siete a automatizované PBN nefungujú a riziko penalizácie "
          "je reálne."),
         ("Koľko stojí linkbuilding?",
-         "Moja práca je súčasťou zvoleného mesačného retainera (220, 290 alebo 350 EUR). Samotné "
+         "Moja práca je súčasťou zvoleného mesačného retainera (220, 290 alebo 290 EUR). Samotné "
          "odkazy sa platia zvlášť, priamo redakciám. Cenový prehľad slovenského trhu: lokálny "
          "adresár 0 až 30 EUR, odvetvový blog 50 až 120 EUR, regionálne médiá 150 až 300 EUR, "
          "národné médiá (Denník N, SME) 400 EUR a viac. Vykazujem skutočnú cenu, žiadnu prirážku. "
@@ -1282,7 +1282,7 @@ def linkbuilding() -> tuple[str, str]:
       <tr><td><strong>Regionálne médiá</strong> (miestny denník, rádio web)</td><td>150 až 300 EUR</td><td>40 až 60</td><td>Lokálna autorita, citácie v mediálnych SERP</td></tr>
       <tr><td><strong>Národné médiá</strong> (SME, Denník N, Aktuality)</td><td>400 až 800 EUR</td><td>60+</td><td>Flagship odkaz, silný posun na hlavné dotazy</td></tr>
       <tr><td><strong>Guest post na autoritatívnom webe</strong></td><td>80 až 200 EUR</td><td>35 až 55</td><td>Expertný obsah, dlhodobá autorita</td></tr>
-      <tr><td><strong>Sponzorovaný článok v magazíne</strong></td><td>120 až 350 EUR</td><td>40 až 65</td><td>PR účel aj SEO účel, treba rel=nofollow alebo sponsored</td></tr>
+      <tr><td><strong>Sponzorovaný článok v magazíne</strong></td><td>120 až 290 EUR</td><td>40 až 65</td><td>PR účel aj SEO účel, treba rel=nofollow alebo sponsored</td></tr>
     </table>
     <p style="margin-top:16px; max-width:720px; color:var(--text-2);">K stretnutiu s vami: uvedené ceny sú skutočné faktúry, ktoré redakcie účtovali v roku 2026. V mesačnom reporte vidíte presne tú sumu, ktorú redakcii zaplatila vaša firma. Moja práca je v mesačnom retaineri, nepridávam prirážku k cene odkazu.</p>
   </div>
@@ -1350,7 +1350,7 @@ def linkbuilding() -> tuple[str, str]:
       </div>
       <div class="card">
         <span class="section-label">6. Sponzorované články</span>
-        <p>Uverejnenie článku s rel=sponsored alebo nofollow. Prenáša menej link equity, ale stále relevantný signál a návštevnosť. Cena 120 až 350 EUR. Vyhýbam sa sponzorovaným výpisom bez editoriálneho obsahu.</p>
+        <p>Uverejnenie článku s rel=sponsored alebo nofollow. Prenáša menej link equity, ale stále relevantný signál a návštevnosť. Cena 120 až 290 EUR. Vyhýbam sa sponzorovaným výpisom bez editoriálneho obsahu.</p>
       </div>
       <div class="card">
         <span class="section-label">7. Resource page link building</span>
@@ -1434,8 +1434,8 @@ def linkbuilding() -> tuple[str, str]:
     </div>
     <div class="case-result proof-band">
       <div><strong>Pre koho</strong><span>Web s dobrou technikou a obsahom, ktorý stagnuje v pozíciách</span></div>
-      <div><strong>Časový odhad</strong><span>Súčasť mesačného retainera (220, 290 alebo 350 EUR), cena odkazov zvlášť</span></div>
-      <div><strong>Cena</strong><span>Retainery od 220 EUR mesačne, odkazy 50 až 800 EUR podľa domény</span></div>
+      <div><strong>Časový odhad</strong><span>Súčasť mesačného retainera (220, 290 alebo 290 EUR), cena odkazov zvlášť</span></div>
+      <div><strong>Cena</strong><span>Retainery od 180 EUR mesačne, odkazy 50 až 800 EUR podľa domény</span></div>
       <div><strong>Ďalší krok</strong><span><a href="/sk/kontakt/" style="color:var(--brand-primary-deep); font-weight:700;">Bezplatný vstupný audit link profilu</a></span></div>
     </div>
   </div>
@@ -1445,8 +1445,8 @@ def linkbuilding() -> tuple[str, str]:
   <div class="container">
     <div class="rate-band">
       <div>
-        <div class="rate-big">od 220 EUR <small>mesačne na web · kedykoľvek skončíte</small></div>
-        <p style="margin-top:8px; max-width:520px;">Linkbuilding realizujem v rámci mesačných retainerov 220 EUR, 290 EUR a 350 EUR mesačne. Ceny odkazov od redakcií vykazované zvlášť bez prirážky.</p>
+        <div class="rate-big">od 180 EUR <small>mesačne na web · kedykoľvek skončíte</small></div>
+        <p style="margin-top:8px; max-width:520px;">Linkbuilding realizujem v rámci mesačných retainerov 180 EUR, 220 EUR a 290 EUR mesačne. Ceny odkazov od redakcií vykazované zvlášť bez prirážky.</p>
       </div>
       <div class="hero-ctas">
         <a href="/sk/kontakt/" class="btn btn-primary btn-lg">Bezplatný hovor</a>
@@ -1483,7 +1483,7 @@ def linkbuilding() -> tuple[str, str]:
 # ---------------------------------------------------------------- CENNIK (money page)
 
 CENNIK_PACKAGES = [
-    {"name": "Základ (Menší web / e-shop)", "price": 220,
+    {"name": "Základ (Menší web / e-shop)", "price": 180,
      "items": ["SEO viditeľnosť: technická optimalizácia a on-page SEO",
                "GEO viditeľnosť v ChatGPT: profilovanie značky a trénovanie odpovedí",
                "Merania citácií a klikov v Google AI a v ChatGPT",
@@ -1491,7 +1491,7 @@ CENNIK_PACKAGES = [
                "Prémiové SEO nástroje, AI modely a reporting",
                "Mesačný report a hovor 30 min"],
      "cta": "/sk/kontakt/"},
-    {"name": "Rast", "price": 290, "featured": True,
+    {"name": "Rast", "price": 220, "featured": True,
      "badge": "Najčastejšia voľba",
      "items": ["Všetko z balíčka Základ",
                "Rozšírená SEO viditeľnosť a tvorba obsahových stránok",
@@ -1500,7 +1500,7 @@ CENNIK_PACKAGES = [
                "Linkbuilding, interné prelinkovanie a analýza konkurencie",
                "Mesačný report a hovor 30 min"],
      "cta": "/sk/kontakt/"},
-    {"name": "Autorita", "price": 350,
+    {"name": "Autorita", "price": 290,
      "items": ["Všetko z balíčka Rast",
                "Komplexná SEO viditeľnosť a expanzia tém na mieru",
                "GEO viditeľnosť v ChatGPT: systematické budovanie autority a entít",
@@ -1512,7 +1512,7 @@ CENNIK_PACKAGES = [
 
 CENNIK_FAQ = [
     ("Koľko stojí SEO optimalizácia webu?",
-     "Mesačné retainery sú 220 EUR, 290 EUR a 350 EUR podľa zvoleného rozsahu. Každý balík zahŕňa SEO viditeľnosť, GEO viditeľnosť v ChatGPT a merania citácií a klikov v Google AI a v ChatGPT, licencie prémiových SEO nástrojov, AI modely a monitoring, serverové procesy a mesačný reporting. Presný rozsah potvrdím v pláne po bezplatnom audite."),
+     "Mesačné retainery sú 180 EUR, 220 EUR a 290 EUR podľa zvoleného rozsahu. Každý balík zahŕňa SEO viditeľnosť, GEO viditeľnosť v ChatGPT a merania citácií a klikov v Google AI a v ChatGPT, licencie prémiových SEO nástrojov, AI modely a monitoring, serverové procesy a mesačný reporting. Presný rozsah potvrdím v pláne po bezplatnom audite."),
     ("Prečo je to lacnejšie než konkurencia?",
      "Nemám kancelárie ani manažérske vrstvy. Veľkú časť práce vykonávajú automatizované nástroje, ktoré som si sám postavil, a odborný čas vkladám tam, kde sa počíta. Úspory prenášam na vás."),
     ("Čo je zahrnuté v cene?",
@@ -1528,7 +1528,7 @@ CENNIK_FAQ = [
 
 def cennik() -> tuple[str, str]:
     body = f"""
-{page_hero("Cenník", "Cenník: mesačné retainery od 220 EUR",
+{page_hero("Cenník", "Cenník: mesačné retainery od 180 EUR",
            "Transparentné mesačné retainery bez viazanosti, ktoré môžete kedykoľvek flexibilne zmeniť alebo ukončiť.",
            [("Domov", "/"), ("Cenník", None)])}
 
@@ -1536,8 +1536,8 @@ def cennik() -> tuple[str, str]:
   <div class="container">
     <div class="rate-band">
       <div>
-        <div class="rate-big">od 220 EUR <small>mesačne na web</small></div>
-        <p style="margin-top:8px; max-width:560px;">Mesačné retainery 220 EUR, 290 EUR a 350 EUR. Každý balík zahŕňa SEO viditeľnosť, GEO viditeľnosť v ChatGPT a merania citácií a klikov v Google AI a v ChatGPT.</p>
+        <div class="rate-big">od 180 EUR <small>mesačne na web</small></div>
+        <p style="margin-top:8px; max-width:560px;">Mesačné retainery 180 EUR, 220 EUR a 290 EUR. Každý balík zahŕňa SEO viditeľnosť, GEO viditeľnosť v ChatGPT a merania citácií a klikov v Google AI a v ChatGPT.</p>
       </div>
       <a href="/sk/kontakt/" class="btn btn-primary btn-lg">Nezáväzná ponuka</a>
     </div>
@@ -1577,9 +1577,9 @@ def cennik() -> tuple[str, str]:
         <span class="section-label">Príklad z praxe</span>
         <p style="margin-bottom:14px;">Firemný web právnej kancelárie v meste s 50 000 obyvateľov:</p>
         <ul class="deliv-list">
-          <li><span class="check">✓</span><span><strong>Mesiac 1:</strong> vstupný audit + technická oprava + firemný profil (retainer Základ 220 EUR)</span></li>
-          <li><span class="check">✓</span><span><strong>Mesiace 2 až 4:</strong> obsahové stránky na dotazy zákazníkov (retainer Rast 290 EUR)</span></li>
-          <li><span class="check">✓</span><span><strong>Mesiace 5+</strong>: udržiavanie, autorita, linkbuilding, komplexná AI viditeľnosť (retainer Autorita 350 EUR)</span></li>
+          <li><span class="check">✓</span><span><strong>Mesiac 1:</strong> vstupný audit + technická oprava + firemný profil (retainer Základ 180 EUR)</span></li>
+          <li><span class="check">✓</span><span><strong>Mesiace 2 až 4:</strong> obsahové stránky na dotazy zákazníkov (retainer Rast 220 EUR)</span></li>
+          <li><span class="check">✓</span><span><strong>Mesiace 5+</strong>: udržiavanie, autorita, linkbuilding, komplexná AI viditeľnosť (retainer Autorita 290 EUR)</span></li>
         </ul>
         <p style="margin-top:14px; font-size:0.9rem; color:var(--text-muted);">Reálne čísla pre váš web potvrdím v bezplatnom audite.</p>
       </div>
@@ -1601,7 +1601,7 @@ def cennik() -> tuple[str, str]:
 </section>
 """
     faq_html = faq_schema(CENNIK_FAQ, BASE + "/sk/cennik/")
-    html = base(market="sk", path="cennik/", title="Cenník SEO: retainery od 220 EUR mesačne | Nokto Studio",
-                desc="SEO cenník s mesačnými retainermi 220 EUR, 290 EUR a 350 EUR bez viazanosti. SEO viditeľnosť, GEO v ChatGPT a merania citácií a klikov v Google AI a ChatGPT.",
+    html = base(market="sk", path="cennik/", title="Cenník SEO: retainery od 180 EUR mesačne | Nokto Studio",
+                desc="SEO cenník s mesačnými retainermi 180 EUR, 220 EUR a 290 EUR bez viazanosti. SEO viditeľnosť, GEO v ChatGPT a merania citácií a klikov v Google AI a ChatGPT.",
                 canonical=BASE + "/sk/cennik/", body=body, prefix="../..", extra_head=ORG_SCHEMA + faq_html)
     return ("sk/cennik/index.html", html)

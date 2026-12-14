@@ -2,12 +2,13 @@
 """Nokto Studio - EN core pages (secondary market; projects stay as legacy pages)."""
 from engine import (base, page_hero, cta_band, faq_block, faq_schema,
                     steps_block, benefit_cards, price_cards, results_slider, result_block,
+                    featured_case_study_apparel,
                     partner_logo_card, ORG_SCHEMA, EMAIL, BASE, gicon, PHONE_TEL, PHONE_DISPLAY,
                     _bars, _sparkline, _VIOLET_L, _VIOLET, _ORANGE, _CERULEAN)
 
 EN_FAQ = [
     ("How much does SEO cost?",
-     "Monthly retainers are 220 EUR, 290 EUR, and 350 EUR depending on scope. Each package includes SEO visibility, GEO visibility in ChatGPT, and tracking citations and clicks in Google AI and ChatGPT, premium tools and reporting. Recommended monthly scopes without lock-in."),
+     "Monthly retainers are 180 EUR, 220 EUR, and 290 EUR depending on scope. Each package includes SEO visibility, GEO visibility in ChatGPT, and tracking citations and clicks in Google AI and ChatGPT, premium tools and reporting. Recommended monthly scopes without lock-in."),
     ("How long until SEO brings results?",
      "Initial movements on less competitive keywords usually appear within 2 to 4 months. Main competitive queries take 6 to 12 months. Realistic timelines are shared in the audit."),
     ("Do you guarantee first positions in Google?",
@@ -29,13 +30,13 @@ EN_FAQ_SECTIONS = [
     ]),
     ("Pricing and contracts", [
         ("How much does SEO cost?",
-         "Monthly retainers are 220 EUR, 290 EUR, and 350 EUR depending on scope. Each package includes SEO visibility, GEO visibility in ChatGPT, and tracking citations and clicks in Google AI and ChatGPT, premium tools and reporting. Recommended monthly scopes without lock-in."),
+         "Monthly retainers are 180 EUR, 220 EUR, and 290 EUR depending on scope. Each package includes SEO visibility, GEO visibility in ChatGPT, and tracking citations and clicks in Google AI and ChatGPT, premium tools and reporting. Recommended monthly scopes without lock-in."),
         ("Are the contracts binding?",
          "No. You can stop the cooperation at any time, without penalties. Transparent monthly retainers with no lock-in contracts."),
         ("Can I adjust the monthly scope?",
          "Yes, you can upgrade, downgrade, or pause the retainer at any time according to your business needs."),
         ("Is ad spend included in the price?",
-         "No. Ads (Google Ads) are paid directly to Google. Campaign management is part of retainers from 220 EUR. Link and PR costs are billed at cost."),
+         "No. Ads (Google Ads) are paid directly to Google. Campaign management is part of retainers from 180 EUR. Link and PR costs are billed at cost."),
     ]),
     ("Process and results", [
         ("How long until SEO brings results?",
@@ -63,7 +64,7 @@ EN_TRUST = """
   <div class="container">
     <div class="trust-grid">
       <div class="trust-stat reveal" data-delay="100">
-        <span class="trust-num tn-violet">220&nbsp;EUR</span>
+        <span class="trust-num tn-violet">180&nbsp;EUR</span>
         <span class="trust-label">monthly per website,<br>no lock-in</span>
       </div>
       <div class="trust-stat reveal" data-delay="200">
@@ -182,7 +183,7 @@ def en_home() -> tuple[str, str]:
       <div class="hero-content">
         <span class="hero-label">SEO agency for business owners · Europe</span>
         <h1>{h1}</h1>
-        <p class="hero-sub">Nokto Studio is an SEO agency for business owners. We help clients grow in Google and AI search by writing content and fixing technical issues on the website, so customers find you when they search for your products and services. Monthly retainers from 220 EUR per website, no lock-in contracts.</p>
+        <p class="hero-sub">Nokto Studio is an SEO agency for business owners. We help clients grow in Google and AI search by writing content and fixing technical issues on the website, so customers find you when they search for your products and services. Monthly retainers from 180 EUR per website, no lock-in contracts.</p>
         <div class="hero-ctas">
           <a href="/en/contact/?audit=1" class="btn btn-primary btn-lg">Free website audit</a>
           <a href="/en/services/" class="btn btn-outline btn-lg">Services and pricing</a>
@@ -268,13 +269,13 @@ def en_home() -> tuple[str, str]:
   <div class="container">
     <div class="section-head">
       <span class="section-label">Pricing</span>
-      <h2>Monthly retainers from 220 EUR. You pay for results.</h2>
-      <p class="section-subheading">Retainers of 220, 290 and 350 EUR per month. SEO visibility, GEO in ChatGPT, and citation and click tracking in Google AI and ChatGPT.</p>
+      <h2>Monthly retainers from 180 EUR. You pay for results.</h2>
+      <p class="section-subheading">Retainers of 180, 220 and 290 EUR per month. SEO visibility, GEO in ChatGPT, and citation and click tracking in Google AI and ChatGPT.</p>
     </div>
     <div class="rate-band">
       <div>
-        <div class="rate-big">from 220 EUR <small>per month</small></div>
-        <p style="margin-top:8px; max-width:520px;">Monthly retainers of 220 EUR, 290 EUR, and 350 EUR. Each package includes SEO visibility, GEO visibility in ChatGPT, and tracking citations and clicks in Google AI and ChatGPT.</p>
+        <div class="rate-big">from 180 EUR <small>per month</small></div>
+        <p style="margin-top:8px; max-width:520px;">Monthly retainers of 180 EUR, 220 EUR, and 290 EUR. Each package includes SEO visibility, GEO visibility in ChatGPT, and tracking citations and clicks in Google AI and ChatGPT.</p>
       </div>
       <a href="/en/pricing/" class="btn btn-primary btn-lg">See the full pricing</a>
     </div>
@@ -329,7 +330,7 @@ def en_home() -> tuple[str, str]:
 </section>
 """
     html = base(market="en", path="", title="Nokto Studio | SEO agency: Google, Maps and ChatGPT visibility",
-                desc="SEO agency for business owners. Customers from Google and Google Maps, recommendations in ChatGPT and AI tools, more e-shop sales. Retainers from 220 EUR per month, free audit.",
+                desc="SEO agency for business owners. Customers from Google and Google Maps, recommendations in ChatGPT and AI tools, more e-shop sales. Retainers from 180 EUR per month, free audit.",
                 canonical=BASE + "/en/", body=body, prefix="..",
                 extra_head=ORG_SCHEMA + faq_schema(EN_FAQ, BASE + "/en/"))
     return ("en/index.html", html)
@@ -350,7 +351,7 @@ def en_services() -> tuple[str, str]:
       <span class="section-label">Link building</span>
       <h2>Link building: what it is, what it costs, how I do it safely</h2>
     </div>
-    <p style="max-width:720px;">Link building is acquiring hyperlinks from other websites to yours. Google treats each link as a recommendation: the more relevant links from quality domains point to you, the higher you rank. I build links only from real Slovak and Czech domains with actual traffic, never from spam networks. You pay the real price the publication charges, with no markup. My work is part of monthly retainers from 220 EUR.</p>
+    <p style="max-width:720px;">Link building is acquiring hyperlinks from other websites to yours. Google treats each link as a recommendation: the more relevant links from quality domains point to you, the higher you rank. I build links only from real Slovak and Czech domains with actual traffic, never from spam networks. You pay the real price the publication charges, with no markup. My work is part of monthly retainers from 180 EUR.</p>
     <table class="metric-table" style="margin-top:24px;">
       <tr><th>Domain type</th><th>Price per link (EUR)</th><th>DR (Marketing Miner)</th><th>When it makes sense</th></tr>
       <tr><td><strong>Local directory</strong> (firmy.sk, firmy.cz)</td><td>0 to 30</td><td>20 to 40</td><td>Local SEO, first steps, NAP consistency</td></tr>
@@ -370,7 +371,7 @@ def en_services() -> tuple[str, str]:
       <span class="section-label">E-commerce SEO</span>
       <h2>SEO for e-shops: more orders from Google, not just traffic</h2>
     </div>
-    <p style="max-width:720px;">E-commerce SEO is optimizing categories, products, and technical structure so the customer searching for a specific product finds you in Google, not your competitor. I measure orders and revenue from the organic channel, not traffic. For Shoptet, WooCommerce, and custom platforms. Monthly retainers are 220 EUR, 290 EUR, and 350 EUR covering comprehensive SEO, GEO visibility in ChatGPT, citation and click tracking, and reporting.</p>
+    <p style="max-width:720px;">E-commerce SEO is optimizing categories, products, and technical structure so the customer searching for a specific product finds you in Google, not your competitor. I measure orders and revenue from the organic channel, not traffic. For Shoptet, WooCommerce, and custom platforms. Monthly retainers are 180 EUR, 220 EUR, and 290 EUR covering comprehensive SEO, GEO visibility in ChatGPT, citation and click tracking, and reporting.</p>
     <table class="metric-table" style="margin-top:24px;">
       <tr><th>Aspect</th><th>Shoptet</th><th>WooCommerce</th><th>Custom platform</th></tr>
       <tr><td><strong>Duplicate filter URLs</strong></td><td>Common, needs canonical</td><td>Plugin-dependent, often missing</td><td>Implementation-dependent</td></tr>
@@ -390,7 +391,7 @@ def en_services() -> tuple[str, str]:
       <span class="section-label">WordPress SEO</span>
       <h2>WordPress SEO: from a slow blog to a lead machine</h2>
     </div>
-    <p style="max-width:720px;">WordPress is SEO-ready, but only when it is set up. I fix speed (LCP under 2.5s), configure one SEO plugin (Rank Math or Yoast, never both), fix the structure (permalinks, sitemap, canonicals), add schema (Organization, Article, Product for WooCommerce), and wire internal links so every page passes equity. Initial optimization and maintenance are part of monthly retainers from 220 EUR.</p>
+    <p style="max-width:720px;">WordPress is SEO-ready, but only when it is set up. I fix speed (LCP under 2.5s), configure one SEO plugin (Rank Math or Yoast, never both), fix the structure (permalinks, sitemap, canonicals), add schema (Organization, Article, Product for WooCommerce), and wire internal links so every page passes equity. Initial optimization and maintenance are part of monthly retainers from 180 EUR.</p>
     <table class="metric-table" style="margin-top:24px;">
       <tr><th>Area</th><th>Common WordPress problem</th><th>Fix</th></tr>
       <tr><td><strong>Speed</strong></td><td>No cache, unoptimized images, slow LCP</td><td>Cache plugin, WebP, lazy loading</td></tr>
@@ -410,7 +411,7 @@ def en_services() -> tuple[str, str]:
       <span class="section-label">SEO audit</span>
       <h2>SEO audit: 40 specific points, not a PDF for the drawer</h2>
     </div>
-    <p style="max-width:720px;">An SEO audit is a systematic evaluation that answers three questions: why you are not succeeding in Google, what exactly needs fixing, and in what order. I start with a free initial audit delivered within 3 business days: the 10 biggest problems and opportunities on one page. A detailed audit is an action plan with hours and priorities, not a 60-page PDF. A detailed audit is included in the first month retainer (from 220 EUR).</p>
+    <p style="max-width:720px;">An SEO audit is a systematic evaluation that answers three questions: why you are not succeeding in Google, what exactly needs fixing, and in what order. I start with a free initial audit delivered within 3 business days: the 10 biggest problems and opportunities on one page. A detailed audit is an action plan with hours and priorities, not a 60-page PDF. A detailed audit is included in the first month retainer (from 180 EUR).</p>
     <div class="grid-2" style="align-items:start; margin-top:24px;">
       <div class="card">
         <span class="section-label">Technical (15 points)</span>
@@ -448,7 +449,7 @@ def en_services() -> tuple[str, str]:
 
     body = f"""
 {page_hero("Services", "Services that bring you customers",
-           "From technical SEO to AI visibility. Every service is part of a monthly retainer from 220 EUR; scope is agreed upon in the plan.",
+           "From technical SEO to AI visibility. Every service is part of a monthly retainer from 180 EUR; scope is agreed upon in the plan.",
            [("Home", "/en/"), ("Services", None)])}
 <section class="section"><div class="container">{en_services_grid(3)}</div></section>
     <section class="section section-alt" id="ai">
@@ -457,7 +458,7 @@ def en_services() -> tuple[str, str]:
           <span class="section-label">AI visibility</span>
           <h2>AI visibility: get recommended by ChatGPT and Gemini</h2>
         </div>
-        <p style="max-width:720px;">AI visibility means your company appears in answers from ChatGPT, Gemini, Perplexity and Google AI Overviews when a customer asks for a recommendation. I structure content so language models understand who you are, what you do and where you operate, and so they cite you. The work covers entity data, direct answers, structured data, consistent brand mentions and content that answers real buying questions. Part of monthly retainers from 220 EUR.</p>
+        <p style="max-width:720px;">AI visibility means your company appears in answers from ChatGPT, Gemini, Perplexity and Google AI Overviews when a customer asks for a recommendation. I structure content so language models understand who you are, what you do and where you operate, and so they cite you. The work covers entity data, direct answers, structured data, consistent brand mentions and content that answers real buying questions. Part of monthly retainers from 180 EUR.</p>
       </div>
     </section>
 
@@ -467,7 +468,7 @@ def en_services() -> tuple[str, str]:
           <span class="section-label">Google visibility</span>
           <h2>Google visibility: customers, not vanity traffic</h2>
         </div>
-        <p style="max-width:720px;">Google visibility means ranking for the queries your customers actually use. I start from Search Console and keyword research, fix technical blockers and write pages that answer the query better than the current top results. Part of monthly retainers from 220 EUR, with progress and results reported monthly.</p>
+        <p style="max-width:720px;">Google visibility means ranking for the queries your customers actually use. I start from Search Console and keyword research, fix technical blockers and write pages that answer the query better than the current top results. Part of monthly retainers from 180 EUR, with progress and results reported monthly.</p>
       </div>
     </section>
 
@@ -477,7 +478,7 @@ def en_services() -> tuple[str, str]:
           <span class="section-label">Google Maps visibility</span>
           <h2>Google Maps visibility: the local pack</h2>
         </div>
-        <p style="max-width:720px;">Google Maps visibility is the local pack: your Business Profile, categories, services, photos, reviews, NAP consistency and local pages. For local services this is often the fastest channel to new customers. Setup and ongoing maintenance are included in monthly retainers from 220 EUR.</p>
+        <p style="max-width:720px;">Google Maps visibility is the local pack: your Business Profile, categories, services, photos, reviews, NAP consistency and local pages. For local services this is often the fastest channel to new customers. Setup and ongoing maintenance are included in monthly retainers from 180 EUR.</p>
       </div>
     </section>
 
@@ -490,8 +491,8 @@ def en_services() -> tuple[str, str]:
     <div class="section-head"><span class="section-label">Pricing</span><h2>Simple, transparent pricing</h2></div>
     <div class="rate-band">
       <div>
-        <div class="rate-big">from 220 EUR <small>per month · stop any time</small></div>
-        <p style="margin-top:8px; max-width:520px;">Retainers: 220 EUR Starter, 290 EUR Growth, and 350 EUR Authority. SEO visibility, GEO in ChatGPT, citation and click tracking, premium tools, and AI models included.</p>
+        <div class="rate-big">from 180 EUR <small>per month · stop any time</small></div>
+        <p style="margin-top:8px; max-width:520px;">Retainers: 180 EUR Starter, 220 EUR Growth, and 290 EUR Authority. SEO visibility, GEO in ChatGPT, citation and click tracking, premium tools, and AI models included.</p>
       </div>
       <a href="/en/pricing/" class="btn btn-primary btn-lg">See the full pricing</a>
     </div>
@@ -504,13 +505,13 @@ def en_services() -> tuple[str, str]:
 </section>
 """
     html = base(market="en", path="services/", title="Services: SEO, Maps, AI visibility, e-shop SEO | Nokto Studio",
-                desc="AI visibility, Google visibility, Google Maps visibility, e-commerce SEO, audits, link building, and email marketing. Web design and PPC with our partners. Retainers from 220 EUR per month.",
+                desc="AI visibility, Google visibility, Google Maps visibility, e-commerce SEO, audits, link building, and email marketing. Web design and PPC with our partners. Retainers from 180 EUR per month.",
                 canonical=BASE + "/en/services/", body=body, prefix="../..", extra_head=ORG_SCHEMA)
     return ("en/services/index.html", html)
 
 
 EN_PACKAGES = [
-    {"name": "Starter (Smaller site / e-shop)", "price": 220,
+    {"name": "Starter (Smaller site / e-shop)", "price": 180,
      "items": ["SEO visibility: technical optimization and on-page SEO",
                "GEO visibility in ChatGPT: brand profiling and recommendations",
                "Tracking citations and clicks in Google AI and ChatGPT",
@@ -518,7 +519,7 @@ EN_PACKAGES = [
                "Premium SEO tools, AI models and reporting",
                "Monthly report and 30-minute call"],
      "cta": "/en/contact/"},
-    {"name": "Growth", "price": 290, "featured": True,
+    {"name": "Growth", "price": 220, "featured": True,
      "badge": "Most popular",
      "items": ["Everything in Starter",
                "Expanded SEO visibility and content creation",
@@ -527,7 +528,7 @@ EN_PACKAGES = [
                "Link building, internal linking and competitor analysis",
                "Monthly report and 30-minute call"],
      "cta": "/en/contact/"},
-    {"name": "Authority", "price": 350,
+    {"name": "Authority", "price": 290,
      "items": ["Everything in Growth",
                "Full-scale custom SEO visibility and content expansion",
                "GEO visibility in ChatGPT: systematic authority and entity building",
@@ -539,7 +540,7 @@ EN_PACKAGES = [
 
 EN_PRICING_FAQ = [
     ("How much does SEO cost?",
-     "Monthly retainers are 220 EUR, 290 EUR, and 350 EUR depending on scope. Each package includes SEO visibility, GEO visibility in ChatGPT, and tracking citations and clicks in Google AI and ChatGPT, premium tools and reporting. Recommended monthly scopes without lock-in."),
+     "Monthly retainers are 180 EUR, 220 EUR, and 290 EUR depending on scope. Each package includes SEO visibility, GEO visibility in ChatGPT, and tracking citations and clicks in Google AI and ChatGPT, premium tools and reporting. Recommended monthly scopes without lock-in."),
     ("Why is it more cost-effective than large agencies?",
      "No bloated offices or account manager overhead. Heavy data workflows are automated, allowing dedicated specialist time to focus strictly on results. Tool licenses and AI queries are already included in the retainer."),
     ("What is included in the price?",
@@ -555,7 +556,7 @@ EN_PRICING_FAQ = [
 
 def en_pricing() -> tuple[str, str]:
     body = f"""
-{page_hero("Pricing", "Pricing: monthly retainers from 220 EUR",
+{page_hero("Pricing", "Pricing: monthly retainers from 180 EUR",
            "Transparent monthly retainers with no lock-in contracts that you can change or stop at any time.",
            [("Home", "/en/"), ("Pricing", None)])}
 
@@ -563,8 +564,8 @@ def en_pricing() -> tuple[str, str]:
   <div class="container">
     <div class="rate-band">
       <div>
-        <div class="rate-big">from 220 EUR <small>per month</small></div>
-        <p style="margin-top:8px; max-width:560px;">Monthly retainers of 220 EUR, 290 EUR, and 350 EUR. Each package includes SEO visibility, GEO visibility in ChatGPT, and tracking citations and clicks in Google AI and ChatGPT.</p>
+        <div class="rate-big">from 180 EUR <small>per month</small></div>
+        <p style="margin-top:8px; max-width:560px;">Monthly retainers of 180 EUR, 220 EUR, and 290 EUR. Each package includes SEO visibility, GEO visibility in ChatGPT, and tracking citations and clicks in Google AI and ChatGPT.</p>
       </div>
       <a href="/en/contact/" class="btn btn-primary btn-lg">Get a quote</a>
     </div>
@@ -603,9 +604,9 @@ def en_pricing() -> tuple[str, str]:
         <span class="section-label">Example from practice</span>
         <p style="margin-bottom:14px;">A law firm website in a town of 50,000 people:</p>
         <ul class="deliv-list">
-          <li><span class="check">✓</span><span><strong>Month 1:</strong> audit + technical fixes + Google profile (Starter package, 220 EUR)</span></li>
-          <li><span class="check">✓</span><span><strong>Months 2 to 4:</strong> content pages for customer questions (Growth package, 220 EUR)</span></li>
-          <li><span class="check">✓</span><span><strong>Months 5+:</strong> maintenance, link building, comprehensive AI visibility (Authority package, 350 EUR)</span></li>
+          <li><span class="check">✓</span><span><strong>Month 1:</strong> audit + technical fixes + Google profile (Starter package, 180 EUR)</span></li>
+          <li><span class="check">✓</span><span><strong>Months 2 to 4:</strong> content pages for customer questions (Growth package, 180 EUR)</span></li>
+          <li><span class="check">✓</span><span><strong>Months 5+:</strong> maintenance, link building, comprehensive AI visibility (Authority package, 290 EUR)</span></li>
         </ul>
         <p style="margin-top:14px; font-size:0.9rem; color:var(--text-muted);">I confirm the real numbers for your website in the free audit.</p>
       </div>
@@ -627,8 +628,8 @@ def en_pricing() -> tuple[str, str]:
 </section>
 """
     faq_html = faq_schema(EN_PRICING_FAQ, BASE + "/en/pricing/")
-    html = base(market="en", path="pricing/", title="Pricing: monthly retainers from 220 EUR | Nokto Studio",
-                desc="SEO pricing with transparent monthly retainers of 220, 290 and 350 EUR. SEO visibility, GEO in ChatGPT and tracking citations and clicks in Google AI. Free audit.",
+    html = base(market="en", path="pricing/", title="Pricing: monthly retainers from 180 EUR | Nokto Studio",
+                desc="SEO pricing with transparent monthly retainers of 180, 220 and 290 EUR. SEO visibility, GEO in ChatGPT and tracking citations and clicks in Google AI. Free audit.",
                 canonical=BASE + "/en/pricing/", body=body, prefix="../..", extra_head=ORG_SCHEMA + faq_html)
     return ("en/pricing/index.html", html)
 
@@ -646,7 +647,7 @@ def en_about() -> tuple[str, str]:
         <p>My name is Simon and Nokto Studio is my studio. Years of SEO and web work for Slovak and international clients: e-shops, local businesses, media and premium brands. I built automation systems that turn SEO work into exactly what a business needs: customers.</p>
         <p>I am not a big agency, and I do not pretend to be one. The advantage: the same person who designs your strategy does the work with you. No forwarding between departments, no lost context.</p>
         <h2>How we work</h2>
-        <p>We combine two worlds: expert SEO work (technical, content, authority, AI visibility) and automation that gets more out of the same effort. That is how we can offer transparent retainers from 220 EUR per month and still focus on results, not on padding hours.</p>
+        <p>We combine two worlds: expert SEO work (technical, content, authority, AI visibility) and automation that gets more out of the same effort. That is how we can offer transparent retainers from 180 EUR per month and still focus on results, not on padding hours.</p>
       </div>
       <div>
         <img src="/assets/img/simon.png" alt="Šimon Štermenský, SEO specialist and founder of Nokto Studio" width="300" height="300" loading="lazy" style="border-radius:var(--radius-lg); border:1px solid var(--border-light);">
@@ -737,7 +738,7 @@ def en_about() -> tuple[str, str]:
 </section>
 """
     html = base(market="en", path="about/", title="About: SEO agency Nokto Studio | Simon",
-                desc="Nokto Studio: SEO agency for business owners. Who stands behind it, how we work, and why retainers from 220 EUR per month deliver measurable results.",
+                desc="Nokto Studio: SEO agency for business owners. Who stands behind it, how we work, and why retainers from 180 EUR per month deliver measurable results.",
                 canonical=BASE + "/en/about/", body=body, prefix="../..", extra_head=ORG_SCHEMA)
     return ("en/about/index.html", html)
 
@@ -828,8 +829,8 @@ def en_portfolio() -> tuple[str, str]:
     """Results: real numbers from GSC exports, AI Mode and client reports."""
     c_klient1 = _bars([38, 42, 61, 115, 145], _VIOLET_L,
                       ["Mar", "Apr", "May", "Jun", "Aug"])
-    c_klient2 = _bars([182, 293, 329, 413], _VIOLET_L, ["Jun", "Jul", "Aug", "Sep"])
     c_itc = _sparkline([40, 55, 48, 62, 58, 75, 70, 88, 95, 92, 110, 121], _VIOLET)
+    featured = featured_case_study_apparel("en")
     blocks = "".join([
         result_block(
             title="Electrical service company (client)", period="March to September 2026",
@@ -840,15 +841,6 @@ def en_portfolio() -> tuple[str, str]:
             caption="Two expert articles I wrote are cited by Google in AI answers, recommending the client to customers. A 69-page website: 9,700 to 12,000 impressions per 28 days (+24%). Chart: growth of main pages in percent.",
             source="Google Search Console, last 28 days (to September 2026)",
             partner="", market="en"),
-        result_block(
-            title="Clothing e-shop (own project)", period="Search Console + AI Mode, June to September 2026",
-            nums=[{"big": "893", "color": _VIOLET_L, "label": "impressions in Google AI Mode in 3 months"},
-                  {"big": "+80 %", "color": _VIOLET, "label": "August vs June (182 → 329)"},
-                  {"big": "413", "color": _ORANGE, "label": "clicks on the main category"}],
-            chart=c_klient2,
-            caption="Google AI Mode cites the shop daily after deploying my content. Monthly growth: June 182, July 293, August 329. Most cited: homepage and blog articles (174, 167 and 119 citations). Categories get tens of thousands of organic impressions per month. Competitors are not in AI answers yet.",
-            source="Google Search Console + Google AI Mode (citation report), June to September 2026",
-            partner="own", market="en"),
         result_block(
             title="Real estate app (client)", period="last 28 days",
             nums=[{"big": "121", "color": _VIOLET, "label": "clicks from Google (+49%)"},
@@ -874,7 +866,8 @@ def en_portfolio() -> tuple[str, str]:
            [("Home", "/en/"), ("Portfolio", None)])}
 <section class="section">
   <div class="container">
-    <div class="grid-2">{blocks}</div>
+    {featured}
+    <div class="grid-3">{blocks}</div>
   </div>
 </section>
 <section class="section">
@@ -905,7 +898,7 @@ def en_portfolio() -> tuple[str, str]:
 </section>
 """
     html = base(market="en", path="portfolio/", title="Results: SEO, Maps and AI visibility numbers | Nokto Studio",
-                desc="Real results from Google Search Console: 991 clicks and 96 AI citations for an electrical service client, 893 AI Mode impressions for a clothing e-shop, 203 clicks and orders before project completion. Numbers from practice.",
+                desc="Real results from Google Search Console: +169% Google clicks and +509% AI clicks for an apparel and accessories e-shop, 991 clicks and 96 AI citations for an electrical service client. Numbers from practice.",
                 canonical=BASE + "/en/portfolio/", body=body, prefix="../..", extra_head=ORG_SCHEMA)
     return ("en/portfolio/index.html", html)
 
@@ -945,14 +938,14 @@ def en_privacy() -> tuple[str, str]:
 def en_terms() -> tuple[str, str]:
     body = f"""
 {page_hero("Terms", "Terms of service",
-           "Simple terms without legal gymnastics: monthly retainers from 220 EUR, monthly invoicing, no lock-in.",
+           "Simple terms without legal gymnastics: monthly retainers from 180 EUR, monthly invoicing, no lock-in.",
            [("Home", "/en/"), ("Terms", None)])}
 <section class="section">
   <div class="container prose">
     <h2>1. Scope</h2>
     <p>These terms govern the collaboration between Nokto Studio ("the provider") and the client for marketing services: SEO optimization, local SEO, AI visibility, link building, email marketing and related consulting. Web design and PPC are delivered with our partners.</p>
     <h2>2. Price and invoicing</h2>
-    <p>Services are billed as monthly retainers from 220 EUR based on the agreed package (220, 290 or 350 EUR per month). Invoicing runs monthly, in arrears, based on the transparent report. Ad spend and link or third-party tool costs are passed through at the actual price, without markup.</p>
+    <p>Services are billed as monthly retainers from 180 EUR based on the agreed package (180, 220 or 290 EUR per month). Invoicing runs monthly, in arrears, based on the transparent report. Ad spend and link or third-party tool costs are passed through at the actual price, without markup.</p>
     <h2>3. Term</h2>
     <p>Collaboration runs month-to-month. Either party can end it at the end of a calendar month, in writing, without penalties.</p>
     <h2>4. Responsibility and results</h2>
@@ -965,7 +958,7 @@ def en_terms() -> tuple[str, str]:
 </section>
 """
     html = base(market="en", path="terms/", title="Terms of service | Nokto Studio",
-                desc="Terms of service of Nokto Studio: retainers from 220 EUR, monthly invoicing, no lock-in, transparent reporting.",
+                desc="Terms of service of Nokto Studio: retainers from 180 EUR, monthly invoicing, no lock-in, transparent reporting.",
                 canonical=BASE + "/en/terms/", body=body, prefix="../..", extra_head=ORG_SCHEMA)
     return ("en/terms/index.html", html)
 
