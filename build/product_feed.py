@@ -667,6 +667,7 @@ def _build_record(item: dict, *, us_mode: bool = False) -> dict:
             "target_countries": ["US"],
             "store_country": "US",
             "is_eligible_search": True,
+            "is_eligible_checkout": False,
             "product_category": item["category"],
             "seller_url": f"{BASE}/en/",
             "accepts_returns": False,
@@ -690,6 +691,7 @@ def _build_record(item: dict, *, us_mode: bool = False) -> dict:
             "target_countries": ["SK", "CZ"],
             "store_country": "SK",
             "is_eligible_search": True,
+            "is_eligible_checkout": False,
             "product_category": item["category"],
             "seller_url": f"{BASE}/",
             "accepts_returns": False,
@@ -716,7 +718,7 @@ CSV_FIELDS = [
     "item_id", "group_id", "listing_has_variations", "variant_dict", "offer_id",
     "title", "description", "url", "brand", "seller_name", "seller_url",
     "image_url", "availability", "price", "product_category",
-    "is_eligible_search", "accepts_returns", "return_policy",
+    "is_eligible_search", "is_eligible_checkout", "accepts_returns", "return_policy",
     "seller_privacy_policy", "seller_tos", "target_countries", "store_country",
 ]
 
@@ -774,7 +776,7 @@ def write_feeds(repo_root: Path) -> None:
 
         csv_path = feeds_dir / f"products{suffix}.csv"
         with csv_path.open("w", newline="", encoding="utf-8") as f:
-            writer = csv.DictWriter(f, fieldnames=CSV_FIELDS)
+            writer = csv.DictWriter(f, fieldnames=CSV_FIELDS, lineterminator="\n")
             writer.writeheader()
             for r in records:
                 row = {}
@@ -784,8 +786,10 @@ def write_feeds(repo_root: Path) -> None:
                         row[col] = ""
                     elif isinstance(val, bool):
                         row[col] = "true" if val else "false"
+                    elif col == "target_countries" and isinstance(val, list):
+                        row[col] = ",".join(str(x) for x in val)
                     elif isinstance(val, (dict, list)):
-                        row[col] = json.dumps(val, ensure_ascii=False)
+                        row[col] = json.dumps(val, ensure_ascii=False, separators=(",", ":"))
                     else:
                         row[col] = str(val)
                 writer.writerow(row)
