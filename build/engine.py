@@ -139,8 +139,14 @@ def hreflang_links(market: str, path: str) -> str:
     return "\n  ".join(links)
 
 
-def logo(market: str) -> str:
-    return f'<a href="{MARKET_HOME[market]}" class="nav-logo">{LOGO}</a>'
+def logo(market: str, with_avatar: bool = True) -> str:
+    if with_avatar:
+        avatar = (
+            '<img src="/assets/img/simon.png" alt="Šimon Štermenský" '
+            'class="nav-avatar" width="34" height="34" loading="eager">'
+        )
+        return f'<a href="{MARKET_HOME[market]}" class="nav-logo">{avatar}<span>{LOGO}</span></a>'
+    return f'<a href="{MARKET_HOME[market]}" class="nav-logo"><span>{LOGO}</span></a>'
 
 
 # ------------------------------------------------- svg icons (no emojis)
@@ -507,7 +513,7 @@ def footer(market: str, prefix: str) -> str:
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        {logo(market)}
+        {logo(market, with_avatar=False)}
         <p>{foot_intro}</p>
       </div>
       {foot_cols}
