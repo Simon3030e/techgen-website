@@ -425,3 +425,179 @@
 .roi-num { font-size: 2.6rem; font-weight: 700; letter-spacing: -0.03em; }
 .roi-num small { display: block; font-size: 0.85rem; font-weight: 500; opacity: 0.85; margin-top: 4px; }
 .roi-note { font-size: 0.92rem; opacity: 0.92; max-width: 560px; line-height: 1.6; margin: 0; }
+
+/* ---------------- Featured Case Study & Dual GSC Charts ---------------- */
+.cs-featured {
+  margin-bottom: 28px;
+}
+.cs-featured .project-card-body {
+  padding: 28px 30px;
+}
+.cs-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 18px 0 18px;
+}
+.cs-kpi {
+  background: var(--bg-2);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.cs-kpi strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 4px;
+}
+.cs-kpi span {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-2);
+  line-height: 1.35;
+}
+.cs-charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.cs-chart-card {
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  background: #fff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.cs-gsc-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  border-bottom: 1px solid var(--border-light);
+  background: #FAFBFD;
+}
+.cs-gsc-tabs {
+  display: flex;
+  align-items: stretch;
+}
+.cs-gsc-tab {
+  padding: 8px 12px;
+  border-right: 1px solid var(--border-light);
+  background: #fff;
+}
+.cs-gsc-tab.clicks { border-top: 3px solid var(--brand-cool); }
+.cs-gsc-tab.impr { border-top: 3px solid var(--brand-primary); }
+.cs-gsc-lbl {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-2);
+  white-space: nowrap;
+}
+.cs-gsc-lbl .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.cs-gsc-tab strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  color: var(--text);
+  line-height: 1.2;
+}
+.cs-gsc-tab small {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--brand-cool-deep);
+}
+.cs-gsc-title {
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text);
+  text-align: right;
+}
+.cs-chart-body {
+  padding: 10px 10px 6px;
+}
+.cs-chart-body svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.cs-milestones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: var(--bg-2);
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  font-size: 0.78rem;
+  color: var(--text-2);
+}
+.cs-ms-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.cs-ms-item strong { color: var(--text); }
+.cs-ms-badge {
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.cs-ms-badge.coop {
+  background: #FDEBE8;
+  color: #C93A25;
+  border: 1px solid rgba(247, 89, 64, 0.35);
+}
+.cs-ms-badge.change {
+  background: #F0EAFB;
+  color: #5733A6;
+}
+.cs-work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 16px;
+}
+.cs-step {
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 14px 16px;
+  background: #fff;
+}
+.cs-step h4 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--brand-primary-deep);
+  margin-bottom: 6px;
+}
+.cs-step p {
+  font-size: 0.84rem;
+  color: var(--text-2);
+  line-height: 1.5;
+  margin: 0;
+}
+@media (max-width: 900px) {
+  .cs-kpi-grid { grid-template-columns: repeat(2, 1fr); }
+  .cs-charts-grid { grid-template-columns: 1fr; }
+  .cs-work-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .cs-featured .project-card-body { padding: 20px 16px; }
+  .cs-gsc-topbar { flex-direction: column; }
+  .cs-gsc-title { padding: 6px 12px; text-align: left; border-top: 1px solid var(--border-light); }
+}

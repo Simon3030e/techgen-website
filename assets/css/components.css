@@ -351,7 +351,7 @@
 
 /* results screenshot comparison */
 .rs-shot-grid {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+  display: grid; grid-template-columns: 1fr; gap: 16px;
   background: #FAFAFA; border: 1px solid var(--border-light);
   border-radius: 14px; padding: 16px; margin: 4px 0 10px;
 }
@@ -461,8 +461,8 @@
 }
 .cs-charts-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  grid-template-columns: 1fr;
+  gap: 18px;
 }
 .cs-chart-card {
   border: 1px solid var(--border-light);

@@ -12,6 +12,8 @@ assets/js/nav.js, forms.js and animations.js still find their hooks.
 """
 import html as _html
 from case_apparel_data import slider_case_study_apparel, featured_case_study_apparel
+from case_kids_data import slider_case_study_kids, featured_case_study_kids
+from case_boris_data import render_boris_case_card
 
 # ---------------------------------------------------------------- constants
 
@@ -974,9 +976,10 @@ def results_slider(market: str) -> str:
         market)
 
     s0 = slider_case_study_apparel(market)
-    slides = "".join([s0, s1, s2, s3, s4, s5])
+    s0b = slider_case_study_kids(market)
+    slides = "".join([s0, s0b, s1, s2, s3, s4, s5])
     dots = '<span class="rs-dot active" data-i="0"></span>' + \
-           "".join(f'<span class="rs-dot" data-i="{i}"></span>' for i in range(1, 6))
+           "".join(f'<span class="rs-dot" data-i="{i}"></span>' for i in range(1, 7))
     return f"""
 <section class="section section-alt" id="vysledky">
   <div class="container">

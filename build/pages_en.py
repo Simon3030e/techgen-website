@@ -2,7 +2,8 @@
 """Nokto Studio - EN core pages (secondary market; projects stay as legacy pages)."""
 from engine import (base, page_hero, cta_band, faq_block, faq_schema,
                     steps_block, benefit_cards, price_cards, results_slider, result_block,
-                    featured_case_study_apparel,
+                    featured_case_study_apparel, featured_case_study_kids,
+                    render_boris_case_card,
                     partner_logo_card, ORG_SCHEMA, EMAIL, BASE, gicon, PHONE_TEL, PHONE_DISPLAY,
                     _bars, _sparkline, _VIOLET_L, _VIOLET, _ORANGE, _CERULEAN)
 
@@ -827,47 +828,44 @@ def en_faq() -> tuple[str, str]:
 
 def en_portfolio() -> tuple[str, str]:
     """Results: real numbers from GSC exports, AI Mode and client reports."""
-    c_klient1 = _bars([38, 42, 61, 115, 145], _VIOLET_L,
-                      ["Mar", "Apr", "May", "Jun", "Aug"])
     c_itc = _sparkline([40, 55, 48, 62, 58, 75, 70, 88, 95, 92, 110, 121], _VIOLET)
-    featured = featured_case_study_apparel("en")
-    blocks = "".join([
-        result_block(
-            title="Electrical service company (client)", period="March to September 2026",
-            nums=[{"big": "991", "color": _VIOLET, "label": "clicks from Google in 28 days (+6%)"},
-                  {"big": "72 873", "color": _ORANGE, "label": "impressions in 28 days (+3%)"},
-                  {"big": "96", "color": _VIOLET_L, "label": "citations in AI answers"}],
-            chart=c_klient1,
-            caption="Two expert articles I wrote are cited by Google in AI answers, recommending the client to customers. A 69-page website: 9,700 to 12,000 impressions per 28 days (+24%). Chart: growth of main pages in percent.",
-            source="Google Search Console, last 28 days (to September 2026)",
-            partner="", market="en"),
-        result_block(
-            title="Real estate app (client)", period="last 28 days",
-            nums=[{"big": "121", "color": _VIOLET, "label": "clicks from Google (+49%)"},
-                  {"big": "4 390", "color": _ORANGE, "label": "impressions (+43%)"},
-                  {"big": "+142 %", "color": _VIOLET_L, "label": "top page growth"}],
-            chart=c_itc,
-            caption="SEO from scratch: technical SEO and content in the first month of work, and Google started bringing customers right away.",
-            source="Google Search Console",
-            partner="own", market="en"),
-        result_block(
-            title="Measurement devices e-shop (client)", period="January to September 2026, rework in progress",
-            nums=[{"big": "203", "color": _VIOLET, "label": "clicks from Google since launch"},
-                  {"big": "3 266", "color": _ORANGE, "label": "impressions since launch"},
-                  {"big": "2", "color": _VIOLET_L, "label": "orders even before project completion"}],
-            chart=_sparkline([12, 33, 203, 380, 620, 900], _VIOLET),
-            caption="E-shop with energy monitoring products. Orders came in even before the one-time project was finished: the site gets orders from organic search while the rework is still running. Average position 10.0, CTR 6.2 %. After the new version launches, we expect multiplied growth.",
-            source="Google Search Console, January to September 2026",
-            partner="flamia", market="en"),
+    featured_apparel = featured_case_study_apparel("en")
+    featured_kids = featured_case_study_kids("en")
+    boris_cards = "".join([
+        render_boris_case_card("servisprofi", "en"),
+        render_boris_case_card("energomonitor", "en"),
     ])
+    itc_card = result_block(
+        title="Real estate app (client)", period="last 28 days",
+        nums=[{"big": "121", "color": _VIOLET, "label": "clicks from Google (+49%)"},
+              {"big": "4,390", "color": _ORANGE, "label": "impressions (+43%)"},
+              {"big": "+142%", "color": _VIOLET_L, "label": "top page growth"}],
+        chart=c_itc,
+        caption="SEO from scratch: technical SEO and content in the first month of work, and Google started bringing customers right away.",
+        source="Google Search Console",
+        partner="own", market="en")
+    next_card = """
+<div class="project-card card-hover" style="background:var(--bg-2);">
+  <div class="project-card-body">
+    <div class="rs-head">
+      <div><h3>Your website could be next</h3><span class="rs-period">Initial audit within 1 to 2 business days</span></div>
+      <span class="project-tag tag-cerulean">Free audit</span>
+    </div>
+    <p style="margin-top:16px;">I will review your Google Search Console, technical site health, local Google Business Profile, and how ChatGPT and Google AI currently cite your brand.</p>
+    <p>You get a prioritized action list backed by real numbers before any invoice.</p>
+    <a href="/en/contact/?audit=1" class="btn btn-primary" style="margin-top:auto;">Request free website audit</a>
+  </div>
+</div>"""
     body = f"""
 {page_hero("Portfolio", "How I helped clients grow in Google and AI search",
-           "By writing content and fixing technical issues on the website. Results from Google Search Console and Google AI Mode.",
+           "By writing content and fixing technical issues on the website. Results from Google Search Console, Google Analytics 4, and Google AI Mode.",
            [("Home", "/en/"), ("Portfolio", None)])}
 <section class="section">
   <div class="container">
-    {featured}
-    <div class="grid-3">{blocks}</div>
+    {featured_apparel}
+    {featured_kids}
+    <div class="grid-2" style="margin-bottom:28px;">{boris_cards}</div>
+    <div class="grid-2">{itc_card}{next_card}</div>
   </div>
 </section>
 <section class="section">
@@ -880,13 +878,13 @@ def en_portfolio() -> tuple[str, str]:
     <div class="grid-2">
       <div class="benefit-card card-hover">
         <span class="benefit-icon">{gicon("grow", "#9B6FD9", 26)}</span>
-        <h3>E-shop: cooperation continues</h3>
-        <p>The client was happy with the first e-shop, so we are now doing a rework: more products and better SEO.</p>
+        <h3>E-commerce: results from month one</h3>
+        <p>Clients see measurable impact early on: our kids footwear and toys e-shop doubled organic GA4 purchases (+100%) and lifted AI Search clicks +54% in month one.</p>
       </div>
       <div class="benefit-card card-hover">
         <span class="benefit-icon">{gicon("ai", "#6A3FC4", 26)}</span>
         <h3>Electrical service: monthly cooperation runs</h3>
-        <p>991 clicks and 96 citations in AI answers in the last 28 days. The report comes out every month with numbers.</p>
+        <p>8,234 clicks and +192% growth in weekly AI citations after pivoting to B2B engineering. Reports go out every month with real numbers.</p>
       </div>
     </div>
   </div>
@@ -898,7 +896,7 @@ def en_portfolio() -> tuple[str, str]:
 </section>
 """
     html = base(market="en", path="portfolio/", title="Results: SEO, Maps and AI visibility numbers | Nokto Studio",
-                desc="Real results from Google Search Console: +169% Google clicks and +509% AI clicks for an apparel and accessories e-shop, 991 clicks and 96 AI citations for an electrical service client. Numbers from practice.",
+                desc="Real results from Google Search Console, GA4 and GBP: +169% Google clicks and +509% AI clicks for an apparel e-shop, +54% AI clicks and +100% organic purchases for a kids e-shop, +192% AI citations for B2B electrical services.",
                 canonical=BASE + "/en/portfolio/", body=body, prefix="../..", extra_head=ORG_SCHEMA)
     return ("en/portfolio/index.html", html)
 

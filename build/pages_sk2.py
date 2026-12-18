@@ -4,7 +4,8 @@ import re
 
 from engine import (base, page_hero, cta_band, faq_block, faq_schema,
                     article_schema, steps_block, results_slider, result_block,
-                    featured_case_study_apparel,
+                    featured_case_study_apparel, featured_case_study_kids,
+                    render_boris_case_card,
                     ORG_SCHEMA, EMAIL, BASE, gicon, PHONE_TEL, PHONE_DISPLAY,
                     _bars, _sparkline, _VIOLET_L, _VIOLET, _ORANGE, _CERULEAN, _donut)
 
@@ -119,48 +120,45 @@ def jak_pracujeme() -> tuple[str, str]:
 
 def vysledky() -> tuple[str, str]:
     """Results page: real numbers from GSC exports, AI Mode and client reports."""
-    c_klient1 = _bars([38, 42, 61, 115, 145], _VIOLET_L,
-                      ["marec", "apríl", "máj", "jún", "aug"])
     c_itc = _sparkline([40, 55, 48, 62, 58, 75, 70, 88, 95, 92, 110, 121], _VIOLET)
-    featured = featured_case_study_apparel("sk")
-    blocks = "".join([
-        result_block(
-            title="Elektroservis (klient)", period="marec až september 2026",
-            nums=[{"big": "991", "color": _VIOLET, "label": "klikov z Google za 28 dní (+6 %)"},
-                  {"big": "72 873", "color": _ORANGE, "label": "zobrazení za 28 dní (+3 %)"},
-                  {"big": "96", "color": _VIOLET_L, "label": "citácií v AI odpovediach"}],
-            chart=c_klient1,
-            caption="Dva expertné články, ktoré som napísal, Google cituje v AI odpovediach a odporúča klienta zákazníkom. Web 69 stránok: 9 700 → 12 000 zobrazení za 28 dní (+24 %). Graf: rast hlavných stránok v percentách.",
-            source="Google Search Console, posledných 28 dní (k septembru 2026)",
-            partner="", market="sk"),
-        result_block(
-            title="Aplikácia pre reality (klient)", period="posledných 28 dní",
-            nums=[{"big": "121", "color": _VIOLET, "label": "klikov z Google (+49 %)"},
-                  {"big": "4 390", "color": _ORANGE, "label": "zobrazení (+43 %)"},
-                  {"big": "+142 %", "color": _VIOLET_L, "label": "rast hlavnej stránky"}],
-            chart=c_itc,
-            caption="SEO od nuly: technické SEO a obsah v prvom mesiaci spolupráce, Google začal prinášať zákazníkov hneď.",
-            source="Google Search Console",
-            partner="own", market="sk"),
-        result_block(
-            title="E-shop s meracími zariadeniami (klient)", period="január až september 2026, rework v priebehu",
-            nums=[{"big": "203", "color": _VIOLET, "label": "klikov z Google od založenia"},
-                  {"big": "3 266", "color": _ORANGE, "label": "zobrazení od založenia"},
-                  {"big": "2", "color": _VIOLET_L, "label": "zákazky ešte pred dokončením projektu"}],
-            chart=_sparkline([12, 33, 203, 380, 620, 900], _VIOLET),
-            caption="E-shop s produktmi na monitorovanie energie. Zákazky prišli ešte pred dokončením one-time projektu: web dostáva objednávky z organického vyhľadávania aj napriek tomu, že rework sa tek prebieha. Pozícia v priemere 10,0, CTR 6,2 %. Po nasadení novej verzie očakávame násobný rast.",
-            source="Google Search Console, január až september 2026",
-            partner="flamia", market="sk"),
+    featured_apparel = featured_case_study_apparel("sk")
+    featured_kids = featured_case_study_kids("sk")
+    boris_cards = "".join([
+        render_boris_case_card("servisprofi", "sk"),
+        render_boris_case_card("energomonitor", "sk"),
     ])
+    itc_card = result_block(
+        title="Aplikácia pre reality (klient)", period="posledných 28 dní",
+        nums=[{"big": "121", "color": _VIOLET, "label": "klikov z Google (+49 %)"},
+              {"big": "4 390", "color": _ORANGE, "label": "zobrazení (+43 %)"},
+              {"big": "+142 %", "color": _VIOLET_L, "label": "rast hlavnej stránky"}],
+        chart=c_itc,
+        caption="SEO od nuly: technické SEO a obsah v prvom mesiaci spolupráce, Google začal prinášať zákazníkov hneď.",
+        source="Google Search Console",
+        partner="own", market="sk")
+    next_card = """
+<div class="project-card card-hover" style="background:var(--bg-2);">
+  <div class="project-card-body">
+    <div class="rs-head">
+      <div><h3>Váš web môže byť ďalší príbeh</h3><span class="rs-period">Vstupný audit do 1 až 2 dní</span></div>
+      <span class="project-tag tag-cerulean">Bezplatný audit</span>
+    </div>
+    <p style="margin-top:16px;">Pozriem sa na váš Google Search Console, technický stav webu, lokálny Google profil aj to, ako vás dnes odporúča ChatGPT a Google AI.</p>
+    <p>Dostanete konkrétny zoznam priorít s číslami, ešte pred začatím spolupráce.</p>
+    <a href="/sk/kontakt/?audit=1" class="btn btn-primary" style="margin-top:auto;">Chcem bezplatný audit webu</a>
+  </div>
+</div>"""
     body = f"""
 {page_hero("Výsledky", "Ako som pomohol klientom rásť v Google a AI vyhľadávaní",
-           "Písaním obsahu a opravami technických vecí na webe. Výsledky z Google Search Console a Google AI Mode.",
+           "Písaním obsahu a opravami technických vecí na webe. Výsledky z Google Search Console, Google Analytics 4 a Google AI Mode.",
            [("Domov", "/"), ("Výsledky", None)])}
 
 <section class="section">
   <div class="container">
-    {featured}
-    <div class="grid-3">{blocks}</div>
+    {featured_apparel}
+    {featured_kids}
+    <div class="grid-2" style="margin-bottom:28px;">{boris_cards}</div>
+    <div class="grid-2">{itc_card}{next_card}</div>
     <p style="text-align:center; margin-top:28px; color:var(--text-muted); font-size:0.9rem;">
       Ďalšie výsledky a referencie na žiadosť, vrátane kontaktov na klientov. Klientov citujem len s ich súhlasom.
     </p>
@@ -177,13 +175,13 @@ def vysledky() -> tuple[str, str]:
     <div class="grid-2">
       <div class="benefit-card card-hover">
         <span class="benefit-icon">{gicon("grow", "#9B6FD9", 26)}</span>
-        <h3>E-shop: spolupráca pokračuje</h3>
-        <p>Zákazník bol spokojný s prvým e-shopom, takže teraz robíme rework: viac produktov a lepšie SEO.</p>
+        <h3>E-shopy: spolupráca pokračuje</h3>
+        <p>Prvé výsledky prichádzajú už v úvodných mesiacoch: pri detskom e-shope stúpli organické nákupy o +100 % a AI kliky o +54 % už v prvom mesiaci.</p>
       </div>
       <div class="benefit-card card-hover">
         <span class="benefit-icon">{gicon("ai", "#6A3FC4", 26)}</span>
         <h3>Elektroservis: mesačná spolupráca beží</h3>
-        <p>991 klikov a 96 citácií v AI odpovediach za posledných 28 dní. Report vychádza každý mesiac s číslami.</p>
+        <p>8 234 kliknutí a +192 % rast týždenných citácií v AI odpovediach po obrate k B2B inžinieringu. Report vychádza každý mesiac s číslami.</p>
       </div>
     </div>
   </div>
@@ -233,7 +231,7 @@ def vysledky() -> tuple[str, str]:
 </section>
 """
     html = base(market="sk", path="vysledky/", title="Výsledky SEO: kliky, zobrazenia, AI citácie | Nokto Studio",
-                desc="Reálne výsledky z Google Search Console: +169 % klikov v Google a +509 % AI klikov pre e-shop s oblečením a doplnkami, 991 klikov a 96 citácií v AI odpovediach pre elektroservis. Čísla z praxe.",
+                desc="Reálne výsledky z Google Search Console, GA4 a GBP: +169 % klikov a +509 % AI klikov pre e-shop s oblečením, +54 % AI klikov a +100 % organických nákupov pre detský e-shop, +192 % AI citácií pre elektroservis.",
                 canonical=BASE + "/sk/vysledky/", body=body, prefix="../..", extra_head=ORG_SCHEMA)
     return ("sk/vysledky/index.html", html)
 

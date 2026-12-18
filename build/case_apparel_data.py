@@ -201,8 +201,8 @@ def _build_svg(rows: list[tuple[str, int, int]], market: str, is_ai: bool, uid: 
     months = _MONTHS_SHORT[market]
     rolled = _fill_and_roll(rows)
     n = len(rolled)
-    w, h = 540, 195
-    pad_l, pad_r, pad_t, pad_b = 34, 42, 26, 22
+    w, h = 760, 185
+    pad_l, pad_r, pad_t, pad_b = 38, 46, 26, 22
     pw = w - pad_l - pad_r
     ph = h - pad_t - pad_b
 
@@ -271,17 +271,18 @@ def _build_svg(rows: list[tuple[str, int, int]], market: str, is_ai: bool, uid: 
     parts.append(f'<line x1="{coop_x:.1f}" y1="{pad_t - 3}" x2="{coop_x:.1f}" y2="{pad_t + ph}" stroke="#F75940" stroke-width="1.8" stroke-dasharray="4,3"/>')
     parts.append(f'<circle cx="{coop_x:.1f}" cy="{y_c(rolled[coop_idx][1]):.1f}" r="3.8" fill="#F75940" stroke="#fff" stroke-width="1.4"/>')
 
+    gb_txt = html.escape(c["a_growth"] if is_ai else c["g_growth"])
+    gb_w = 128
+    gb_x = pad_l + pw - gb_w - 2
+
     pill_txt = html.escape(c["coop_pill"])
-    pw_pill = 132
-    px = max(pad_l + 2, min(coop_x - 10, pad_l + pw - pw_pill - 102))
+    pw_pill = 140
+    px = max(pad_l + 2, min(coop_x - 10, gb_x - pw_pill - 8))
     parts.append(
         f'<rect x="{px:.1f}" y="2" width="{pw_pill}" height="17" rx="8.5" fill="#FDEBE8" stroke="#F75940" stroke-width="1"/>'
         f'<text x="{px + pw_pill/2:.1f}" y="13.5" text-anchor="middle" font-size="8.2" font-weight="800" fill="#C93A25">{pill_txt}</text>'
     )
 
-    gb_txt = html.escape(c["a_growth"] if is_ai else c["g_growth"])
-    gb_w = 114
-    gb_x = pad_l + pw - gb_w - 2
     parts.append(
         f'<rect x="{gb_x:.1f}" y="2" width="{gb_w}" height="17" rx="8.5" fill="#F0EAFB"/>'
         f'<text x="{gb_x + gb_w/2:.1f}" y="13.5" text-anchor="middle" font-size="8.1" font-weight="800" fill="#6A3FC4">{gb_txt}</text>'
