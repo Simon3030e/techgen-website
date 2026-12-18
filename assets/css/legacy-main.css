@@ -165,8 +165,16 @@ p  { color: var(--text-2); }
 }
 .nav-logo {
   font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em;
-  color: var(--text); display: flex; align-items: baseline;
+  color: var(--text); display: inline-flex; align-items: center; gap: 10px;
   white-space: nowrap; flex-shrink: 0;
+}
+.nav-avatar {
+  width: 34px; height: 34px; border-radius: 50%;
+  object-fit: cover; object-position: center top;
+  background: var(--surface-tint);
+  border: 2px solid var(--brand-primary);
+  box-shadow: 0 2px 6px rgba(122, 80, 214, 0.22);
+  flex-shrink: 0;
 }
 .nav-logo:hover { color: var(--text); }
 .logo-n { color: var(--brand-primary); }
@@ -211,6 +219,14 @@ p  { color: var(--text-2); }
   .hamburger { display: flex; }
   .nav { height: 60px; }
   .nav-mobile { top: 60px; }
+}
+@media (max-width: 520px) {
+  .nav { gap: 8px; }
+  .nav-logo { font-size: 1.08rem; gap: 7px; }
+  .nav-avatar { width: 28px; height: 28px; }
+  .nav-right { gap: 6px; }
+  .lang-toggle { gap: 2px; font-size: 0.78rem; }
+  .lang-btn { padding: 3px 4px; }
 }
 
 /* ===== HERO ===== */

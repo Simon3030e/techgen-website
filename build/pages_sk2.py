@@ -5,7 +5,7 @@ import re
 from engine import (base, page_hero, cta_band, faq_block, faq_schema,
                     article_schema, steps_block, results_slider, result_block,
                     featured_case_study_apparel, featured_case_study_kids,
-                    render_boris_case_card,
+                    featured_case_study_servisprofi, render_boris_case_card,
                     ORG_SCHEMA, EMAIL, BASE, gicon, PHONE_TEL, PHONE_DISPLAY,
                     _bars, _sparkline, _VIOLET_L, _VIOLET, _ORANGE, _CERULEAN, _donut)
 
@@ -123,10 +123,8 @@ def vysledky() -> tuple[str, str]:
     c_itc = _sparkline([40, 55, 48, 62, 58, 75, 70, 88, 95, 92, 110, 121], _VIOLET)
     featured_apparel = featured_case_study_apparel("sk")
     featured_kids = featured_case_study_kids("sk")
-    boris_cards = "".join([
-        render_boris_case_card("servisprofi", "sk"),
-        render_boris_case_card("energomonitor", "sk"),
-    ])
+    featured_servis = featured_case_study_servisprofi("sk")
+    energo_card = render_boris_case_card("energomonitor", "sk")
     itc_card = result_block(
         title="Aplikácia pre reality (klient)", period="posledných 28 dní",
         nums=[{"big": "121", "color": _VIOLET, "label": "klikov z Google (+49 %)"},
@@ -136,18 +134,6 @@ def vysledky() -> tuple[str, str]:
         caption="SEO od nuly: technické SEO a obsah v prvom mesiaci spolupráce, Google začal prinášať zákazníkov hneď.",
         source="Google Search Console",
         partner="own", market="sk")
-    next_card = """
-<div class="project-card card-hover" style="background:var(--bg-2);">
-  <div class="project-card-body">
-    <div class="rs-head">
-      <div><h3>Váš web môže byť ďalší príbeh</h3><span class="rs-period">Vstupný audit do 1 až 2 dní</span></div>
-      <span class="project-tag tag-cerulean">Bezplatný audit</span>
-    </div>
-    <p style="margin-top:16px;">Pozriem sa na váš Google Search Console, technický stav webu, lokálny Google profil aj to, ako vás dnes odporúča ChatGPT a Google AI.</p>
-    <p>Dostanete konkrétny zoznam priorít s číslami, ešte pred začatím spolupráce.</p>
-    <a href="/sk/kontakt/?audit=1" class="btn btn-primary" style="margin-top:auto;">Chcem bezplatný audit webu</a>
-  </div>
-</div>"""
     body = f"""
 {page_hero("Výsledky", "Ako som pomohol klientom rásť v Google a AI vyhľadávaní",
            "Písaním obsahu a opravami technických vecí na webe. Výsledky z Google Search Console, Google Analytics 4 a Google AI Mode.",
@@ -157,8 +143,8 @@ def vysledky() -> tuple[str, str]:
   <div class="container">
     {featured_apparel}
     {featured_kids}
-    <div class="grid-2" style="margin-bottom:28px;">{boris_cards}</div>
-    <div class="grid-2">{itc_card}{next_card}</div>
+    {featured_servis}
+    <div class="grid-2">{energo_card}{itc_card}</div>
     <p style="text-align:center; margin-top:28px; color:var(--text-muted); font-size:0.9rem;">
       Ďalšie výsledky a referencie na žiadosť, vrátane kontaktov na klientov. Klientov citujem len s ich súhlasom.
     </p>
@@ -180,8 +166,8 @@ def vysledky() -> tuple[str, str]:
       </div>
       <div class="benefit-card card-hover">
         <span class="benefit-icon">{gicon("ai", "#6A3FC4", 26)}</span>
-        <h3>Elektroservis: mesačná spolupráca beží</h3>
-        <p>8 234 kliknutí a +192 % rast týždenných citácií v AI odpovediach po obrate k B2B inžinieringu. Report vychádza každý mesiac s číslami.</p>
+        <h3>Elektroservis: novembrový rastový skok</h3>
+        <p>+91 % klikov v Google Search (2 110/mes.) a +139 % klikov z Google AI výsledkov (742/mes.) po preklopení obsahu na B2B služby.</p>
       </div>
     </div>
   </div>

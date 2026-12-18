@@ -25,10 +25,13 @@ sys.path.insert(0, str(REPO / "build"))
 
 import pages_sk as sk          # noqa: E402
 import pages_sk2 as sk2        # noqa: E402
+import pages_sk_extra as ske   # noqa: E402
 import pages_cz as cz          # noqa: E402
 import pages_cz2 as cz2        # noqa: E402
+import pages_cz_extra as cze   # noqa: E402
 import pages_en as en          # noqa: E402
 import pages_en2 as en2        # noqa: E402
+from product_feed import write_feeds  # noqa: E402
 from engine import (BASE, HREFLANG_PAIR, EN_PAIR, EN_PAIR_REV, CZ_PATHS,  # noqa: E402
                     MARKET_HOME, MARKET_ROOTS)
 
@@ -47,6 +50,12 @@ add(sk.eshop_seo())
 add(sk.seo_wordpress())
 add(sk.audit_seo())
 add(sk.linkbuilding())
+add(ske.ppc_reklama())
+add(ske.email_marketing())
+add(ske.tvorba_webov())
+add(ske.tvorba_eshopov())
+add(ske.seo_copywriting())
+add(ske.analytika_automatizacia())
 add(sk.cennik())
 add(sk2.jak_pracujeme())
 add(sk2.vysledky())
@@ -81,6 +90,12 @@ add(cz.cz_eshop_seo())
 add(cz.cz_seo_wordpress())
 add(cz.cz_audit())
 add(cz.cz_linkbuilding())
+add(cze.cz_ppc_reklama())
+add(cze.cz_email_marketing())
+add(cze.cz_tvorba_webu())
+add(cze.cz_tvorba_eshopu())
+add(cze.cz_seo_copywriting())
+add(cze.cz_analytika_automatizace())
 add(cz.cz_cenik())
 add(cz.cz_jak_pracujeme())
 add(cz.cz_vysledky())
@@ -132,6 +147,12 @@ SK_ENTRIES = [
     ("sluzby/seo-pre-wordpress/",         "0.8"),
     ("sluzby/seo-audit/",                 "0.8"),
     ("sluzby/linkbuilding/",              "0.7"),
+    ("sluzby/ppc-reklama/",               "0.8"),
+    ("sluzby/email-marketing/",           "0.8"),
+    ("sluzby/tvorba-webov/",              "0.8"),
+    ("sluzby/tvorba-eshopov/",            "0.8"),
+    ("sluzby/seo-copywriting/",           "0.8"),
+    ("sluzby/analytika-a-automatizacia/", "0.8"),
     ("jak-pracujeme/",      "0.8"),
     ("vysledky/",           "0.7"),
     ("faq/",                "0.6"),
@@ -291,6 +312,7 @@ if __name__ == "__main__":
     write_pages()
     write_sitemap()
     write_robots()
+    write_feeds(REPO)
     write_legacy_css()
     relink_legacy_pages()
     print("Done.")

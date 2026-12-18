@@ -4,7 +4,7 @@ from engine import (base, page_hero, cta_band, faq_block, faq_schema,
                     steps_block, price_cards, benefit_cards, schema_service,
                     results_slider, result_block, partner_logo_card, related_block,
                     featured_case_study_apparel, featured_case_study_kids,
-                    render_boris_case_card,
+                    featured_case_study_servisprofi, render_boris_case_card,
                     ORG_SCHEMA_CZ, EMAIL, BASE, PHONE_TEL, PHONE_DISPLAY, gicon, _bars, _sparkline,
                     _VIOLET_L, _VIOLET, _ORANGE, _CERULEAN)
 
@@ -127,19 +127,33 @@ CZ_PILLARS = [
 ]
 CZ_SUPPORT = [
     ("/cz/sluzby/seo-pre-eshopy/", "SEO pro e-shopy",
-     "Více prodeje z kategorií a produktů. Shoptet, Marketplace, Google Shopping.", "shop", "#1DACD6"),
+     "Více prodeje z kategorií a produktů (Shoptet, WooCommerce, Google Shopping).", "shop", "#1DACD6"),
     ("/cz/sluzby/seo-pre-wordpress/", "SEO pro WordPress",
-     "Rychlost, pluginy, schéma a struktura. WordPress web, který Google zařadí výš.", "code", "#6A3FC4"),
-    ("/cz/sluzby/seo-audit/", "SEO audit a analýza",
-     "Přesný obraz toho, co váš web brzdí, s akčním plánem podle priorit.", "audit", "#6A3FC4"),
-    ("/cz/sluzby/linkbuilding/", "Linkbuilding",
-     "Zpětné odkazy a autorita, bez kterých se nahoru nedostanete.", "link", "#F75940"),
+     "Rychlost, Rank Math/Yoast, schéma a struktura. WordPress web, který Google zařadí výš.", "code", "#6A3FC4"),
+    ("/cz/sluzby/seo-audit/", "SEO audit a analýza KWs",
+     "40bodový audit, analýza klíčových slov (AKW) a akční plán podle priorit.", "audit", "#6A3FC4"),
+    ("/cz/sluzby/linkbuilding/", "Linkbuilding a PR",
+     "Bezpečné zpětné odkazy, PR články a audit link profilu bez spamu.", "link", "#F75940"),
+]
+CZ_EXTENDED = [
+    ("/cz/sluzby/ppc-reklama/", "PPC a Google Ads",
+     "Nastavení a správa Google Ads, Google Shopping a Performance Max s důrazem na zisk a PNO.", "target", "#1DACD6"),
+    ("/cz/sluzby/email-marketing/", "E-mail marketing",
+     "SmartEmailing, Ecomail a Klaviyo: opuštěný košík, automatizace, newslettery a SPF/DKIM/DMARC.", "mail", "#9B6FD9"),
+    ("/cz/sluzby/tvorba-webu/", "Tvorba webů",
+     "Rychlé firemní weby, WordPress na klíč, konverzní landing pages a redesign bez ztráty SEO.", "web", "#6A3FC4"),
+    ("/cz/sluzby/tvorba-eshopu/", "Tvorba e-shopů",
+     "Spuštění Shoptet a WooCommerce e-shopu, migrace s 301 mapou a správa produktových feedů.", "shop", "#F75940"),
+    ("/cz/sluzby/seo-copywriting/", "SEO copywriting",
+     "Odborné SEO články, texty kategorií a 10sekční produktové popisky pro Google i AI Mode.", "audit", "#6A3FC4"),
+    ("/cz/sluzby/analytika-a-automatizace/", "GA4, CRO a AI feedy",
+     "Měření konverzí GA4/GTM, CRO audit, ChatGPT Product Feed a firemní AI automatizace.", "bolt", "#1DACD6"),
 ]
 CZ_PARTNERS = [
-    ("https://flamia.studio", "flamia.png", "Web dizajn: Flamia Studio",
-     "Web na míru, který se najde a prodává. Dizajn a vývoj řeší náš partner Flamia Studio."),
-    ("https://peterkocur.sk", "peterkocur.png", "PPC reklama: Peter Kocur",
-     "Google Ads pro okamžité výsledky, než SEO nabere tempo. Vede ho můj partner Petr Kocur."),
+    ("https://flamia.studio", "flamia.png", "Web design partner: Flamia Studio",
+     "Rozsáhlejší designová řešení a grafiku řešíme v tandemu s partnerem Flamia Studio."),
+    ("https://peterkocur.sk", "peterkocur.png", "PPC partner: Peter Kocur",
+     "U velkých výkonnostních rozpočtů spolupracuji s ověřeným PPC partnerem Petrem Kocurem."),
 ]
 
 
@@ -159,13 +173,17 @@ def cz_services_grid(cols: int = 3) -> str:
                       for i, s in enumerate(CZ_PILLARS))
     support = "".join(_cz_card(*s, ["tag-cerulean", "tag-violet", "tag-orange", "tag-violet-light"][i], (i + 1) * 100)
                       for i, s in enumerate(CZ_SUPPORT))
+    extended = "".join(_cz_card(*s, ["tag-cerulean", "tag-violet-light", "tag-violet", "tag-orange", "tag-violet", "tag-cerulean"][i], ((i % 3) + 1) * 100)
+                       for i, s in enumerate(CZ_EXTENDED))
     partners = "".join(partner_logo_card(href, logo, title, text, (i + 1) * 100)
                        for i, (href, logo, title, text) in enumerate(CZ_PARTNERS))
     return (f'<div class="grid-3">{pillars}</div>'
-            f'<h3 style="margin:42px 0 22px;">K tomu i podpůrné služby</h3>'
-            f'<div class="grid-3">{support}</div>'
-            f'<h3 style="margin:42px 0 22px;">Doplňkové služby od partnerů</h3>'
-            f'<p style="max-width:720px; margin:0 0 20px; color:var(--text-muted);">Tvorbu webu a PPC reklamu neřeším sám. Nabízím je v tandemu s ověřenými partnery, se kterými pracuji na jednom projektu.</p>'
+            f'<h3 style="margin:42px 0 22px;">Specializované SEO služby</h3>'
+            f'<div class="grid-4">{support}</div>'
+            f'<h3 style="margin:42px 0 22px;">PPC reklama, e-mail marketing, tvorba webů, e-shopů a AI</h3>'
+            f'<div class="grid-3">{extended}</div>'
+            f'<h3 style="margin:42px 0 22px;">Rozšířená partnerská kapacita</h3>'
+            f'<p style="max-width:720px; margin:0 0 20px; color:var(--text-muted);">Kromě balíčků Nokto Studio spolupracuji při náročných designech a velkých rozpočtech i s ověřenými partnery na jednom projektu.</p>'
             f'<div class="partner-band">{partners}</div>')
 
 
@@ -1476,19 +1494,24 @@ CZ_CENIK_FAQ = [
 
 
 def cz_cenik() -> tuple[str, str]:
+    from pages_cz_extra import render_full_pricing_catalog_cz
+    full_catalog_html = render_full_pricing_catalog_cz()
     body = f"""
-{page_hero("Ceník", "Ceník: měsíční retainery od 180 EUR",
-           "Transparentní měsíční retainery bez vázanosti, které můžete kdykoliv flexibilně změnit nebo ukončit.",
+{page_hero("Ceník", "Ceník: měsíční retainery od 180 EUR a jednorázové služby",
+           "Transparentní měsíční retainery bez vázanosti i pevné ceny pro PPC, e-mail marketing, tvorbu webů, e-shopů a ChatGPT Product Feed.",
            [("Domů", "/cz/"), ("Ceník", None)])}
 
 <section class="section">
   <div class="container">
     <div class="rate-band">
       <div>
-        <div class="rate-big">od 180 EUR <small>měsíčně na web</small></div>
-        <p style="margin-top:8px; max-width:560px;">Měsíční retainery 180 EUR, 220 EUR a 290 EUR. Každý balíček zahrnuje SEO viditelnost, GEO viditelnost v ChatGPT a měření citací a prokliků v Google AI a v ChatGPT.</p>
+        <div class="rate-big">od 180 EUR <small>měsíčně na web · jednorázové služby od 60 EUR</small></div>
+        <p style="margin-top:8px; max-width:560px;">Měsíční SEO/GEO retainery 180 EUR, 220 EUR a 290 EUR plus transparentní katalog podslužeb pro Google Ads, e-mailing, weby, e-shopy, audity a AI feedy.</p>
       </div>
-      <a href="/cz/kontakt/" class="btn btn-primary btn-lg">Nezávazná nabídka</a>
+      <div class="hero-ctas">
+        <a href="/cz/kontakt/" class="btn btn-primary btn-lg">Nezávazná nabídka</a>
+        <a href="#kompletni-cenik" class="btn btn-outline btn-lg">Celý katalog služeb</a>
+      </div>
     </div>
   </div>
 </section>
@@ -1497,12 +1520,14 @@ def cz_cenik() -> tuple[str, str]:
   <div class="container">
     <div class="section-head">
       <span class="section-label">Balíčky</span>
-      <h2>Doporučené měsíční retainery</h2>
+      <h2>Doporučené měsíční SEO &amp; GEO retainery</h2>
       <p class="section-subheading">Měsíční retainer můžete kdykoliv změnit, pozastavit nebo ukončit, bez sankcí.</p>
     </div>
     {price_cards(CZ_PACKAGES, "cz")}
   </div>
 </section>
+
+{full_catalog_html}
 
 <section class="section">
   <div class="container">
@@ -1648,10 +1673,8 @@ def cz_vysledky() -> tuple[str, str]:
     c_itc = _sparkline([40, 55, 48, 62, 58, 75, 70, 88, 95, 92, 110, 121], _VIOLET)
     featured_apparel = featured_case_study_apparel("cz")
     featured_kids = featured_case_study_kids("cz")
-    boris_cards = "".join([
-        render_boris_case_card("servisprofi", "cz"),
-        render_boris_case_card("energomonitor", "cz"),
-    ])
+    featured_servis = featured_case_study_servisprofi("cz")
+    energo_card = render_boris_case_card("energomonitor", "cz")
     itc_card = result_block(
         title="Aplikace pro reality (klient)", period="posledních 28 dní",
         nums=[{"big": "121", "color": _VIOLET, "label": "kliků z Google (+49 %)"},
@@ -1661,18 +1684,6 @@ def cz_vysledky() -> tuple[str, str]:
         caption="SEO od nuly: technické SEO a obsah v prvním měsíci spolupráce. Google začal přinášet zákazníky hned.",
         source="Google Search Console",
         partner="own", market="cz")
-    next_card = """
-<div class="project-card card-hover" style="background:var(--bg-2);">
-  <div class="project-card-body">
-    <div class="rs-head">
-      <div><h3>Váš web může být další příběh</h3><span class="rs-period">Vstupní audit do 1 až 2 dnů</span></div>
-      <span class="project-tag tag-cerulean">Bezplatný audit</span>
-    </div>
-    <p style="margin-top:16px;">Podívám se na váš Google Search Console, technický stav webu, lokální Firemní profil Google i to, jak vás dnes doporučuje ChatGPT a Google AI.</p>
-    <p>Dostanete konkrétní seznam priorit s čísly, ještě před začátkem spolupráce.</p>
-    <a href="/cz/kontakt/?audit=1" class="btn btn-primary" style="margin-top:auto;">Chci bezplatný audit webu</a>
-  </div>
-</div>"""
     body = f"""
 {page_hero("Výsledky", "Jak jsem pomohl klientům růst v Google a AI vyhledávání",
            "Psaním obsahu a opravami technických věcí na webu. Výsledky z Google Search Console, Google Analytics 4 a Google AI Mode.",
@@ -1682,8 +1693,8 @@ def cz_vysledky() -> tuple[str, str]:
   <div class="container">
     {featured_apparel}
     {featured_kids}
-    <div class="grid-2" style="margin-bottom:28px;">{boris_cards}</div>
-    <div class="grid-2">{itc_card}{next_card}</div>
+    {featured_servis}
+    <div class="grid-2">{energo_card}{itc_card}</div>
     <p style="text-align:center; margin-top:28px; color:var(--text-muted); font-size:0.9rem;">
       Další výsledky a reference na žádost, včetně kontaktů na klienty. Klienty cituji jen s jejich souhlasem.
     </p>
@@ -1705,8 +1716,8 @@ def cz_vysledky() -> tuple[str, str]:
       </div>
       <div class="benefit-card card-hover">
         <span class="benefit-icon">{gicon("ai", "#6A3FC4", 26)}</span>
-        <h3>Elektroservis: měsíční spolupráce běží</h3>
-        <p>8 234 kliků a +192 % růst týdenních citací v AI odpovědích po obratu k B2B inženýringu. Report vychází každý měsíc s čísly.</p>
+        <h3>Elektroservis: listopadový růstový skok</h3>
+        <p>+91 % kliků v Google Search (2 110/měs.) a +139 % kliků z Google AI výsledků (742/měs.) po přechodu obsahu na B2B služby.</p>
       </div>
     </div>
   </div>

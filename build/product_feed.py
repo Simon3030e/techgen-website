@@ -22,21 +22,19 @@ IMAGE_DEFAULT = f"{BASE}/assets/img/og-cover.png"
 BRAND = "Nokto Studio"
 SELLER_NAME = "Nokto Studio"
 
-# Catalog items: (item_id, group_id, variant_dict, title_sk, desc_sk, price_eur,
-#                 url_sk, category, title_en, desc_en, price_usd, url_en)
 CATALOG: list[dict] = [
     # 1. SEO Retainers (3 variants in one group)
     {
         "item_id": "NOKTO-SEO-RET-180",
         "group_id": "NOKTO-SEO-RETAINER",
-        "variant_dict": {"balicek": "Zaklad (180 EUR/mes)", "trh": "SK/CZ"},
+        "variant_dict": {"balicek": "Základ (180 EUR/mes)", "trh": "SK/CZ"},
         "variant_dict_en": {"tier": "Starter (250 USD/mo)", "market": "US/Global"},
-        "title": "SEO a GEO mesacny retainer Zaklad - technicke SEO, Google Mapy a ChatGPT viditelnost",
-        "desc": "Mesacny SEO retainer bez viazanosti pre mensi firemny web alebo zacinajuci e-shop. Zahranuje technicku optimalizaciu, on-page SEO, nastavenie Google Firemneho Profilu, GEO optimalizaciu pre ChatGPT a meranie citacii v Google AI Overviews. Vstupny audit zdarma v cene.",
+        "title": "SEO a GEO mesačný retainer Základ: technické SEO, Google Mapy a ChatGPT viditeľnosť",
+        "desc": "Mesačný SEO retainer bez viazanosti pre menší firemný web alebo začínajúci e-shop. Zahŕňa technickú optimalizáciu, on-page SEO, nastavenie Google Firemného Profilu, GEO optimalizáciu pre ChatGPT a meranie citácií v Google AI Overviews. Vstupný audit webu je zdarma.",
         "price_eur": "180.00 EUR",
         "url_sk": f"{BASE}/sk/cennik/",
         "category": "Business & Industrial > Advertising & Marketing > SEO Services",
-        "title_en": "Monthly SEO & GEO Retainer Starter - Technical SEO, Maps & ChatGPT Visibility",
+        "title_en": "Monthly SEO & GEO Retainer Starter: Technical SEO, Maps & ChatGPT Visibility",
         "desc_en": "No-lock-in monthly SEO retainer for small business websites. Includes technical SEO fixes, on-page optimization, Google Business Profile maintenance, GEO visibility in ChatGPT, AI Overviews citation tracking, and a monthly 30-minute reporting call.",
         "price_usd": "250.00 USD",
         "url_en": f"{BASE}/en/pricing/",
@@ -46,12 +44,12 @@ CATALOG: list[dict] = [
         "group_id": "NOKTO-SEO-RETAINER",
         "variant_dict": {"balicek": "Rast (220 EUR/mes)", "trh": "SK/CZ"},
         "variant_dict_en": {"tier": "Growth (450 USD/mo)", "market": "US/Global"},
-        "title": "SEO a GEO mesacny retainer Rast - obsahove stranky, linkbuilding a AI odporucania",
-        "desc": "Najcastejsia volba pre rastuce firmy a e-shopy. Obsahuje vsetko z balicka Zaklad plus tvorbu novych obsahovych stranok podla prieskumu klucovych slov, interne prelinkovanie, linkbuilding, analyzu konkurencie a podrobne meranie citacii v ChatGPT a Google AI.",
+        "title": "SEO a GEO mesačný retainer Rast: obsahové stránky, linkbuilding a AI odporúčania",
+        "desc": "Najčastejšia voľba pre rastúce firmy a e-shopy. Obsahuje všetko z balíčka Základ plus tvorbu nových obsahových stránok podľa prieskumu kľúčových slov, interné prelinkovanie, linkbuilding, analýzu konkurencie a podrobné meranie citácií v ChatGPT a Google AI.",
         "price_eur": "220.00 EUR",
         "url_sk": f"{BASE}/sk/cennik/",
         "category": "Business & Industrial > Advertising & Marketing > SEO Services",
-        "title_en": "Monthly SEO & GEO Retainer Growth - Content Expansion, Link Building & AI Search",
+        "title_en": "Monthly SEO & GEO Retainer Growth: Content Expansion, Link Building & AI Search",
         "desc_en": "Most popular monthly retainer for growing companies and e-commerce stores. Includes everything in Starter plus high-intent content creation, internal linking architecture, backlink outreach, competitor gap tracking, and ChatGPT citation optimization.",
         "price_usd": "450.00 USD",
         "url_en": f"{BASE}/en/pricing/",
@@ -61,12 +59,12 @@ CATALOG: list[dict] = [
         "group_id": "NOKTO-SEO-RETAINER",
         "variant_dict": {"balicek": "Autorita (290 EUR/mes)", "trh": "SK/CZ"},
         "variant_dict_en": {"tier": "Authority (750 USD/mo)", "market": "US/Global"},
-        "title": "SEO a GEO mesacny retainer Autorita - komplexna expanzia tem, PR a prioritny servis",
-        "desc": "Komplexny mesacny retainer pre konkurencne odvetvia a vacsie e-shopy. Systematicka expanzia tematickych klastrov, budovanie entita a autority v ChatGPT a Gemini, aktivny linkbuilding z overenych medii, pokrocily AI reporting a 60-minutova mesacna konzultacia.",
+        "title": "SEO a GEO mesačný retainer Autorita: expanzia tém, PR a prioritný servis",
+        "desc": "Komplexný mesačný retainer pre konkurenčné odvetvia a väčšie e-shopy. Systematická expanzia tematických klastrov, budovanie entít a autority v ChatGPT a Gemini, aktívny linkbuilding z overených médií, pokročilý AI reporting a 60-minútová mesačná konzultácia.",
         "price_eur": "290.00 EUR",
         "url_sk": f"{BASE}/sk/cennik/",
         "category": "Business & Industrial > Advertising & Marketing > SEO Services",
-        "title_en": "Monthly SEO & GEO Retainer Authority - Full Topical Expansion, Digital PR & Priority",
+        "title_en": "Monthly SEO & GEO Retainer Authority: Full Topical Expansion, Digital PR & Priority",
         "desc_en": "Full-scale SEO and GEO retainer for competitive industries and e-commerce brands. Covers custom topical cluster expansion, entity authority building for ChatGPT and Gemini, digital PR link building, advanced AI visibility analytics, and 60-minute strategy calls.",
         "price_usd": "750.00 USD",
         "url_en": f"{BASE}/en/pricing/",
@@ -76,10 +74,10 @@ CATALOG: list[dict] = [
     {
         "item_id": "NOKTO-AUDIT-WEB-180",
         "group_id": "NOKTO-SEO-AUDIT",
-        "variant_dict": {"typ": "Firemny web", "rozsah": "40+ bodov"},
+        "variant_dict": {"typ": "Firemný web", "rozsah": "40+ bodov"},
         "variant_dict_en": {"scope": "Business Website (40+ checkpoints)"},
-        "title": "Detailny 40-bodovy technicky a obsahovy SEO audit firemneho webu",
-        "desc": "Komplexny 40-bodovy SEO audit firemneho webu do 7 az 10 pracovnych dni. Kontrola indexacie, Core Web Vitals, kanonizacie, strukturovanych dat, duplicity, kanibalizacie, 30 az 100 klucovych slov z Marketing Minera, analyza 3 konkurentov a akcny plan s prioritami.",
+        "title": "Detailný 40-bodový technický a obsahový SEO audit firemného webu",
+        "desc": "Komplexný 40-bodový SEO audit firemného webu do 7 až 10 pracovných dní. Kontrola indexácie, Core Web Vitals, kanonizácie, štruktúrovaných dát, duplicity, kanibalizácie, 30 až 100 kľúčových slov z Marketing Minera, analýza 3 konkurentov a akčný plán s prioritami.",
         "price_eur": "180.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-audit/",
         "category": "Business & Industrial > Advertising & Marketing > SEO Services",
@@ -93,20 +91,20 @@ CATALOG: list[dict] = [
         "group_id": "NOKTO-SEO-AUDIT",
         "variant_dict": {"typ": "E-shop", "rozsah": "Shoptet / WooCommerce / Custom"},
         "variant_dict_en": {"scope": "E-commerce Store (Shoptet / WooCommerce / Shopify)"},
-        "title": "Detailny SEO audit e-shopu - filtre, kategorie, produkty a Google Merchant feed",
-        "desc": "Hlbkovy audit e-shopu pre Shoptet, WooCommerce, Shopify alebo vlastne riesenie. Odhalenie duplicitnych parametrickych URL z filtrov, tenkych kategorii, chyb v Product JSON-LD scheme, pomaleho LCP a zamietnutych produktov v Google Merchant Center.",
+        "title": "Detailný SEO audit e-shopu: filtre, kategórie, produkty a Google Merchant feed",
+        "desc": "Hĺbkový audit e-shopu pre Shoptet, WooCommerce, Shopify alebo vlastné riešenie. Odhalenie duplicitných parametrických URL z filtrov, tenkých kategórií, chýb v Product JSON-LD schéme, pomalého LCP a zamietnutých produktov v Google Merchant Center.",
         "price_eur": "240.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-audit/",
         "category": "Business & Industrial > Advertising & Marketing > SEO Services",
-        "title_en": "Deep E-Commerce SEO Audit - Faceted Filters, Categories & Product Feeds",
+        "title_en": "Deep E-Commerce SEO Audit: Faceted Filters, Categories & Product Feeds",
         "desc_en": "Full technical and architectural SEO audit for online stores on Shopify, WooCommerce, Shoptet, or custom stacks. Identifies duplicate filter URLs, thin category pages, missing Product schema, LCP speed bottlenecks, and Google Merchant Center feed errors.",
         "price_usd": "390.00 USD",
         "url_en": f"{BASE}/en/services/#eshop",
     },
     {
         "item_id": "NOKTO-AKW-220",
-        "title": "Hlbkova analyza klucovych slov (AKW) s 3-vrstvovym query fan-outom",
-        "desc": "Kompletna analyza klucovych slov z Marketing Minera, Search Console a autocomplete zdrojov. Klasifikacia zamerov zakaznika (TOFU/MOFU/BOFU), zhlukovanie do tem bez kanibalizacie, mapovanie na existujuce aj nove URL a dodanie v prehladnom Google Sheete.",
+        "title": "Hĺbková analýza kľúčových slov (AKW) s 3-vrstvovým query fan-outom",
+        "desc": "Kompletná analýza kľúčových slov z Marketing Minera, Search Console a autocomplete zdrojov. Klasifikácia zámerov zákazníka (TOFU/MOFU/BOFU), zhlukovanie do tém bez kanibalizácie, mapovanie na existujúce aj nové URL a dodanie v prehľadnom Google Sheete.",
         "price_eur": "220.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-audit/",
         "category": "Business & Industrial > Advertising & Marketing > SEO Services",
@@ -117,8 +115,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-GAP-180",
-        "title": "Konkurencna a obsahova gap analyza pre web alebo e-shop",
-        "desc": "Porovnanie vasho webu s 3 hlavnymi konkurentmi v Google a AI odpovediach. Zoznam klucovych slov, kategorii a clankov, na ktore konkurencia ziskava navstevnost a objednavky a vas web tam zatial chyba, vratane prioritizacie podla obchodneho potencialu.",
+        "title": "Konkurenčná a obsahová gap analýza pre web alebo e-shop",
+        "desc": "Porovnanie vášho webu s 3 hlavnými konkurentmi v Google a AI odpovediach. Zoznam kľúčových slov, kategórií a článkov, na ktoré konkurencia získava návštevnosť a objednávky a váš web tam zatiaľ chýba, vrátane prioritizácie podľa obchodného potenciálu.",
         "price_eur": "180.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-audit/",
         "category": "Business & Industrial > Advertising & Marketing > SEO Services",
@@ -131,8 +129,8 @@ CATALOG: list[dict] = [
     # 3. AI / GEO / ChatGPT Product Feed
     {
         "item_id": "NOKTO-GEO-AUDIT-140",
-        "title": "Audit AI viditelnosti a citacii znacky v ChatGPT, Gemini a Google AI Overviews",
-        "desc": "Meranie aktualnej viditelnosti vasej znacky na desiatkach realnych nakupnych dotazov v ChatGPT, Perplexity, Gemini a Google AI Overviews. Porovnanie Share of Voice s konkurenciou, kontrola pristupu AI botov (GPTBot, OAI-SearchBot) a plan na ziskanie citacii.",
+        "title": "Audit AI viditeľnosti a citácií značky v ChatGPT, Gemini a Google AI Overviews",
+        "desc": "Meranie aktuálnej viditeľnosti vašej značky na desiatkach reálnych nákupných dopytov v ChatGPT, Perplexity, Gemini a Google AI Overviews. Porovnanie Share of Voice s konkurenciou, kontrola prístupu AI botov (GPTBot, OAI-SearchBot) a plán na získanie citácií.",
         "price_eur": "140.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-pre-ai-vyhladavace/",
         "category": "Business & Industrial > Advertising & Marketing > AI Search Optimization",
@@ -143,8 +141,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-GEO-OPT-180",
-        "title": "GEO optimalizacia pre AI vyhladavace (ChatGPT, Gemini, Perplexity, AI Mode)",
-        "desc": "Optimalizacia obsahu, entit a strukturovanych dat tak, aby AI nastroje odporucali vasu firmu ako prvu volbu. Implementacia 40 az 60-slovnych priamych odpovedi, porovnavacich tabuliek, schema.org JSON-LD a mesacne meranie AI citacii.",
+        "title": "GEO optimalizácia pre AI vyhľadávače (ChatGPT, Gemini, Perplexity, AI Mode)",
+        "desc": "Optimalizácia obsahu, entít a štruktúrovaných dát tak, aby AI nástroje odporúčali vašu firmu ako prvú voľbu. Implementácia 40 až 60-slovných priamych odpovedí, porovnávacích tabuliek, schema.org JSON-LD a mesačné meranie AI citácií.",
         "price_eur": "180.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-pre-ai-vyhladavace/",
         "category": "Business & Industrial > Advertising & Marketing > AI Search Optimization",
@@ -155,8 +153,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-CHATGPT-FEED-240",
-        "title": "ChatGPT Product Feed a OpenAI Business Hub integracia pre e-shop alebo sluzby",
-        "desc": "Kompletna priprava a validacia produktoveho feedu (JSONL aj CSV) presne podla oficialnej OpenAI Commerce schemy pre ChatGPT Business Hub. Stabilne item_id, variant_dict pre varianty, kategoriove mapovanie, hostovane HTTPS URL a technicka priprava webu pre browser access.",
+        "title": "ChatGPT Product Feed a OpenAI Business Hub integrácia pre e-shop alebo služby",
+        "desc": "Kompletná príprava a validácia produktového feedu (JSONL aj CSV) presne podľa oficiálnej OpenAI Commerce schémy pre ChatGPT Business Hub. Stabilné item_id, variant_dict pre varianty, kategóriové mapovanie, hostované HTTPS URL a technická príprava webu pre browser access.",
         "price_eur": "240.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-pre-ai-vyhladavace/",
         "category": "Business & Industrial > Advertising & Marketing > AI Search Optimization",
@@ -167,8 +165,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-LLMS-TXT-90",
-        "title": "Implementacia llms.txt, AI bot access v robots.txt a AI citovatelnosti",
-        "desc": "Jednorazove technicke nastavenie suboru llms.txt pre jazykove modely, povolenie a riadenie AI crawlerov (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot) v robots.txt a zakladne Organization/Service schema.org prepojenia.",
+        "title": "Implementácia llms.txt, AI bot access v robots.txt a AI citovateľnosti",
+        "desc": "Jednorazové technické nastavenie súboru llms.txt pre jazykové modely, povolenie a riadenie AI crawlerov (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot) v robots.txt a základné Organization a Service schema.org prepojenia.",
         "price_eur": "90.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-pre-ai-vyhladavace/",
         "category": "Business & Industrial > Advertising & Marketing > AI Search Optimization",
@@ -181,8 +179,8 @@ CATALOG: list[dict] = [
     # 4. Local SEO & Google Maps
     {
         "item_id": "NOKTO-GBP-SETUP-150",
-        "title": "Nastavenie a optimalizacia Google Firemneho Profilu (Google Mapy)",
-        "desc": "Kompletne vycistenie a nastavenie Google Firemneho Profilu pre lepsie pozicie v Google Mapach. Vyber hlavnych a vedlajsich kategorii, rozpis sluzieb s klucovymi slovami, Q&A, fotky, konzistencia NAP udajov a QR/SMS postup na ziskavanie recenzii.",
+        "title": "Nastavenie a optimalizácia Google Firemného Profilu (Google Mapy)",
+        "desc": "Kompletné vyčistenie a nastavenie Google Firemného Profilu pre lepšie pozície v Google Mapách. Výber hlavných a vedľajších kategórií, rozpis služieb s kľúčovými slovami, Q&A, fotky, konzistencia NAP údajov a QR/SMS postup na získavanie recenzií.",
         "price_eur": "150.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/lodalne-seo/",
         "category": "Business & Industrial > Advertising & Marketing > Local SEO",
@@ -193,8 +191,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-LOCAL-SEO-180",
-        "title": "Mesacne lokalne SEO a sprava Google Map pre firmy s prevadzkou",
-        "desc": "Pravidelna sprava Google Firemneho Profilu, pridavanie noviniek, odpovede na recenzie, budovanie lokalnych citacii v katalogoch a tvorba lokalnych pristavacich stranok pre vase mesto a okres.",
+        "title": "Mesačné lokálne SEO a správa Google Máp pre firmy s prevádzkou",
+        "desc": "Pravidelná správa Google Firemného Profilu, pridávanie noviniek, odpovede na recenzie, budovanie lokálnych citácií v katalógoch a tvorba lokálnych pristávacích stránok pre vaše mesto a okres.",
         "price_eur": "180.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/lodalne-seo/",
         "category": "Business & Industrial > Advertising & Marketing > Local SEO",
@@ -205,8 +203,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-LOCAL-CITIES-220",
-        "title": "Lokalne SEO pre viacero miest a pobociek (SK a CZ)",
-        "desc": "Rozsirenie lokalnej viditelnosti pre firmy posobiace vo viacerych mestach (Bratislava, Kosice, Zilina, Nitra, Praha, Brno, Ostrava). Navrh a tvorba lokalnych servisnych stranok bez duplicitneho obsahu a prepojenie s GBP.",
+        "title": "Lokálne SEO pre viacero miest a pobočiek (SK a CZ)",
+        "desc": "Rozšírenie lokálnej viditeľnosti pre firmy pôsobiace vo viacerých mestách (Bratislava, Košice, Žilina, Nitra, Praha, Brno, Ostrava). Návrh a tvorba lokálnych servisných stránok bez duplicitného obsahu a prepojenie s GBP.",
         "price_eur": "220.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/lodalne-seo/",
         "category": "Business & Industrial > Advertising & Marketing > Local SEO",
@@ -219,20 +217,20 @@ CATALOG: list[dict] = [
     # 5. Technical SEO, WordPress & Migrations
     {
         "item_id": "NOKTO-TECH-SEO-180",
-        "title": "Technicke SEO a oprava indexacie, kanonizacie a JSON-LD schemy",
-        "desc": "Odstranenie technickych barier, ktore brzdia Google v indexacii webu. Nastavenie canonical tagov, oprava chyb 404 a presmerovacich retazi, cistenie sitemap.xml, robots.txt a nasadenie validnych strukturovanych dat JSON-LD.",
+        "title": "Technické SEO a oprava indexácie, kanonizácie a JSON-LD schémy",
+        "desc": "Odstránenie technických bariér, ktoré brzdia Google v indexácii webu. Nastavenie canonical tagov, oprava chýb 404 a presmerovacích reťazí, čistenie sitemap.xml, robots.txt a nasadenie validných štruktúrovaných dát JSON-LD.",
         "price_eur": "180.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-optimalizacia/",
         "category": "Business & Industrial > Advertising & Marketing > SEO Services",
-        "title_en": "Technical SEO Fixes - Indexation, Canonicals & JSON-LD Schema",
+        "title_en": "Technical SEO Fixes: Indexation, Canonicals & JSON-LD Schema",
         "desc_en": "Targeted technical SEO implementation resolving crawl traps, canonical conflicts, 404 errors, redirect chains, XML sitemap hygiene, and validated JSON-LD structured data.",
         "price_usd": "290.00 USD",
         "url_en": f"{BASE}/en/services/#seo",
     },
     {
         "item_id": "NOKTO-WP-SPEED-190",
-        "title": "Technicke SEO a zrychlenie WordPress webu (Core Web Vitals pod 2,5 s)",
-        "desc": "Jednorazove zrychlenie WordPress alebo WooCommerce webu. Nastavenie cache, konverzia obrazkov do WebP, lazy loading, precistenie tazkych pluginov, oprava Rank Math alebo Yoast SEO a zlepsenie LCP, INP a CLS.",
+        "title": "Technické SEO a zrýchlenie WordPress webu (Core Web Vitals pod 2,5 s)",
+        "desc": "Jednorazové zrýchlenie WordPress alebo WooCommerce webu. Nastavenie cache, konverzia obrázkov do WebP, lazy loading, prečistenie ťažkých pluginov, oprava Rank Math alebo Yoast SEO a zlepšenie LCP, INP a CLS.",
         "price_eur": "190.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-pre-wordpress/",
         "category": "Business & Industrial > Advertising & Marketing > SEO Services",
@@ -243,8 +241,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-MIGRATION-220",
-        "title": "SEO migracia webu alebo e-shopu a bezpecne 301 presmerovania",
-        "desc": "Kompletne riadenie prechodu na novu domenu, novy redizajn alebo novu e-shopovu platformu bez straty navstevnosti. Plny crawl povodneho webu, mapovanie 301 presmerovani 1:1 (produkt na produkt, kategoria na kategoriu), kontrola HTTP 200 cielov a post-launch monitoring.",
+        "title": "SEO migrácia webu alebo e-shopu a bezpečné 301 presmerovania",
+        "desc": "Kompletné riadenie prechodu na novú doménu, nový redizajn alebo novú e-shopovú platformu bez straty návštevnosti. Plný crawl pôvodného webu, mapovanie 301 presmerovaní 1:1 (produkt na produkt, kategória na kategóriu), kontrola HTTP 200 cieľov a post-launch monitoring.",
         "price_eur": "220.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-optimalizacia/",
         "category": "Business & Industrial > Advertising & Marketing > SEO Services",
@@ -255,8 +253,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-CONSULT-60",
-        "title": "SEO, PPC alebo e-shop konzultacia 1:1 so Simonom Stermenskym (60 min)",
-        "desc": "Individualna 60-minutova online konzultacia nad vasim webom, Google Search Console, Google Ads alebo e-shopom. Okamzite prakticke odpovede, druhy nazor na pracu agentury a jasny zoznam prioritnych krokov.",
+        "title": "SEO, PPC alebo e-shop konzultácia 1:1 so Šimonom Štermenským (60 min)",
+        "desc": "Individuálna 60-minútová online konzultácia nad vaším webom, Google Search Console, Google Ads alebo e-shopom. Okamžité praktické odpovede, druhý názor na prácu agentúry a jasný zoznam prioritných krokov.",
         "price_eur": "60.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-optimalizacia/",
         "category": "Business & Industrial > Advertising & Marketing > Marketing Consulting",
@@ -272,8 +270,8 @@ CATALOG: list[dict] = [
         "group_id": "NOKTO-ESHOP-SEO",
         "variant_dict": {"platforma": "Shoptet"},
         "variant_dict_en": {"platform": "Shoptet"},
-        "title": "SEO optimalizacia pre Shoptet e-shop - filtre, kategorie a objednavky",
-        "desc": "Specializovana SEO optimalizacia pre Shoptet e-shopy. Riesenie duplicitnych parametrickych filtrov, unikatne popisy kategorii, struktura H1/title, produktova schema, Shoptet SEO modul a prepojenie s Merchant Center.",
+        "title": "SEO optimalizácia pre Shoptet e-shop: filtre, kategórie a objednávky",
+        "desc": "Špecializovaná SEO optimalizácia pre Shoptet e-shopy. Riešenie duplicitných parametrických filtrov, unikátne popisy kategórií, štruktúra H1 a titulkov, produktová schéma, Shoptet SEO modul a prepojenie s Merchant Center.",
         "price_eur": "220.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-pre-eshopy/",
         "category": "Business & Industrial > Advertising & Marketing > E-Commerce SEO",
@@ -287,8 +285,8 @@ CATALOG: list[dict] = [
         "group_id": "NOKTO-ESHOP-SEO",
         "variant_dict": {"platforma": "WooCommerce / Shopify"},
         "variant_dict_en": {"platform": "WooCommerce / Shopify"},
-        "title": "SEO optimalizacia pre WooCommerce a Shopify e-shop",
-        "desc": "Komplexne SEO pre WooCommerce a Shopify obchody. Zrychlenie Core Web Vitals, cistenie indexacie filtrov a tagov, texty kategorii, produktova schema a automatizovane prepojenie produktovych feedov.",
+        "title": "SEO optimalizácia pre WooCommerce a Shopify e-shop",
+        "desc": "Komplexné SEO pre WooCommerce a Shopify obchody. Zrýchlenie Core Web Vitals, čistenie indexácie filtrov a tagov, texty kategórií, produktová schéma a automatizované prepojenie produktových feedov.",
         "price_eur": "220.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-pre-eshopy/",
         "category": "Business & Industrial > Advertising & Marketing > E-Commerce SEO",
@@ -299,8 +297,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-FEED-OPT-190",
-        "title": "Optimalizacia XML produktovych feedov pre Google Merchant Center a Heureku",
-        "desc": "Oprava zamietnutych produktov v Google Merchant Center, doplnenie GTIN/MPN, vylepsenie nazvov a atributov v XML feedoch pre Google Shopping, Heureku a porovnavace cien s cielom zvysit mieru prekliku a schvalenost.",
+        "title": "Optimalizácia XML produktových feedov pre Google Merchant Center a Heureku",
+        "desc": "Oprava zamietnutých produktov v Google Merchant Center, doplnenie GTIN a MPN, vylepšenie názvov a atribútov v XML feedoch pre Google Shopping, Heureku a porovnávače cien s cieľom zvýšiť mieru prekliku a schválenosť.",
         "price_eur": "190.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-pre-eshopy/",
         "category": "Business & Industrial > Advertising & Marketing > E-Commerce Services",
@@ -313,8 +311,8 @@ CATALOG: list[dict] = [
     # 7. Linkbuilding & PR
     {
         "item_id": "NOKTO-LB-MONTHLY-180",
-        "title": "Bezpecny linkbuilding a digitalne PR - budovanie spatnych odkazov",
-        "desc": "Mesacne ziskavanie kvalitnych spatnych odkazov z realnych slovenskych a ceskych webov s navstevnostou, bez PBN a spamu. Outreach na redakcie, tematicke clanky a lokalne citacie. Cena medii vykazovana transparentne bez prirazky.",
+        "title": "Bezpečný linkbuilding a digitálne PR: budovanie spätných odkazov",
+        "desc": "Mesačné získavanie kvalitných spätných odkazov z reálnych slovenských a českých webov s návštevnosťou, bez PBN a spamu. Outreach na redakcie, tematické články a lokálne citácie. Cena médií vykazovaná transparentne bez prirážky.",
         "price_eur": "180.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/linkbuilding/",
         "category": "Business & Industrial > Advertising & Marketing > Link Building",
@@ -325,8 +323,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-LB-DISAVOW-150",
-        "title": "Audit link profilu a cistenie toxickych spatnych odkazov (Disavow)",
-        "desc": "Hlbkova kontrola vsetkych spatnych odkazov smerujucich na vasu domenu. Odhalenie spamovych sieti, negativneho SEO a toxickych odkazov, priprava Disavow suboru pre Google Search Console a plan obnovy autority.",
+        "title": "Audit link profilu a čistenie toxických spätných odkazov (Disavow)",
+        "desc": "Hĺbková kontrola všetkých spätných odkazov smerujúcich na vašu doménu. Odhalenie spamových sietí, negatívneho SEO a toxických odkazov, príprava Disavow súboru pre Google Search Console a plán obnovy autority.",
         "price_eur": "150.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/linkbuilding/",
         "category": "Business & Industrial > Advertising & Marketing > Link Building",
@@ -339,8 +337,8 @@ CATALOG: list[dict] = [
     # 8. SEO Copywriting & Content
     {
         "item_id": "NOKTO-COPY-BLOGS-220",
-        "title": "Balik 4 odbornych SEO clankov mesacne (Google + AI Mode format)",
-        "desc": "Napisanie 4 hlbkovych SEO clankov na klucove slova z Marketing Minera. Kazdy clanok obsahuje priamu 40 az 60-slovnu odpoved pre AI Overviews, tabulky, overene fakty zo zdrojov T1/T2, ciste HTML bez inline CSS a interne prelinkovanie.",
+        "title": "Balík 4 odborných SEO článkov mesačne (Google + AI Mode formát)",
+        "desc": "Napísanie 4 hĺbkových SEO článkov na kľúčové slová z Marketing Minera. Každý článok obsahuje priamu 40 až 60-slovnú odpoveď pre AI Overviews, tabuľky, overené fakty zo zdrojov T1/T2, čisté HTML bez inline CSS a interné prelinkovanie.",
         "price_eur": "220.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-copywriting/",
         "category": "Business & Industrial > Advertising & Marketing > Content Writing",
@@ -351,8 +349,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-COPY-CATS-240",
-        "title": "SEO texty pre 10 kategorii e-shopu bez marketingovej vaty",
-        "desc": "Balik 10 odbornych kategoriovych popisov pre e-shop. Pisane z pohladu zakaznika (cena, material/zivotnost, pouzitie/rozmery), podlozene vyskumom klucovych slov, prelinkovane na podkategorie a dodane v cistom HTML.",
+        "title": "SEO texty pre 10 kategórií e-shopu bez marketingovej vaty",
+        "desc": "Balík 10 odborných kategóriových popisov pre e-shop. Písané z pohľadu zákazníka (cena, materiál a životnosť, použitie a rozmery), podložené výskumom kľúčových slov, prelinkované na podkategórie a dodané v čistom HTML.",
         "price_eur": "240.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-copywriting/",
         "category": "Business & Industrial > Advertising & Marketing > Content Writing",
@@ -363,8 +361,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-COPY-PDPS-220",
-        "title": "10-sekcne produktove popisy pre 20 klucovych produktov e-shopu",
-        "desc": "Prepis alebo vytvorenie 20 unikatnych produktovych popisov, ktore nahradia copy-paste texty vyrobcov. Overene parametre, odpovede na otazky kupujucich, porovnanie variantov a priprava pre vysoke konverzie aj AI citacie.",
+        "title": "10-sekčné produktové popisy pre 20 kľúčových produktov e-shopu",
+        "desc": "Prepis alebo vytvorenie 20 unikátnych produktových popisov, ktoré nahradia copy-paste texty výrobcov. Overené parametre, odpovede na otázky kupujúcich, porovnanie variantov a príprava pre vysoké konverzie aj AI citácie.",
         "price_eur": "220.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-copywriting/",
         "category": "Business & Industrial > Advertising & Marketing > Content Writing",
@@ -375,8 +373,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-CONTENT-PLAN-190",
-        "title": "Obsahova strategia a 6-mesacny publikacny plan v Google Sheets",
-        "desc": "Kompletny 3-tabovy pracovny zosit v Google Sheets: databaza klucovych slov s objemami, klastre s 5-bodovym zamerom zakaznika a presne H1/H2 osnovy clankov a stranok na 6 mesiacov dopredu.",
+        "title": "Obsahová stratégia a 6-mesačný publikačný plán v Google Sheets",
+        "desc": "Kompletný 3-tabový pracovný zošit v Google Sheets: databáza kľúčových slov s objemami, klastre s 5-bodovým zámerom zákazníka a presné H1/H2 osnovy článkov a stránok na 6 mesiacov dopredu.",
         "price_eur": "190.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/seo-copywriting/",
         "category": "Business & Industrial > Advertising & Marketing > Content Writing",
@@ -389,8 +387,8 @@ CATALOG: list[dict] = [
     # 9. PPC & Google Ads Optimization
     {
         "item_id": "NOKTO-PPC-SETUP-220",
-        "title": "Nastavenie a spustenie Google Ads kampani (Search, Shopping, PMax)",
-        "desc": "Kompletne jednorazove nastavenie uctu Google Ads od nuly: struktura kampani, vyskum klucovych slov, vylucujuce slova, reklamne texty, rozsirenia a napojenie merania konverzii cez GA4 a GTM.",
+        "title": "Nastavenie a spustenie Google Ads kampaní (Search, Shopping, PMax)",
+        "desc": "Kompletné jednorazové nastavenie účtu Google Ads od nuly: štruktúra kampaní, výskum kľúčových slov, vylučujúce slová, reklamné texty, rozšírenia a napojenie merania konverzií cez GA4 a GTM.",
         "price_eur": "220.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/ppc-reklama/",
         "category": "Business & Industrial > Advertising & Marketing > PPC Advertising",
@@ -401,8 +399,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-PPC-MGT-180",
-        "title": "Mesacna sprava a PPC optimalizacia Google Ads kampani",
-        "desc": "Pravidelna optimalizacia Google Ads kampani zamerana na znizenie ceny za konverziu (CPA) a zvysenie navratnosti (ROAS). Tyzdenne cistenie hladanych vyrazov, A/B testovanie reklam, uprava ponuk a mesacny report.",
+        "title": "Mesačná správa a PPC optimalizácia Google Ads kampaní",
+        "desc": "Pravidelná optimalizácia Google Ads kampaní zameraná na zníženie ceny za konverziu (CPA) a zvýšenie návratnosti (ROAS). Týždenné čistenie hľadaných výrazov, A/B testovanie reklám, úprava ponúk a mesačný report.",
         "price_eur": "180.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/ppc-reklama/",
         "category": "Business & Industrial > Advertising & Marketing > PPC Advertising",
@@ -414,7 +412,7 @@ CATALOG: list[dict] = [
     {
         "item_id": "NOKTO-PPC-SHOPPING-220",
         "title": "Google Shopping a Performance Max kampane pre e-shopy",
-        "desc": "Specializovana sprava nakupnych kampani Google Shopping a Performance Max pre e-shopy. Segmentacia produktov podla marze, optimalizacia Merchant Center feedu, vylucenie stratovych produktov a maximalizacia PNO/ROAS.",
+        "desc": "Špecializovaná správa nákupných kampaní Google Shopping a Performance Max pre e-shopy. Segmentácia produktov podľa marže, optimalizácia Merchant Center feedu, vylúčenie stratových produktov a maximalizácia PNO a ROAS.",
         "price_eur": "220.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/ppc-reklama/",
         "category": "Business & Industrial > Advertising & Marketing > PPC Advertising",
@@ -425,8 +423,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-PPC-AUDIT-140",
-        "title": "Hlbkovy PPC audit Google Ads uctu a odstranenie zbytocnych nakladov",
-        "desc": "Kontrola existujuceho Google Ads uctu: odhalenie kde zbytocne odchadzaju peniaze na nerelevantne dotazy, zle cielenie alebo chybne meranie konverzii. Dostanete konkretny zoznam zmien na okamzite zlepsenie PNO.",
+        "title": "Hĺbkový PPC audit Google Ads účtu a odstránenie zbytočných nákladov",
+        "desc": "Kontrola existujúceho Google Ads účtu: odhalenie kde zbytočne odchádzajú peniaze na nerelevantné dotazy, zlé cielenie alebo chybné meranie konverzií. Dostanete konkrétny zoznam zmien na okamžité zlepšenie PNO.",
         "price_eur": "140.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/ppc-reklama/",
         "category": "Business & Industrial > Advertising & Marketing > PPC Advertising",
@@ -439,8 +437,8 @@ CATALOG: list[dict] = [
     # 10. Email Marketing & Automation
     {
         "item_id": "NOKTO-EMAIL-SETUP-250",
-        "title": "Kompletne nastavenie Ecomail, SmartEmailing alebo Klaviyo s automatizaciami",
-        "desc": "Napojenie e-mailoveho nastroja (Ecomail, SmartEmailing, Klaviyo alebo Mailchimp) na vas web ci e-shop, import a segmentacia kontaktov, nastavenie odosielacej domeny (SPF/DKIM/DMARC), sablony a zakladne automatizovane toky.",
+        "title": "Kompletné nastavenie Ecomail, SmartEmailing alebo Klaviyo s automatizáciami",
+        "desc": "Napojenie e-mailového nástroja (Ecomail, SmartEmailing, Klaviyo alebo Mailchimp) na váš web či e-shop, import a segmentácia kontaktov, nastavenie odosielacej domény (SPF, DKIM, DMARC), šablóny a základné automatizované toky.",
         "price_eur": "250.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/email-marketing/",
         "category": "Business & Industrial > Advertising & Marketing > Email Marketing",
@@ -451,8 +449,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-EMAIL-FLOWS-190",
-        "title": "E-mailove automatizacie pre e-shopy - opusteny kosik, welcome seria a win-back",
-        "desc": "Navrh a spustenie klucovych automatizovanych e-mailovych sekvencii, ktore zarabaju automaticky: opusteny kosik, uvitacia seria so zlavou, podakovanie po nakupe, cross-sell a reaktivacia neaktivnych zakaznikov.",
+        "title": "E-mailové automatizácie pre e-shopy: opustený košík, welcome séria a win-back",
+        "desc": "Návrh a spustenie kľúčových automatizovaných e-mailových sekvencií, ktoré zarábajú automaticky: opustený košík, uvítacia séria so zľavou, poďakovanie po nákupe, cross-sell a reaktivácia neaktívnych zákazníkov.",
         "price_eur": "190.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/email-marketing/",
         "category": "Business & Industrial > Advertising & Marketing > Email Marketing",
@@ -463,8 +461,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-EMAIL-MGT-180",
-        "title": "Mesacna sprava e-mail marketingu, newsletterov a A/B testovania",
-        "desc": "Pravidelna tvorba a rozosielka predajnych aj obsahovych newsletterov, segmentacia databazy, A/B testovanie predmetov a obsahu, sledovanie otvoreni, preklikov a priamych trzieb z e-mailingu.",
+        "title": "Mesačná správa e-mail marketingu, newsletterov a A/B testovania",
+        "desc": "Pravidelná tvorba a rozosielka predajných aj obsahových newsletterov, segmentácia databázy, A/B testovanie predmetov a obsahu, sledovanie otvorení, preklikov a priamych tržieb z e-mailingu.",
         "price_eur": "180.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/email-marketing/",
         "category": "Business & Industrial > Advertising & Marketing > Email Marketing",
@@ -475,8 +473,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-EMAIL-DELIV-120",
-        "title": "Audit dorucitelnosti e-mailov a nastavenie SPF, DKIM a DMARC",
-        "desc": "Oprava problemov s padanim newsletterov do spamu. Technicke nastavenie DNS zaznamov SPF, DKIM a DMARC podla pravidiel Google a Yahoo, kontrola reputacie domeny a hygiena databazy kontaktov.",
+        "title": "Audit doručiteľnosti e-mailov a nastavenie SPF, DKIM a DMARC",
+        "desc": "Oprava problémov s padaním newsletterov do spamu. Technické nastavenie DNS záznamov SPF, DKIM a DMARC podľa pravidiel Google a Yahoo, kontrola reputácie domény a hygiena databázy kontaktov.",
         "price_eur": "120.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/email-marketing/",
         "category": "Business & Industrial > Advertising & Marketing > Email Marketing",
@@ -490,10 +488,10 @@ CATALOG: list[dict] = [
     {
         "item_id": "NOKTO-WEB-FIRM-590",
         "group_id": "NOKTO-WEB-CREATION",
-        "variant_dict": {"typ": "Firemny prezentacny web", "platforma": "Ciste HTML / SEO-ready"},
+        "variant_dict": {"typ": "Firemný prezentačný web", "platforma": "Čisté HTML / SEO-ready"},
         "variant_dict_en": {"type": "Business Website", "stack": "Fast Static HTML / SEO-Ready"},
-        "title": "Tvorba prezentacneho firemneho webu s technickym SEO v zaklade",
-        "desc": "Rychly, moderny firemny web postaveny od nuly s cistym kodom a Core Web Vitals v zelenych cislach. Zahranuje navrh struktury podla klucovych slov, responzivny dizajn, kontaktny formular, GDPR listu, schema.org a napojenie na Search Console.",
+        "title": "Tvorba prezentačného firemného webu s technickým SEO v základe",
+        "desc": "Rýchly, moderný firemný web postavený od nuly s čistým kódom a Core Web Vitals v zelených číslach. Zahŕňa návrh štruktúry podľa kľúčových slov, responzívny dizajn, kontaktný formulár, GDPR lištu, schema.org a napojenie na Search Console.",
         "price_eur": "590.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/tvorba-webov/",
         "category": "Business & Industrial > Web Design & Development",
@@ -505,10 +503,10 @@ CATALOG: list[dict] = [
     {
         "item_id": "NOKTO-WEB-WP-690",
         "group_id": "NOKTO-WEB-CREATION",
-        "variant_dict": {"typ": "WordPress firemny web", "platforma": "WordPress + Rank Math"},
+        "variant_dict": {"typ": "WordPress firemný web", "platforma": "WordPress + Rank Math"},
         "variant_dict_en": {"type": "WordPress Business Site", "stack": "WordPress + Rank Math"},
-        "title": "Tvorba WordPress webovej stranky na kluc s optimalizaciou rychlosti",
-        "desc": "Kompletna tvorba firemneho webu na WordPresse s jednoduchou administraciou pre klienta. Nastavenie rychlej temy, Rank Math SEO, cache a WebP obrazkov, bezpecnostnych zaloh, formulárov a GA4 analytiky.",
+        "title": "Tvorba WordPress webovej stránky na kľúč s optimalizáciou rýchlosti",
+        "desc": "Kompletná tvorba firemného webu na WordPresse s jednoduchou administráciou pre klienta. Nastavenie rýchlej témy, Rank Math SEO, cache a WebP obrázkov, bezpečnostných záloh, formulárov a GA4 analytiky.",
         "price_eur": "690.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/tvorba-webov/",
         "category": "Business & Industrial > Web Design & Development",
@@ -520,10 +518,10 @@ CATALOG: list[dict] = [
     {
         "item_id": "NOKTO-WEB-LP-290",
         "group_id": "NOKTO-WEB-CREATION",
-        "variant_dict": {"typ": "Konverzna landing page", "platforma": "Custom / WordPress"},
+        "variant_dict": {"typ": "Konverzná landing page", "platforma": "Custom / WordPress"},
         "variant_dict_en": {"type": "Conversion Landing Page", "stack": "Custom / WordPress"},
-        "title": "Tvorba konverznej landing page a predajnej stranky pre PPC alebo SEO",
-        "desc": "Jednostrankova alebo produktova pristavacia stranka navrhnuta pre maximalny konverzny pomer z Google Ads alebo organickeho vyhladavania. Jasny nadpis, social proof, porovnavacia tabulka, FAQ a meranie konverzii.",
+        "title": "Tvorba konverznej landing page a predajnej stránky pre PPC alebo SEO",
+        "desc": "Jednostránková alebo produktová pristávacia stránka navrhnutá pre maximálny konverzný pomer z Google Ads alebo organického vyhľadávania. Jasný nadpis, social proof, porovnávacia tabuľka, FAQ a meranie konverzií.",
         "price_eur": "290.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/tvorba-webov/",
         "category": "Business & Industrial > Web Design & Development",
@@ -534,8 +532,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-WEB-REDESIGN-490",
-        "title": "Redizajn existujuceho webu bez straty SEO pozicii a navstevnosti",
-        "desc": "Modernizacia zastaraleho webu tak, aby ste nestratili doterajsie pozicie v Google. Zahranuje zalohu URL, zachovanie alebo presmerovanie silnych stranok, zrychlenie nacitania, novy cisty dizajn a lepsiu konverznu cestu.",
+        "title": "Redizajn existujúceho webu bez straty SEO pozícií a návštevnosti",
+        "desc": "Modernizácia zastaralého webu tak, aby ste nestratili doterajšie pozície v Google. Zahŕňa zálohu URL, zachovanie alebo presmerovanie silných stránok, zrýchlenie načítania, nový čistý dizajn a lepšiu konverznú cestu.",
         "price_eur": "490.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/tvorba-webov/",
         "category": "Business & Industrial > Web Design & Development",
@@ -546,8 +544,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-WEB-CARE-79",
-        "title": "Mesacna technicka sprava webu, aktualizacie, zalohy a monitoring",
-        "desc": "Pravidelna udrzba WordPress alebo HTML webu: tyzdenne zalohy mimo servera, bezpecnostne aktualizacie jadra a pluginov, monitoring dostupnosti 24/7 a drobne textove ci graficke upravy do 1 hodiny mesacne.",
+        "title": "Mesačná technická správa webu, aktualizácie, zálohy a monitoring",
+        "desc": "Pravidelná údržba WordPress alebo HTML webu: týždenné zálohy mimo servera, bezpečnostné aktualizácie jadra a pluginov, monitoring dostupnosti 24/7 a drobné textové či grafické úpravy do 1 hodiny mesačne.",
         "price_eur": "79.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/tvorba-webov/",
         "category": "Business & Industrial > Web Design & Development",
@@ -563,8 +561,8 @@ CATALOG: list[dict] = [
         "group_id": "NOKTO-ESHOP-BUILD",
         "variant_dict": {"platforma": "Shoptet"},
         "variant_dict_en": {"platform": "Shoptet"},
-        "title": "Tvorba a spustenie Shoptet e-shopu na kluc s SEO nastavenim",
-        "desc": "Kompletne spustenie Shoptet e-shopu pripraveneho na predaj aj organicky rast. Nastavenie sablony, platobnych bran a dopravy, struktury kategorii podla klucovych slov, SEO modulu, napojenie na Heureku, Google Merchant Center a GA4.",
+        "title": "Tvorba a spustenie Shoptet e-shopu na kľúč s SEO nastavením",
+        "desc": "Kompletné spustenie Shoptet e-shopu pripraveného na predaj aj organický rast. Nastavenie šablóny, platobných brán a dopravy, štruktúry kategórií podľa kľúčových slov, SEO modulu, napojenie na Heureku, Google Merchant Center a GA4.",
         "price_eur": "690.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/tvorba-eshopov/",
         "category": "Business & Industrial > E-Commerce Development",
@@ -578,8 +576,8 @@ CATALOG: list[dict] = [
         "group_id": "NOKTO-ESHOP-BUILD",
         "variant_dict": {"platforma": "WooCommerce"},
         "variant_dict_en": {"platform": "WooCommerce"},
-        "title": "Tvorba WooCommerce e-shopu na mieru bez mesacnych poplatkov za prenajom",
-        "desc": "Vlastny e-shop na WordPress + WooCommerce bez viazanosti na mesacny prenajom platformy. Cista struktura kategorii, platobna brana, fakturacia, Product schema, cache a priprava pre Google Shopping.",
+        "title": "Tvorba WooCommerce e-shopu na mieru bez mesačných poplatkov za prenájom",
+        "desc": "Vlastný e-shop na WordPress a WooCommerce bez viazanosti na mesačný prenájom platformy. Čistá štruktúra kategórií, platobná brána, fakturácia, Product schéma, cache a príprava pre Google Shopping.",
         "price_eur": "990.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/tvorba-eshopov/",
         "category": "Business & Industrial > E-Commerce Development",
@@ -590,8 +588,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-ESHOP-MIGRATE-350",
-        "title": "Migracia e-shopu na Shoptet alebo WooCommerce vratane 301 presmerovani",
-        "desc": "Bezpecny prenos produktov, kategorii, zakaznikov a URL struktury z inej platformy. Overenie HTTP stavov vsetkych starych URL a presna 301 mapa (produkt na produkt, kategoria na kategoriu), aby ste nestratili pozicie v Google.",
+        "title": "Migrácia e-shopu na Shoptet alebo WooCommerce vrátane 301 presmerovaní",
+        "desc": "Bezpečný prenos produktov, kategórií, zákazníkov a URL štruktúry z inej platformy. Overenie HTTP stavov všetkých starých URL a presná 301 mapa (produkt na produkt, kategória na kategóriu), aby ste nestratili pozície v Google.",
         "price_eur": "350.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/tvorba-eshopov/",
         "category": "Business & Industrial > E-Commerce Development",
@@ -602,8 +600,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-ESHOP-CARE-220",
-        "title": "Mesacna sprava a rozvoj e-shopu (SEO, feedy, kategorie, konverzie)",
-        "desc": "Pravidelna mesacna starostlivost o rast e-shopu: doplnanie kategorii a popisov, kontrola Google Merchant Center chyb, sprava porovnavacov cien, upravy konverznej cesty a mesacny vyhodnocovaci hovor.",
+        "title": "Mesačná správa a rozvoj e-shopu: SEO, feedy, kategórie a konverzie",
+        "desc": "Pravidelná mesačná starostlivosť o rast e-shopu: dopĺňanie kategórií a popisov, kontrola Google Merchant Center chýb, správa porovnávačov cien, úpravy konverznej cesty a mesačný vyhodnocovací hovor.",
         "price_eur": "220.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/tvorba-eshopov/",
         "category": "Business & Industrial > E-Commerce Services",
@@ -616,8 +614,8 @@ CATALOG: list[dict] = [
     # 13. Analytics (GA4/GTM), CRO & AI Automation
     {
         "item_id": "NOKTO-GA4-GTM-190",
-        "title": "Nastavenie Google Analytics 4, Google Tag Manager a merania konverzii",
-        "desc": "Presne meranie formularov, telefonatov, nakupov a trzieb v Google Analytics 4 cez Google Tag Manager vratane Consent Mode v2 (cookie lista) a prepojenia s Google Ads a Search Console.",
+        "title": "Nastavenie Google Analytics 4, Google Tag Manager a merania konverzií",
+        "desc": "Presné meranie formulárov, telefonátov, nákupov a tržieb v Google Analytics 4 cez Google Tag Manager vrátane Consent Mode v2 (cookie lišta) a prepojenia s Google Ads a Search Console.",
         "price_eur": "190.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/analytika-a-automatizacia/",
         "category": "Business & Industrial > Advertising & Marketing > Web Analytics",
@@ -629,7 +627,7 @@ CATALOG: list[dict] = [
     {
         "item_id": "NOKTO-CRO-AUDIT-220",
         "title": "CRO a UX audit konverznej cesty webu alebo e-shopu",
-        "desc": "Analyza dovodov, preco navstevnici odchadzaju bez objednavky alebo dopytu. Kontrola vstupnych stranok, kosika, formularov, mobilneho pouzivania a dat z GA4 a Microsoft Clarity s navrhom konkretnych zmien na zvysenie konverzneho pomeru.",
+        "desc": "Analýza dôvodov, prečo návštevníci odchádzajú bez objednávky alebo dopytu. Kontrola vstupných stránok, košíka, formulárov, mobilného používania a dát z GA4 a Microsoft Clarity s návrhom konkrétnych zmien na zvýšenie konverzného pomeru.",
         "price_eur": "220.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/analytika-a-automatizacia/",
         "category": "Business & Industrial > Advertising & Marketing > Conversion Optimization",
@@ -640,8 +638,8 @@ CATALOG: list[dict] = [
     },
     {
         "item_id": "NOKTO-AI-AUTO-290",
-        "title": "Firemna AI a marketingova automatizacia na mieru (n8n, Python, API)",
-        "desc": "Automatizacia opakujucich sa uloh vo firme a marketingu: generovanie a kontrola produktovych popisov, prepojenie CRM, Google Sheets, e-mailingu a AI modelov cez n8n alebo vlastne Python skripty.",
+        "title": "Firemná AI a marketingová automatizácia na mieru (n8n, Python, API)",
+        "desc": "Automatizácia opakujúcich sa úloh vo firme a marketingu: generovanie a kontrola produktových popisov, prepojenie CRM, Google Sheets, e-mailingu a AI modelov cez n8n alebo vlastné Python skripty.",
         "price_eur": "290.00 EUR",
         "url_sk": f"{BASE}/sk/sluzby/analytika-a-automatizacia/",
         "category": "Business & Industrial > Software & Automation Services",
@@ -675,7 +673,7 @@ def _build_record(item: dict, *, us_mode: bool = False) -> dict:
             "return_policy": f"{BASE}/en/terms/",
             "seller_privacy_policy": f"{BASE}/en/privacy/",
             "seller_tos": f"{BASE}/en/terms/",
-            "offer_id": f"nokto-{item['item_id'].lower()}-us",
+            "offer_id": f"{item['item_id'].lower()}-us",
         }
         vdict = item.get("variant_dict_en")
     else:
@@ -698,7 +696,7 @@ def _build_record(item: dict, *, us_mode: bool = False) -> dict:
             "return_policy": f"{BASE}/sk/terms/",
             "seller_privacy_policy": f"{BASE}/sk/privacy/",
             "seller_tos": f"{BASE}/sk/terms/",
-            "offer_id": f"nokto-{item['item_id'].lower()}",
+            "offer_id": item["item_id"].lower(),
         }
         vdict = item.get("variant_dict")
 
@@ -723,12 +721,52 @@ CSV_FIELDS = [
 ]
 
 
+def validate_feed(records: list[dict]) -> None:
+    """Validate every record against OpenAI Product Feed schema rules."""
+    req = {"item_id", "title", "description", "url", "brand", "seller_name",
+           "image_url", "availability", "price", "target_countries", "store_country"}
+    seen_ids = set()
+    seen_offers = set()
+    group_combos: dict[str, set[tuple]] = {}
+    group_keys: dict[str, tuple[str, ...]] = {}
+    for r in records:
+        missing = req - set(r.keys())
+        assert not missing, f"Missing required fields {missing} on {r.get('item_id')}"
+        assert r["item_id"] not in seen_ids, f"Duplicate item_id: {r['item_id']}"
+        seen_ids.add(r["item_id"])
+        assert r["offer_id"] not in seen_offers, f"Duplicate offer_id: {r['offer_id']}"
+        seen_offers.add(r["offer_id"])
+        assert len(r["title"]) <= 150, f"Title too long: {r['item_id']}"
+        assert len(r["description"]) <= 5000, f"Description too long: {r['item_id']}"
+        assert r["url"].startswith("https://"), f"Non-HTTPS URL: {r['url']}"
+        assert r["image_url"].startswith("https://"), f"Non-HTTPS image_url: {r['image_url']}"
+        assert r["availability"] in {"in_stock", "out_of_stock", "pre_order", "backorder", "unknown"}
+        amt_str, cur = r["price"].split(" ")
+        assert float(amt_str) > 0, f"Price must be positive: {r['price']}"
+        assert len(cur) == 3 and cur.isupper(), f"Invalid currency: {cur}"
+        if r.get("listing_has_variations"):
+            gid = r["group_id"]
+            assert gid != r["item_id"], f"group_id == item_id: {gid}"
+            vd = r["variant_dict"]
+            assert isinstance(vd, dict) and len(vd) > 0
+            keys = tuple(sorted(vd.keys()))
+            if gid in group_keys:
+                assert group_keys[gid] == keys, f"Inconsistent variant keys in {gid}"
+            else:
+                group_keys[gid] = keys
+            combo = tuple((k, vd[k]) for k in keys)
+            group_combos.setdefault(gid, set())
+            assert combo not in group_combos[gid], f"Duplicate variant combo in {gid}: {combo}"
+            group_combos[gid].add(combo)
+
+
 def write_feeds(repo_root: Path) -> None:
     feeds_dir = repo_root / "feeds"
     feeds_dir.mkdir(parents=True, exist_ok=True)
 
     for suffix, us_mode in [("", False), ("-us", True)]:
         records = [_build_record(item, us_mode=us_mode) for item in CATALOG]
+        validate_feed(records)
 
         jsonl_path = feeds_dir / f"products{suffix}.jsonl"
         jsonl_lines = [json.dumps(r, ensure_ascii=False) for r in records]
@@ -751,7 +789,7 @@ def write_feeds(repo_root: Path) -> None:
                     else:
                         row[col] = str(val)
                 writer.writerow(row)
-        print(f"  wrote feeds/products{suffix}.jsonl & .csv ({len(records)} items)")
+        print(f"  wrote feeds/products{suffix}.jsonl & .csv ({len(records)} items, validated OK)")
 
 
 if __name__ == "__main__":

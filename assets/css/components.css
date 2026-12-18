@@ -259,8 +259,9 @@
 .nav-dropdown {
   position: absolute; top: 100%; left: 50%; transform: translateX(-50%) translateY(8px);
   background: #fff; border: 1px solid var(--border-light); border-radius: 12px;
-  box-shadow: 0 12px 32px rgba(60,64,67,0.16); padding: 8px; margin: 0; list-style: none;
-  min-width: 240px; opacity: 0; visibility: hidden; transition: opacity .18s ease, transform .18s ease;
+  box-shadow: 0 12px 32px rgba(60,64,67,0.16); padding: 10px; margin: 0; list-style: none;
+  min-width: 470px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 8px;
+  opacity: 0; visibility: hidden; transition: opacity .18s ease, transform .18s ease;
   z-index: 60;
 }
 .nav-drop:hover .nav-dropdown, .nav-drop:focus-within .nav-dropdown {

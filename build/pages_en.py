@@ -3,7 +3,7 @@
 from engine import (base, page_hero, cta_band, faq_block, faq_schema,
                     steps_block, benefit_cards, price_cards, results_slider, result_block,
                     featured_case_study_apparel, featured_case_study_kids,
-                    render_boris_case_card,
+                    featured_case_study_servisprofi, render_boris_case_card,
                     partner_logo_card, ORG_SCHEMA, EMAIL, BASE, gicon, PHONE_TEL, PHONE_DISPLAY,
                     _bars, _sparkline, _VIOLET_L, _VIOLET, _ORANGE, _CERULEAN)
 
@@ -132,19 +132,33 @@ EN_PILLARS = [
 ]
 EN_SUPPORT = [
     ("/en/services/#eshop", "E-commerce SEO",
-     "More sales from categories and products (Shoptet, marketplaces, Google Shopping).", "shop", "#1DACD6"),
+     "More sales from categories and products (Shoptet, WooCommerce, Shopify, Google Shopping).", "shop", "#1DACD6"),
     ("/en/services/#wordpress", "WordPress SEO",
-     "Speed, plugins, schema and structure. A WordPress site Google ranks higher.", "code", "#6A3FC4"),
+     "Speed, Rank Math/Yoast, schema and structure. A WordPress site Google ranks higher.", "code", "#6A3FC4"),
     ("/en/services/#audit", "SEO audit and analysis",
-     "A precise picture of what holds your site back, with a prioritized plan.", "audit", "#6A3FC4"),
+     "40-point technical audit, keyword research and prioritized action plan.", "audit", "#6A3FC4"),
     ("/en/services/#links", "Link building",
-     "Backlinks and authority, without which reaching the top is out of reach.", "link", "#F75940"),
+     "Clean editorial backlinks and authority without spam networks.", "link", "#F75940"),
+]
+EN_EXTENDED = [
+    ("/en/services/#ppc", "Google Ads and PPC",
+     "Search, Google Shopping and Performance Max optimization focused on CPA and ROAS.", "target", "#1DACD6"),
+    ("/en/services/#email", "Email marketing",
+     "Klaviyo, Ecomail and SmartEmailing flows: abandoned cart, welcome series, SPF/DKIM/DMARC.", "mail", "#9B6FD9"),
+    ("/en/services/#web", "Web development",
+     "Fast custom websites, WordPress builds, conversion landing pages and SEO-safe redesigns.", "web", "#6A3FC4"),
+    ("/en/services/#eshop-build", "E-shop development",
+     "Turnkey Shoptet and WooCommerce builds, 301 store migrations and XML/JSONL feeds.", "shop", "#F75940"),
+    ("/en/services/#copywriting", "SEO copywriting",
+     "Expert SEO articles, category copy and 10-section PDP descriptions built for Google & AI.", "audit", "#6A3FC4"),
+    ("/en/services/#analytics", "GA4, CRO & AI Feeds",
+     "GA4/GTM conversion tracking, CRO audit, ChatGPT Product Feed and workflow automation.", "bolt", "#1DACD6"),
 ]
 EN_PARTNERS = [
-    ("https://flamia.studio", "flamia.png", "Web design: Flamia Studio",
-     "A custom website that gets found and sells. Design and development by our partner Flamia Studio."),
-    ("https://peterkocur.sk", "peterkocur.png", "PPC advertising: Peter Kocur",
-     "Google Ads for results now, while SEO gains momentum. Run by my partner Peter Kocur."),
+    ("https://flamia.studio", "flamia.png", "Web design partner: Flamia Studio",
+     "Larger bespoke brand design systems delivered in tandem with our partner Flamia Studio."),
+    ("https://peterkocur.sk", "peterkocur.png", "PPC partner: Peter Kocur",
+     "Large-scale performance ad budgets managed alongside my verified partner Peter Kocur."),
 ]
 
 
@@ -164,13 +178,17 @@ def en_services_grid(cols: int = 3) -> str:
                       for i, s in enumerate(EN_PILLARS))
     support = "".join(_en_card(*s, ["tag-cerulean", "tag-violet", "tag-orange", "tag-violet-light"][i], (i + 1) * 100)
                       for i, s in enumerate(EN_SUPPORT))
+    extended = "".join(_en_card(*s, ["tag-cerulean", "tag-violet-light", "tag-violet", "tag-orange", "tag-violet", "tag-cerulean"][i], ((i % 3) + 1) * 100)
+                       for i, s in enumerate(EN_EXTENDED))
     partners = "".join(partner_logo_card(href, logo, title, text, (i + 1) * 100)
                        for i, (href, logo, title, text) in enumerate(EN_PARTNERS))
     return (f'<div class="grid-3">{pillars}</div>'
-            f'<h3 style="margin:42px 0 22px;">Plus supporting services</h3>'
+            f'<h3 style="margin:42px 0 22px;">Specialized SEO services</h3>'
             f'<div class="grid-4">{support}</div>'
-            f'<h3 style="margin:42px 0 22px;">Add-on services from partners</h3>'
-            f'<p style="max-width:720px; margin:0 0 20px; color:var(--text-muted);">I do not build websites or run PPC myself. I offer them together with proven partners I work with on the same project.</p>'
+            f'<h3 style="margin:42px 0 22px;">PPC, email marketing, web &amp; e-shop development, and AI</h3>'
+            f'<div class="grid-3">{extended}</div>'
+            f'<h3 style="margin:42px 0 22px;">Extended partner capacity</h3>'
+            f'<p style="max-width:720px; margin:0 0 20px; color:var(--text-muted);">Alongside Nokto Studio service packages, I collaborate with proven partners on larger custom design and ad-spend engagements.</p>'
             f'<div class="partner-band">{partners}</div>')
 
 
@@ -487,6 +505,42 @@ def en_services() -> tuple[str, str]:
     {eshop_section}
     {wordpress_section}
     {audit_section}
+<section class="section" id="copywriting">
+  <div class="container">
+    <div class="section-head"><span class="section-label">SEO copywriting</span><h2>SEO copywriting, expert articles and product descriptions</h2></div>
+    <p style="max-width:720px;">Generic AI filler does not rank. I write long-form articles, category guides, and 10-section product descriptions grounded in keyword research, primary-source fact-checking, and 60-word direct answers built for Google AI Mode and ChatGPT citations. Packs start at 190 EUR (6-month editorial plan) and 220 EUR/month (4 expert articles).</p>
+  </div>
+</section>
+<section class="section section-alt" id="ppc">
+  <div class="container">
+    <div class="section-head"><span class="section-label">PPC &amp; Google Ads</span><h2>Google Ads management, Shopping &amp; Performance Max</h2></div>
+    <p style="max-width:720px;">Need leads or e-commerce orders immediately while SEO compounds? I handle Google Ads account setup (220 EUR), deep PPC audits (140 EUR), and ongoing Search, Shopping, and PMax management from 180 EUR/month. You pay ad spend directly to Google with zero markup.</p>
+  </div>
+</section>
+<section class="section" id="email">
+  <div class="container">
+    <div class="section-head"><span class="section-label">Email marketing</span><h2>Email marketing automation, Klaviyo, Ecomail &amp; deliverability</h2></div>
+    <p style="max-width:720px;">Turn one-time buyers into repeat customers. Full platform setup (250 EUR), automated e-commerce flows like abandoned cart and welcome series (190 EUR), SPF/DKIM/DMARC deliverability audits (120 EUR), and monthly newsletter management from 180 EUR/month.</p>
+  </div>
+</section>
+<section class="section section-alt" id="web">
+  <div class="container">
+    <div class="section-head"><span class="section-label">Web development</span><h2>Fast SEO-first websites, WordPress builds &amp; landing pages</h2></div>
+    <p style="max-width:720px;">Every website is architected around real search demand before writing code. Custom static business sites from 590 EUR, turnkey WordPress websites from 690 EUR, high-converting landing pages at 290 EUR, SEO-safe redesigns from 490 EUR, and monthly care at 79 EUR/month.</p>
+  </div>
+</section>
+<section class="section" id="eshop-build">
+  <div class="container">
+    <div class="section-head"><span class="section-label">E-shop development</span><h2>Turnkey Shoptet &amp; WooCommerce stores, migrations &amp; feeds</h2></div>
+    <p style="max-width:720px;">Launch an online store built for Google Shopping, organic categories, and AI discovery. Shoptet builds from 690 EUR, custom WooCommerce from 990 EUR, verified 301 store migrations from 350 EUR, and XML/JSONL product feed optimization at 190 EUR.</p>
+  </div>
+</section>
+<section class="section section-alt" id="analytics">
+  <div class="container">
+    <div class="section-head"><span class="section-label">Analytics, CRO &amp; AI</span><h2>GA4 conversion tracking, CRO audits &amp; ChatGPT Product Feeds</h2></div>
+    <p style="max-width:720px;">Measure every lead and checkout with GA4, GTM, and Consent Mode v2 (190 EUR), uncover checkout friction via CRO/UX audits (220 EUR), deploy an OpenAI Commerce ChatGPT Product Feed (240 EUR), or automate catalog and reporting workflows via n8n and Python (from 290 EUR).</p>
+  </div>
+</section>
 <section class="section" id="pricing">
   <div class="container">
     <div class="section-head"><span class="section-label">Pricing</span><h2>Simple, transparent pricing</h2></div>
@@ -584,7 +638,32 @@ def en_pricing() -> tuple[str, str]:
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="full-pricing">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-label">Full service catalog</span>
+      <h2>All services, sub-services &amp; transparent pricing</h2>
+      <p class="section-subheading">Monthly retainers, one-off audits, Google Ads PPC, email marketing, web &amp; e-shop builds, and ChatGPT Product Feeds.</p>
+    </div>
+    <table class="metric-table">
+      <tr><th>Service / Package</th><th>Scope</th><th>Type</th><th>EUR (SK/CZ)</th><th>USD (US/Global)</th></tr>
+      <tr><td><strong>Monthly SEO &amp; GEO Retainers (Starter / Growth / Authority)</strong></td><td>Technical SEO, on-page, Maps, GEO in ChatGPT, AI tracking</td><td>Monthly</td><td>180 / 220 / 290 EUR</td><td>250 / 450 / 750 USD</td></tr>
+      <tr><td><strong>40-Point SEO Audit (Website / E-Shop)</strong></td><td>Technical, content, 30 to 100 KWs, 3 competitors, action plan</td><td>One-off</td><td>180 / 240 EUR</td><td>290 / 390 USD</td></tr>
+      <tr><td><strong>Keyword Research (AKW) &amp; Gap Analysis</strong></td><td>Search volume universe, 3-layer fan-out, intent clusters</td><td>One-off</td><td>220 / 180 EUR</td><td>320 / 260 USD</td></tr>
+      <tr><td><strong>AI Visibility Audit / GEO / ChatGPT Product Feed</strong></td><td>AI SoV audit, GEO optimization, OpenAI JSONL/CSV feed, llms.txt</td><td>One-off / Mo</td><td>90 to 240 EUR</td><td>140 to 350 USD</td></tr>
+      <tr><td><strong>Google Business Profile &amp; Local SEO</strong></td><td>GBP optimization, local pack, review workflow, city pages</td><td>One-off / Mo</td><td>150 to 220 EUR</td><td>220 to 350 USD</td></tr>
+      <tr><td><strong>Google Ads &amp; PPC Optimization</strong></td><td>PPC audit (140 EUR), setup (220 EUR), Search/Shopping mgt</td><td>One-off / Mo</td><td>140 to 220 EUR</td><td>220 to 350 USD</td></tr>
+      <tr><td><strong>Email Marketing (Klaviyo / Ecomail / SmartEmailing)</strong></td><td>Deliverability SPF/DKIM, setup, abandoned cart flows, campaigns</td><td>One-off / Mo</td><td>120 to 250 EUR</td><td>180 to 390 USD</td></tr>
+      <tr><td><strong>Website Development &amp; Landing Pages</strong></td><td>Landing page (290 EUR), business site (590 EUR), WordPress (690 EUR)</td><td>One-off / Mo</td><td>79 to 690 EUR</td><td>110 to 990 USD</td></tr>
+      <tr><td><strong>E-Shop Development &amp; Store Migrations</strong></td><td>Shoptet (690 EUR), WooCommerce (990 EUR), 301 migration (350 EUR)</td><td>One-off / Mo</td><td>190 to 990 EUR</td><td>290 to 1,490 USD</td></tr>
+      <tr><td><strong>SEO Copywriting &amp; Link Building</strong></td><td>4 articles (220 EUR), 10 categories (240 EUR), white-hat links</td><td>One-off / Mo</td><td>150 to 240 EUR</td><td>220 to 380 USD</td></tr>
+      <tr><td><strong>GA4/GTM Tracking, CRO Audit &amp; AI Automation</strong></td><td>GA4 + Consent Mode v2 (190 EUR), CRO (220 EUR), n8n/Python (290 EUR+)</td><td>One-off</td><td>190 to 290+ EUR</td><td>290 to 490+ USD</td></tr>
+    </table>
+    <p style="margin-top:18px; font-size:0.9rem; color:var(--text-muted);">Machine-readable OpenAI Commerce Product Feed: <a href="/feeds/products-us.jsonl" style="font-weight:700; color:var(--brand-primary-deep);">products-us.jsonl</a> · <a href="/feeds/products-us.csv" style="font-weight:700; color:var(--brand-primary-deep);">products-us.csv</a></p>
+  </div>
+</section>
+
+<section class="section section-alt">
   <div class="container">
     <div class="grid-2" style="align-items:start;">
       <div class="prose">
@@ -606,7 +685,7 @@ def en_pricing() -> tuple[str, str]:
         <p style="margin-bottom:14px;">A law firm website in a town of 50,000 people:</p>
         <ul class="deliv-list">
           <li><span class="check">✓</span><span><strong>Month 1:</strong> audit + technical fixes + Google profile (Starter package, 180 EUR)</span></li>
-          <li><span class="check">✓</span><span><strong>Months 2 to 4:</strong> content pages for customer questions (Growth package, 180 EUR)</span></li>
+          <li><span class="check">✓</span><span><strong>Months 2 to 4:</strong> content pages for customer questions (Growth package, 220 EUR)</span></li>
           <li><span class="check">✓</span><span><strong>Months 5+:</strong> maintenance, link building, comprehensive AI visibility (Authority package, 290 EUR)</span></li>
         </ul>
         <p style="margin-top:14px; font-size:0.9rem; color:var(--text-muted);">I confirm the real numbers for your website in the free audit.</p>
@@ -749,7 +828,32 @@ def en_contact() -> tuple[str, str]:
 {page_hero("Contact", "Free website audit. Delivered in 1 to 2 business days.",
            "Send your website address and e-mail. I will send you a free initial audit: what holds your site back in Google and what SEO could mean. Mobile friendly, no commitment.",
            [("Home", "/en/"), ("Contact", None)])}
-<section class="section">
+<section class="section" id="full-pricing">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-label">Full service catalog</span>
+      <h2>All services, sub-services &amp; transparent pricing</h2>
+      <p class="section-subheading">Monthly retainers, one-off audits, Google Ads PPC, email marketing, web &amp; e-shop builds, and ChatGPT Product Feeds.</p>
+    </div>
+    <table class="metric-table">
+      <tr><th>Service / Package</th><th>Scope</th><th>Type</th><th>EUR (SK/CZ)</th><th>USD (US/Global)</th></tr>
+      <tr><td><strong>Monthly SEO &amp; GEO Retainers (Starter / Growth / Authority)</strong></td><td>Technical SEO, on-page, Maps, GEO in ChatGPT, AI tracking</td><td>Monthly</td><td>180 / 220 / 290 EUR</td><td>250 / 450 / 750 USD</td></tr>
+      <tr><td><strong>40-Point SEO Audit (Website / E-Shop)</strong></td><td>Technical, content, 30 to 100 KWs, 3 competitors, action plan</td><td>One-off</td><td>180 / 240 EUR</td><td>290 / 390 USD</td></tr>
+      <tr><td><strong>Keyword Research (AKW) &amp; Gap Analysis</strong></td><td>Search volume universe, 3-layer fan-out, intent clusters</td><td>One-off</td><td>220 / 180 EUR</td><td>320 / 260 USD</td></tr>
+      <tr><td><strong>AI Visibility Audit / GEO / ChatGPT Product Feed</strong></td><td>AI SoV audit, GEO optimization, OpenAI JSONL/CSV feed, llms.txt</td><td>One-off / Mo</td><td>90 to 240 EUR</td><td>140 to 350 USD</td></tr>
+      <tr><td><strong>Google Business Profile &amp; Local SEO</strong></td><td>GBP optimization, local pack, review workflow, city pages</td><td>One-off / Mo</td><td>150 to 220 EUR</td><td>220 to 350 USD</td></tr>
+      <tr><td><strong>Google Ads &amp; PPC Optimization</strong></td><td>PPC audit (140 EUR), setup (220 EUR), Search/Shopping mgt</td><td>One-off / Mo</td><td>140 to 220 EUR</td><td>220 to 350 USD</td></tr>
+      <tr><td><strong>Email Marketing (Klaviyo / Ecomail / SmartEmailing)</strong></td><td>Deliverability SPF/DKIM, setup, abandoned cart flows, campaigns</td><td>One-off / Mo</td><td>120 to 250 EUR</td><td>180 to 390 USD</td></tr>
+      <tr><td><strong>Website Development &amp; Landing Pages</strong></td><td>Landing page (290 EUR), business site (590 EUR), WordPress (690 EUR)</td><td>One-off / Mo</td><td>79 to 690 EUR</td><td>110 to 990 USD</td></tr>
+      <tr><td><strong>E-Shop Development &amp; Store Migrations</strong></td><td>Shoptet (690 EUR), WooCommerce (990 EUR), 301 migration (350 EUR)</td><td>One-off / Mo</td><td>190 to 990 EUR</td><td>290 to 1,490 USD</td></tr>
+      <tr><td><strong>SEO Copywriting &amp; Link Building</strong></td><td>4 articles (220 EUR), 10 categories (240 EUR), white-hat links</td><td>One-off / Mo</td><td>150 to 240 EUR</td><td>220 to 380 USD</td></tr>
+      <tr><td><strong>GA4/GTM Tracking, CRO Audit &amp; AI Automation</strong></td><td>GA4 + Consent Mode v2 (190 EUR), CRO (220 EUR), n8n/Python (290 EUR+)</td><td>One-off</td><td>190 to 290+ EUR</td><td>290 to 490+ USD</td></tr>
+    </table>
+    <p style="margin-top:18px; font-size:0.9rem; color:var(--text-muted);">Machine-readable OpenAI Commerce Product Feed: <a href="/feeds/products-us.jsonl" style="font-weight:700; color:var(--brand-primary-deep);">products-us.jsonl</a> · <a href="/feeds/products-us.csv" style="font-weight:700; color:var(--brand-primary-deep);">products-us.csv</a></p>
+  </div>
+</section>
+
+<section class="section section-alt">
   <div class="container">
     <div class="grid-2" style="align-items:start;">
       <div class="card" style="text-align:center; border:2px solid var(--brand-primary);">
@@ -831,10 +935,8 @@ def en_portfolio() -> tuple[str, str]:
     c_itc = _sparkline([40, 55, 48, 62, 58, 75, 70, 88, 95, 92, 110, 121], _VIOLET)
     featured_apparel = featured_case_study_apparel("en")
     featured_kids = featured_case_study_kids("en")
-    boris_cards = "".join([
-        render_boris_case_card("servisprofi", "en"),
-        render_boris_case_card("energomonitor", "en"),
-    ])
+    featured_servis = featured_case_study_servisprofi("en")
+    energo_card = render_boris_case_card("energomonitor", "en")
     itc_card = result_block(
         title="Real estate app (client)", period="last 28 days",
         nums=[{"big": "121", "color": _VIOLET, "label": "clicks from Google (+49%)"},
@@ -844,18 +946,6 @@ def en_portfolio() -> tuple[str, str]:
         caption="SEO from scratch: technical SEO and content in the first month of work, and Google started bringing customers right away.",
         source="Google Search Console",
         partner="own", market="en")
-    next_card = """
-<div class="project-card card-hover" style="background:var(--bg-2);">
-  <div class="project-card-body">
-    <div class="rs-head">
-      <div><h3>Your website could be next</h3><span class="rs-period">Initial audit within 1 to 2 business days</span></div>
-      <span class="project-tag tag-cerulean">Free audit</span>
-    </div>
-    <p style="margin-top:16px;">I will review your Google Search Console, technical site health, local Google Business Profile, and how ChatGPT and Google AI currently cite your brand.</p>
-    <p>You get a prioritized action list backed by real numbers before any invoice.</p>
-    <a href="/en/contact/?audit=1" class="btn btn-primary" style="margin-top:auto;">Request free website audit</a>
-  </div>
-</div>"""
     body = f"""
 {page_hero("Portfolio", "How I helped clients grow in Google and AI search",
            "By writing content and fixing technical issues on the website. Results from Google Search Console, Google Analytics 4, and Google AI Mode.",
@@ -864,8 +954,8 @@ def en_portfolio() -> tuple[str, str]:
   <div class="container">
     {featured_apparel}
     {featured_kids}
-    <div class="grid-2" style="margin-bottom:28px;">{boris_cards}</div>
-    <div class="grid-2">{itc_card}{next_card}</div>
+    {featured_servis}
+    <div class="grid-2">{energo_card}{itc_card}</div>
   </div>
 </section>
 <section class="section">
@@ -883,8 +973,8 @@ def en_portfolio() -> tuple[str, str]:
       </div>
       <div class="benefit-card card-hover">
         <span class="benefit-icon">{gicon("ai", "#6A3FC4", 26)}</span>
-        <h3>Electrical service: monthly cooperation runs</h3>
-        <p>8,234 clicks and +192% growth in weekly AI citations after pivoting to B2B engineering. Reports go out every month with real numbers.</p>
+        <h3>Electrical service: November visibility breakout</h3>
+        <p>+91% Google Search clicks (2,110/mo) and +139% Google AI clicks (742/mo) after pivoting content to high-margin B2B services.</p>
       </div>
     </div>
   </div>

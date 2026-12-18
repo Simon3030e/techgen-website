@@ -13,6 +13,7 @@ assets/js/nav.js, forms.js and animations.js still find their hooks.
 import html as _html
 from case_apparel_data import slider_case_study_apparel, featured_case_study_apparel
 from case_kids_data import slider_case_study_kids, featured_case_study_kids
+from case_servisprofi_data import slider_case_study_servisprofi, featured_case_study_servisprofi
 from case_boris_data import render_boris_case_card
 
 # ---------------------------------------------------------------- constants
@@ -38,16 +39,22 @@ MARKET_HOME = {"sk": "/", "cz": "/cz/", "en": "/en/"}       # brand home
 SK_PATHS = {
     "", "sluzby/", "sluzby/seo-optimalizacia/", "sluzby/lodalne-seo/",
     "sluzby/seo-pre-ai-vyhladavace/", "sluzby/seo-pre-eshopy/", "sluzby/seo-audit/",
-    "sluzby/seo-pre-wordpress/",
-    "sluzby/linkbuilding/", "cennik/", "jak-pracujeme/", "vysledky/",
+    "sluzby/seo-pre-wordpress/", "sluzby/linkbuilding/",
+    "sluzby/ppc-reklama/", "sluzby/email-marketing/",
+    "sluzby/tvorba-webov/", "sluzby/tvorba-eshopov/",
+    "sluzby/seo-copywriting/", "sluzby/analytika-a-automatizacia/",
+    "cennik/", "jak-pracujeme/", "vysledky/",
     "faq/", "o-nas/", "kontakt/", "blog/", "privacy/", "terms/",
     "blog/seo-pre-eshop/", "blog/seo-audit-co-to-je/",
 }
 CZ_PATHS = {
     "", "sluzby/", "sluzby/seo-optimalizace/", "sluzby/lodalne-seo/",
     "sluzby/seo-pre-ai-vyhledavace/", "sluzby/seo-pre-eshopy/", "sluzby/seo-audit/",
-    "sluzby/seo-pre-wordpress/",
-    "sluzby/linkbuilding/", "cenik/", "jak-pracujeme/", "vysledky/", "faq/", "kontakt/", "blog/",
+    "sluzby/seo-pre-wordpress/", "sluzby/linkbuilding/",
+    "sluzby/ppc-reklama/", "sluzby/email-marketing/",
+    "sluzby/tvorba-webu/", "sluzby/tvorba-eshopu/",
+    "sluzby/seo-copywriting/", "sluzby/analytika-a-automatizace/",
+    "cenik/", "jak-pracujeme/", "vysledky/", "faq/", "kontakt/", "blog/",
     "privacy/", "terms/",
     "blog/seo-pro-eshop/", "blog/seo-audit-co-to-je/",
 }
@@ -74,6 +81,15 @@ HREFLANG_PAIR = {
     "sluzby/seo-audit/": "sluzby/seo-audit/",
     "sluzby/seo-pre-wordpress/": "sluzby/seo-pre-wordpress/",
     "sluzby/linkbuilding/": "sluzby/linkbuilding/",
+    "sluzby/ppc-reklama/": "sluzby/ppc-reklama/",
+    "sluzby/email-marketing/": "sluzby/email-marketing/",
+    "sluzby/tvorba-webov/": "sluzby/tvorba-webu/",
+    "sluzby/tvorba-webu/": "sluzby/tvorba-webov/",
+    "sluzby/tvorba-eshopov/": "sluzby/tvorba-eshopu/",
+    "sluzby/tvorba-eshopu/": "sluzby/tvorba-eshopov/",
+    "sluzby/seo-copywriting/": "sluzby/seo-copywriting/",
+    "sluzby/analytika-a-automatizacia/": "sluzby/analytika-a-automatizace/",
+    "sluzby/analytika-a-automatizace/": "sluzby/analytika-a-automatizacia/",
     "jak-pracujeme/": "jak-pracujeme/",
     "vysledky/": "vysledky/",
     "faq/": "faq/",
@@ -182,39 +198,57 @@ def nav_items(market: str) -> list[tuple[str, str]]:
     """(label, href) pairs for the desktop nav. Href uses {{p}} placeholders? No: plain."""
     if market == "sk":
         svc = ("Služby", "/sk/sluzby/", [
-            ("/sk/sluzby/seo-pre-ai-vyhladavace/", "AI viditeľnosť"),
-            ("/sk/sluzby/seo-optimalizacia/", "Google viditeľnosť"),
-            ("/sk/sluzby/lodalne-seo/", "Google Mapy viditeľnosť"),
+            ("/sk/sluzby/seo-pre-ai-vyhladavace/", "AI viditeľnosť a GEO"),
+            ("/sk/sluzby/seo-optimalizacia/", "SEO optimalizácia webu"),
+            ("/sk/sluzby/lodalne-seo/", "Lokálne SEO a Google Mapy"),
             ("/sk/sluzby/seo-pre-eshopy/", "SEO pre e-shopy"),
             ("/sk/sluzby/seo-pre-wordpress/", "SEO pre WordPress"),
-            ("/sk/sluzby/seo-audit/", "SEO audit a analýza"),
-            ("/sk/sluzby/linkbuilding/", "Linkbuilding"),
+            ("/sk/sluzby/seo-audit/", "SEO audit a analýza KWs"),
+            ("/sk/sluzby/linkbuilding/", "Linkbuilding a PR"),
+            ("/sk/sluzby/seo-copywriting/", "SEO copywriting a články"),
+            ("/sk/sluzby/ppc-reklama/", "PPC a Google Ads"),
+            ("/sk/sluzby/email-marketing/", "E-mail marketing"),
+            ("/sk/sluzby/tvorba-webov/", "Tvorba webov"),
+            ("/sk/sluzby/tvorba-eshopov/", "Tvorba e-shopov"),
+            ("/sk/sluzby/analytika-a-automatizacia/", "GA4, CRO a AI automatizácia"),
         ])
         rest = [("Cenník", "/sk/cennik/"), ("Ako pracujem", "/sk/jak-pracujeme/"),
                 ("Výsledky", "/sk/vysledky/"), ("Blog", "/sk/blog/"),
                 ("Kontakt", "/sk/kontakt/")]
     elif market == "cz":
         svc = ("Služby", "/cz/sluzby/", [
-            ("/cz/sluzby/seo-pre-ai-vyhledavace/", "AI viditelnost"),
-            ("/cz/sluzby/seo-optimalizace/", "Google viditelnost"),
-            ("/cz/sluzby/lodalne-seo/", "Google Mapy viditelnost"),
+            ("/cz/sluzby/seo-pre-ai-vyhledavace/", "AI viditelnost a GEO"),
+            ("/cz/sluzby/seo-optimalizace/", "SEO optimalizace webu"),
+            ("/cz/sluzby/lodalne-seo/", "Lokální SEO a Google Mapy"),
             ("/cz/sluzby/seo-pre-eshopy/", "SEO pro e-shopy"),
             ("/cz/sluzby/seo-pre-wordpress/", "SEO pro WordPress"),
-            ("/cz/sluzby/seo-audit/", "SEO audit a analýza"),
-            ("/cz/sluzby/linkbuilding/", "Linkbuilding"),
+            ("/cz/sluzby/seo-audit/", "SEO audit a analýza KWs"),
+            ("/cz/sluzby/linkbuilding/", "Linkbuilding a PR"),
+            ("/cz/sluzby/seo-copywriting/", "SEO copywriting a články"),
+            ("/cz/sluzby/ppc-reklama/", "PPC a Google Ads"),
+            ("/cz/sluzby/email-marketing/", "E-mail marketing"),
+            ("/cz/sluzby/tvorba-webu/", "Tvorba webů"),
+            ("/cz/sluzby/tvorba-eshopu/", "Tvorba e-shopů"),
+            ("/cz/sluzby/analytika-a-automatizace/", "GA4, CRO a AI automatizace"),
         ])
         rest = [("Ceník", "/cz/cenik/"), ("Jak pracuji", "/cz/jak-pracujeme/"),
                 ("Výsledky", "/cz/vysledky/"), ("Blog", "/cz/blog/"),
                 ("Kontakt", "/cz/kontakt/")]
     else:
         svc = ("Services", "/en/services/", [
-            ("/en/services/#ai", "AI visibility"),
-            ("/en/services/#seo", "Google visibility"),
-            ("/en/services/#local", "Google Maps visibility"),
+            ("/en/services/#ai", "AI visibility and GEO"),
+            ("/en/services/#seo", "Google SEO"),
+            ("/en/services/#local", "Local SEO and Maps"),
             ("/en/services/#eshop", "E-commerce SEO"),
             ("/en/services/#wordpress", "WordPress SEO"),
-            ("/en/services/#audit", "SEO audit and analysis"),
+            ("/en/services/#audit", "SEO audit and KWs"),
             ("/en/services/#links", "Link building"),
+            ("/en/services/#copywriting", "SEO copywriting"),
+            ("/en/services/#ppc", "Google Ads and PPC"),
+            ("/en/services/#email", "Email marketing"),
+            ("/en/services/#web", "Web development"),
+            ("/en/services/#eshop-build", "E-shop development"),
+            ("/en/services/#analytics", "GA4, CRO and AI"),
         ])
         rest = [("Pricing", "/en/pricing/"), ("How I work", "/en/about/"),
                 ("Results", "/en/portfolio/"), ("Blog", "/en/blog/"),
@@ -413,15 +447,20 @@ def base(*, market: str, path: str, title: str, desc: str, canonical: str,
 def footer(market: str, prefix: str) -> str:
     if market == "sk":
         cols = [
-            ("Služby", [("/sk/sluzby/seo-optimalizacia/", "SEO optimalizácia"),
+            ("SEO a AI služby", [("/sk/sluzby/seo-optimalizacia/", "SEO optimalizácia"),
                         ("/sk/sluzby/lodalne-seo/", "Lokálne SEO a Google profil"),
                         ("/sk/sluzby/seo-pre-ai-vyhladavace/", "SEO pre AI vyhľadávače"),
                         ("/sk/sluzby/seo-pre-eshopy/", "SEO pre e-shopy"),
                         ("/sk/sluzby/seo-pre-wordpress/", "SEO pre WordPress"),
                         ("/sk/sluzby/seo-audit/", "SEO audit a analýza"),
                         ("/sk/sluzby/linkbuilding/", "Linkbuilding")]),
-            ("Partneri", [("https://flamia.studio", "Flamia Studio: web dizajn"),
-                          ("https://peterkocur.sk", "Peter Kocur: PPC reklama")]),
+            ("PPC, weby a automatizácia", [
+                        ("/sk/sluzby/ppc-reklama/", "PPC a Google Ads"),
+                        ("/sk/sluzby/email-marketing/", "E-mail marketing"),
+                        ("/sk/sluzby/tvorba-webov/", "Tvorba webov"),
+                        ("/sk/sluzby/tvorba-eshopov/", "Tvorba e-shopov"),
+                        ("/sk/sluzby/seo-copywriting/", "SEO copywriting"),
+                        ("/sk/sluzby/analytika-a-automatizacia/", "GA4, CRO a AI feedy")]),
             ("Agentúra", [("/sk/jak-pracujeme/", "Ako pracujem"),
                           ("/sk/cennik/", "Cenník"),
                           ("/sk/vysledky/", "Výsledky"),
@@ -430,20 +469,26 @@ def footer(market: str, prefix: str) -> str:
                           ("/sk/faq/", "FAQ")]),
             ("Kontakt", [(f"mailto:{EMAIL}", EMAIL),
                          ("/sk/kontakt/", "Kontaktný formulár a telefón"),
+                         ("/feeds/products.jsonl", "Product Feed (JSONL)"),
                          ("/sk/privacy/", "Ochrana súkromia"),
                          ("/sk/terms/", "Obchodné podmienky")]),
         ]
     elif market == "cz":
         cols = [
-            ("Služby", [("/cz/sluzby/seo-optimalizace/", "SEO optimalizace"),
+            ("SEO a AI služby", [("/cz/sluzby/seo-optimalizace/", "SEO optimalizace"),
                         ("/cz/sluzby/lodalne-seo/", "Lokální SEO a firemní profil"),
                         ("/cz/sluzby/seo-pre-ai-vyhledavace/", "SEO pro AI vyhledávače"),
                         ("/cz/sluzby/seo-pre-eshopy/", "SEO pro e-shopy"),
                         ("/cz/sluzby/seo-pre-wordpress/", "SEO pro WordPress"),
                         ("/cz/sluzby/seo-audit/", "SEO audit a analýza"),
                         ("/cz/sluzby/linkbuilding/", "Linkbuilding")]),
-            ("Partneři", [("https://flamia.studio", "Flamia Studio: web dizajn"),
-                          ("https://peterkocur.sk", "Peter Kocur: PPC reklama")]),
+            ("PPC, weby a automatizace", [
+                        ("/cz/sluzby/ppc-reklama/", "PPC a Google Ads"),
+                        ("/cz/sluzby/email-marketing/", "E-mail marketing"),
+                        ("/cz/sluzby/tvorba-webu/", "Tvorba webů"),
+                        ("/cz/sluzby/tvorba-eshopu/", "Tvorba e-shopů"),
+                        ("/cz/sluzby/seo-copywriting/", "SEO copywriting"),
+                        ("/cz/sluzby/analytika-a-automatizace/", "GA4, CRO a AI feedy")]),
             ("Agentura", [("/cz/jak-pracujeme/", "Jak pracuji"),
                           ("/cz/cenik/", "Ceník"),
                           ("/cz/vysledky/", "Výsledky"),
@@ -451,20 +496,26 @@ def footer(market: str, prefix: str) -> str:
                           ("/cz/faq/", "FAQ")]),
             ("Kontakt", [(f"mailto:{EMAIL}", EMAIL),
                          ("/cz/kontakt/", "Kontaktní formulář a telefon"),
+                         ("/feeds/products.jsonl", "Product Feed (JSONL)"),
                          ("/cz/privacy/", "Zásady ochrany osobních údajů"),
                          ("/cz/terms/", "Obchodní podmínky")]),
         ]
     else:
         cols = [
-            ("Services", [("/en/services/#seo", "SEO optimization"),
+            ("SEO & AI Services", [("/en/services/#seo", "SEO optimization"),
                           ("/en/services/#local", "Local SEO and Business Profile"),
                           ("/en/services/#ai", "SEO for AI search engines"),
                           ("/en/services/#eshop", "E-commerce SEO"),
                           ("/en/services/#wordpress", "WordPress SEO"),
                           ("/en/services/#audit", "SEO audit and analysis"),
                           ("/en/services/#links", "Link building")]),
-            ("Partners", [("https://flamia.studio", "Flamia Studio: web design"),
-                          ("https://peterkocur.sk", "Peter Kocur: PPC advertising")]),
+            ("PPC, Web & Automation", [
+                          ("/en/services/#ppc", "Google Ads and PPC"),
+                          ("/en/services/#email", "Email marketing"),
+                          ("/en/services/#web", "Web development"),
+                          ("/en/services/#eshop-build", "E-shop development"),
+                          ("/en/services/#copywriting", "SEO copywriting"),
+                          ("/en/services/#analytics", "GA4, CRO and AI feeds")]),
             ("Agency", [("/en/about/", "How I work"),
                         ("/en/pricing/", "Pricing"),
                         ("/en/portfolio/", "Results"),
@@ -472,6 +523,7 @@ def footer(market: str, prefix: str) -> str:
                         ("/en/faq/", "FAQ")]),
             ("Contact", [(f"mailto:{EMAIL}", EMAIL),
                          ("/en/contact/", "Contact form and phone"),
+                         ("/feeds/products-us.jsonl", "Product Feed (JSONL)"),
                          ("/en/privacy/", "Privacy"),
                          ("/en/terms/", "Terms")]),
         ]
@@ -983,7 +1035,8 @@ def results_slider(market: str) -> str:
 
     s0 = slider_case_study_apparel(market)
     s0b = slider_case_study_kids(market)
-    slides = "".join([s0, s0b, s1, s2, s3, s4, s5])
+    s0c = slider_case_study_servisprofi(market)
+    slides = "".join([s0, s0b, s0c, s1, s2, s3, s5])
     dots = '<span class="rs-dot active" data-i="0"></span>' + \
            "".join(f'<span class="rs-dot" data-i="{i}"></span>' for i in range(1, 7))
     return f"""

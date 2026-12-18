@@ -85,19 +85,33 @@ PILLARS = [
 ]
 SUPPORT_SERVICES = [
     ("/sk/sluzby/seo-pre-eshopy/", "SEO pre e-shopy",
-     "Viac predaja z kategórií a produktov (Shoptet, Marketplace, Google Shopping).", "shop", "#1DACD6"),
+     "Viac predaja z kategórií a produktov (Shoptet, WooCommerce, Google Shopping).", "shop", "#1DACD6"),
     ("/sk/sluzby/seo-pre-wordpress/", "SEO pre WordPress",
-     "Rýchlosť, pluginy, schéma a štruktúra. WordPress web, ktorý Google zaradí vyššie.", "code", "#6A3FC4"),
-    ("/sk/sluzby/seo-audit/", "SEO audit a analýza",
-     "Presný obraz toho, čo váš web brzdí, s plánom podľa priorít.", "audit", "#6A3FC4"),
-    ("/sk/sluzby/linkbuilding/", "Linkbuilding",
-     "Spätné odkazy a autorita, bez ktorých sa nedostanete hore.", "link", "#F75940"),
+     "Rýchlosť, Rank Math/Yoast, schéma a štruktúra. WordPress web, ktorý Google zaradí vyššie.", "code", "#6A3FC4"),
+    ("/sk/sluzby/seo-audit/", "SEO audit a analýza KWs",
+     "40-bodový audit, analýza kľúčových slov (AKW) a plán podľa priorít.", "audit", "#6A3FC4"),
+    ("/sk/sluzby/linkbuilding/", "Linkbuilding a PR",
+     "Bezpečné spätné odkazy, PR články a audit link profilu bez spamu.", "link", "#F75940"),
+]
+EXTENDED_SERVICES = [
+    ("/sk/sluzby/ppc-reklama/", "PPC a Google Ads",
+     "Nastavenie a správa Google Ads, Google Shopping a Performance Max s dôrazom na zisk a PNO.", "target", "#1DACD6"),
+    ("/sk/sluzby/email-marketing/", "E-mail marketing",
+     "Ecomail, SmartEmailing a Klaviyo: opustený košík, automatizácie, newslettre a SPF/DKIM/DMARC.", "mail", "#9B6FD9"),
+    ("/sk/sluzby/tvorba-webov/", "Tvorba webov",
+     "Rýchle firemné weby, WordPress na kľúč, konverzné landing pages a redizajn bez straty SEO.", "web", "#6A3FC4"),
+    ("/sk/sluzby/tvorba-eshopov/", "Tvorba e-shopov",
+     "Spustenie Shoptet a WooCommerce e-shopu, migrácie s 301 mapou a správa produktových feedov.", "shop", "#F75940"),
+    ("/sk/sluzby/seo-copywriting/", "SEO copywriting",
+     "Odborné SEO články, texty kategórií a 10-sekčné produktové popisy pre Google aj AI Mode.", "audit", "#6A3FC4"),
+    ("/sk/sluzby/analytika-a-automatizacia/", "GA4, CRO a AI feedy",
+     "Meranie konverzií GA4/GTM, CRO audit, ChatGPT Product Feed a firemná AI automatizácia.", "bolt", "#1DACD6"),
 ]
 PARTNERS = [
-    ("https://flamia.studio", "flamia.png", "Web dizajn: Flamia Studio",
-     "Web na mieru, ktorý sa nájde a predáva. Dizajn a vývoj rieši náš partner Flamia Studio."),
-    ("https://peterkocur.sk", "peterkocur.png", "PPC reklama: Peter Kocur",
-     "Google Ads pre výsledky hneď, kým SEO naberá tempo. Vedie ho môj partner Peter Kocur."),
+    ("https://flamia.studio", "flamia.png", "Web dizajn partner: Flamia Studio",
+     "Rozsiahlejšie dizajnové riešenia a grafiku riešime v tandeme s partnerom Flamia Studio."),
+    ("https://peterkocur.sk", "peterkocur.png", "PPC partner: Peter Kocur",
+     "Pri veľkých výkonnostných rozpočtoch spolupracujem s overeným PPC partnerom Petrom Kocurom."),
 ]
 
 
@@ -113,18 +127,22 @@ def _svc_card(href, title, text, icon, color, tag, delay, external=False):
 
 
 def services_grid(cols: int = 3) -> str:
-    """Piliere + podporné služby + partneri v jednej sekcii."""
+    """Piliere + podporné SEO služby + PPC, e-mail, weby, e-shopy a partneri."""
     pillars = "".join(_svc_card(*s, "tag-violet-light" if s[3] == "ai" else "tag-violet" if s[3] == "search" else "tag-orange", (i + 1) * 100)
                       for i, s in enumerate(PILLARS))
     support = "".join(_svc_card(*s, ["tag-cerulean", "tag-violet", "tag-orange", "tag-violet-light"][i], (i + 1) * 100)
                       for i, s in enumerate(SUPPORT_SERVICES))
+    extended = "".join(_svc_card(*s, ["tag-cerulean", "tag-violet-light", "tag-violet", "tag-orange", "tag-violet", "tag-cerulean"][i], ((i % 3) + 1) * 100)
+                       for i, s in enumerate(EXTENDED_SERVICES))
     partners = "".join(partner_logo_card(href, logo, title, text, (i + 1) * 100)
                        for i, (href, logo, title, text) in enumerate(PARTNERS))
     return (f'<div class="grid-3">{pillars}</div>'
-            f'<h3 class="svc-subhead" style="margin:42px 0 22px;">K tomu aj podporné služby</h3>'
+            f'<h3 class="svc-subhead" style="margin:42px 0 22px;">Špecializované SEO služby</h3>'
             f'<div class="grid-4">{support}</div>'
-            f'<h3 class="svc-subhead" style="margin:42px 0 22px;">Doplnkové služby od partnerov</h3>'
-            f'<p style="max-width:720px; margin:0 0 20px; color:var(--text-muted);">Tvorbu webu a PPC reklamu neriešim sám. Ponúkam ju v tandeme s overenými partnermi, s ktorými pracujem na jednom projekte.</p>'
+            f'<h3 class="svc-subhead" style="margin:42px 0 22px;">PPC reklama, e-mail marketing, tvorba webov, e-shopov a AI</h3>'
+            f'<div class="grid-3">{extended}</div>'
+            f'<h3 class="svc-subhead" style="margin:42px 0 22px;">Rozšírená partnerská kapacita</h3>'
+            f'<p style="max-width:720px; margin:0 0 20px; color:var(--text-muted);">Okrem balíkov Nokto Studio spolupracujem pri náročných dizajnoch a veľkých rozpočtoch aj s overenými partnermi na jednom projekte.</p>'
             f'<div class="partner-band">{partners}</div>')
 
 
@@ -1527,19 +1545,24 @@ CENNIK_FAQ = [
 
 
 def cennik() -> tuple[str, str]:
+    from pages_sk_extra import render_full_pricing_catalog_sk
+    full_catalog_html = render_full_pricing_catalog_sk()
     body = f"""
-{page_hero("Cenník", "Cenník: mesačné retainery od 180 EUR",
-           "Transparentné mesačné retainery bez viazanosti, ktoré môžete kedykoľvek flexibilne zmeniť alebo ukončiť.",
+{page_hero("Cenník", "Cenník: mesačné retainery od 180 EUR a jednorazové služby",
+           "Transparentné mesačné retainery bez viazanosti aj pevné ceny pre PPC, e-mail marketing, tvorbu webov, e-shopov a ChatGPT Product Feed.",
            [("Domov", "/"), ("Cenník", None)])}
 
 <section class="section">
   <div class="container">
     <div class="rate-band">
       <div>
-        <div class="rate-big">od 180 EUR <small>mesačne na web</small></div>
-        <p style="margin-top:8px; max-width:560px;">Mesačné retainery 180 EUR, 220 EUR a 290 EUR. Každý balík zahŕňa SEO viditeľnosť, GEO viditeľnosť v ChatGPT a merania citácií a klikov v Google AI a v ChatGPT.</p>
+        <div class="rate-big">od 180 EUR <small>mesačne na web · jednorazové služby od 60 EUR</small></div>
+        <p style="margin-top:8px; max-width:560px;">Mesačné SEO/GEO retainery 180 EUR, 220 EUR a 290 EUR plus transparentný katalóg podslužieb pre Google Ads, e-mailing, weby, e-shopy, audity a AI feedy.</p>
       </div>
-      <a href="/sk/kontakt/" class="btn btn-primary btn-lg">Nezáväzná ponuka</a>
+      <div class="hero-ctas">
+        <a href="/sk/kontakt/" class="btn btn-primary btn-lg">Nezáväzná ponuka</a>
+        <a href="#kompletny-cennik" class="btn btn-outline btn-lg">Celý katalóg služieb</a>
+      </div>
     </div>
   </div>
 </section>
@@ -1548,12 +1571,14 @@ def cennik() -> tuple[str, str]:
   <div class="container">
     <div class="section-head">
       <span class="section-label">Balíčky</span>
-      <h2>Odporúčané mesačné retainery</h2>
+      <h2>Odporúčané mesačné SEO &amp; GEO retainery</h2>
       <p class="section-subheading">Retainer je odporúčaný rozsah hodín na mesiac. Môžete ho kedykoľvek zmeniť, pozastaviť alebo skončiť, bez sankcií.</p>
     </div>
     {price_cards(CENNIK_PACKAGES, "sk")}
   </div>
 </section>
+
+{full_catalog_html}
 
 <section class="section">
   <div class="container">
