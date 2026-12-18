@@ -12,12 +12,42 @@ from engine import (base, page_hero, cta_band, faq_block, faq_schema, article_sc
 # ---------------------------------------------------------------- META
 
 _BLOG_META = {
+    "seo-optimalizace-navod": dict(
+        title="SEO optimalizace: kompletní návod 2026 | Nokto Studio",
+        desc="SEO optimalizace krok za krokem: audit, plán, obsah, technika a měření. Návod pro malé firmy s reálnými čísly z Google Search Console."),
+    "kolik-stoji-seo": dict(
+        title="Kolik stojí SEO v roce 2026? Reálné ceny na trhu | Nokto Studio",
+        desc="Kolik stojí SEO optimalizace: ceny od 180 do 1 500 EUR měsíčně, co za ně dostanete a proč transparentní retainery začínají na 180 EUR. Bezplatný audit."),
+    "seo-test-15-bodu": dict(
+        title="SEO test: 15bodový kontrolní seznam pro váš web | Nokto Studio",
+        desc="SEO test webu za 30 minut: 15 kontrolních bodů z techniky, obsahu, Firemního profilu Google a AI viditelnosti. Zjistěte, co brzdí vaše pozice."),
+    "linkbuilding-co-to-je": dict(
+        title="Linkbuilding: co to je, kolik stojí a jak ho dělat bezpečně | Nokto Studio",
+        desc="Linkbuilding jednoduše: co jsou zpětné odkazy, reálné ceny 50 až 300 EUR, bezpečné metody a co Google sankcionuje. Návod s příklady."),
+    "firemni-profil-google-navod": dict(
+        title="Firemní profil Google: návod od založení po hodnocení | Nokto Studio",
+        desc="Kompletní návod na Firemní profil Google: založení, ověření, kategorie, fotky, hodnocení přes SMS a QR kód. Případová studie z praxe."),
+    "seo-wordpress": dict(
+        title="SEO pro WordPress: 12 nastavení, která je třeba udělat | Nokto Studio",
+        desc="SEO pro WordPress: permalinky, rychlost, schéma, sitemap a pluginy. 12 konkrétních nastavení, která posunou vaše pozice."),
     "seo-pro-eshop": dict(
         title="SEO pro e-shop: 9 nastavení, která přinášejí objednávky | Nokto Studio",
         desc="SEO pro e-shop od kategorií po Merchant Center: 9 nastavení, která přinášejí objednávky z Google. Reálné zkušenosti, ceny a časté chyby."),
     "seo-audit-co-to-je": dict(
         title="SEO audit: co to je, kolik stojí a jak probíhá | Nokto Studio",
         desc="SEO audit jednoduše: co obsahuje, kolik stojí (od 180 EUR, vstupní zdarma) a jak z auditu udělat plán s prioritami. Příklad z praxe."),
+    "ai-vyhledavani-overviews": dict(
+        title="AI vyhledávání a Google AI Overviews: Průvodce GEO 2026 | Nokto Studio",
+        desc="Jak se dostat do odpovědí ChatGPT, Perplexity a Google AI Overviews: pravidlo 40 až 60 slov, entitní SEO, JSON-LD schéma, robots.txt a llms.txt."),
+    "shoptet-seo-navod": dict(
+        title="Shoptet SEO: 11 nastavení pro růst tržeb z Google | Nokto Studio",
+        desc="Kompletní průvodce SEO pro Shoptet: architektura kategorií, parametrické filtry, unikátní popisy, meta tagy, interní odkazy a Google Merchant feed."),
+    "lokalni-seo-pruvodce": dict(
+        title="Lokální SEO pro firmy: Získejte zákazníky z Google Map | Nokto Studio",
+        desc="Lokální SEO krok za krokom: Google Business Profile, Local 3-Pack, recenze přes SMS, konzistence NAP a schéma LocalBusiness pro malé firmy."),
+    "zpetne-odkazy-zdarma": dict(
+        title="Zpětné odkazy zdarma: 8 metod bezpečného linkbuildingu | Nokto Studio",
+        desc="Jak získat kvalitní zpětné odkazy bez rozpočtu: odkazy od dodavatelů, referenční případové studie, neprolinkované zmínky a linkable assets."),
 }
 
 
@@ -222,12 +252,42 @@ def blog_post_audit() -> tuple[str, str]:
 # ---------------------------------------------------------------- LISTING
 
 _BLOG_CARDS = [
+    dict(slug="ai-vyhledavani-overviews", cat="GEO & AI", tag="tag-orange", date="11. 11. 2026",
+         title="AI vyhledávání a Google AI Overviews: kompletní návod 2026",
+         excerpt="Jak funguje AI vyhledávání, proč klasické SEO nestačí a jak dostat značku do odpovědí ChatGPT, Perplexity a Google AI Overviews."),
+    dict(slug="shoptet-seo-navod", cat="E-shop", tag="tag-cerulean", date="11. 11. 2026",
+         title="Shoptet SEO návod: 11 nastavení pro růst tržeb z Google",
+         excerpt="Konkrétní průvodce optimalizací Shoptet e-shopu: parametrické filtry, popisy kategorií, produktové karty, interní odkazy a XML feedy."),
+    dict(slug="lokalni-seo-pruvodce", cat="Lokální SEO", tag="tag-violet", date="11. 11. 2026",
+         title="Lokální SEO: jak se dostat na 1. místo na Google Mapách",
+         excerpt="Kompletní průvodce lokálnim SEO pro služby a provozovny: Firemní profil Google, lokální stránky měst, recenze a NAP konzistence."),
+    dict(slug="zpetne-odkazy-zdarma", cat="Linkbuilding", tag="tag-violet-light", date="11. 11. 2026",
+         title="Zpětné odkazy zdarma: 8 ověřených metod pro rok 2026",
+         excerpt="Jak získat kvalitní zpětné odkazy zdarma bez rizika penalizace: dodavatelé, neprolinkované zmínky, partnerství a užitečné nástroje."),
     dict(slug="seo-pro-eshop", cat="E-shop", tag="tag-cerulean", date="1. 10. 2026",
          title="SEO pro e-shop: 9 nastavení, která přinášejí objednávky",
          excerpt="Kategorie, produkty, filtry, schéma, Merchant Center, prolinkování, rychlost a měření objednávek. Co skutečně rozhoduje o objednávkách z Google."),
     dict(slug="seo-audit-co-to-je", cat="SEO audit", tag="tag-violet", date="1. 10. 2026",
          title="SEO audit: co to je, kolik stojí a jak probíhá",
-         excerpt="Vstupný, technický a komplexní audit: rozdíly, ceny (od 180 EUR, vstupní zdarma), 5 kroků a jak číst priority P1 až P3."),
+         excerpt="Vstupní, technický a komplexní audit: rozdíly, ceny (od 180 EUR, vstupní zdarma), 5 kroků a jak číst priority P1 až P3."),
+    dict(slug="seo-optimalizace-navod", cat="Návod", tag="tag-violet", date="16. 9. 2026",
+         title="SEO optimalizace: kompletní návod 2026",
+         excerpt="SEO optimalizace krok za krokem: audit, plán s čísly, týdenní práce a měsíční měření. Postup pro malé firmy s reálnými čísly z praxe."),
+    dict(slug="kolik-stoji-seo", cat="Ceník", tag="tag-cerulean", date="16. 9. 2026",
+         title="Kolik stojí SEO v roce 2026?",
+         excerpt="Ceny od 300 do 1 500 EUR měsíčně u paušálů vs. transparentní balíčky od 180 EUR měsíčně včetně GEO v ChatGPT a AI měření."),
+    dict(slug="seo-test-15-bodu", cat="SEO test", tag="tag-violet-light", date="16. 9. 2026",
+         title="SEO test: 15bodový kontrolní seznam pro váš web",
+         excerpt="Projděte si web sami za 30 minut: 15 bodů v technice, obsahu, Firemním profilu Google a AI viditelnosti."),
+    dict(slug="linkbuilding-co-to-je", cat="Linkbuilding", tag="tag-orange", date="16. 9. 2026",
+         title="Linkbuilding: co to je, kolik stojí a jak ho dělat bezpečně",
+         excerpt="Co jsou zpětné odkazy, reálná cena 50 až 300 EUR, bezpečné metody a co Google sankcionuje. Návod s příklady z praxe."),
+    dict(slug="firemni-profil-google-navod", cat="Lokální SEO", tag="tag-violet", date="16. 9. 2026",
+         title="Firemní profil Google: návod od založení po hodnocení",
+         excerpt="Založení, ověření, kategorie, fotky a hodnocení přes SMS a QR kód. Návod krok za krokem s případovou studií."),
+    dict(slug="seo-wordpress", cat="WordPress", tag="tag-cerulean", date="16. 9. 2026",
+         title="SEO pro WordPress: 12 nastavení, která je třeba udělat",
+         excerpt="Permalinky, sitemap, rychlost, meta titulky a schéma. 12 konkrétních nastavení, která posunou pozice WordPress webu."),
 ]
 
 
@@ -242,7 +302,7 @@ def _blog_card(c: dict, featured: bool = False) -> str:
 </a>"""
 
 
-def latest_cards(n: int = 2) -> str:
+def latest_cards(n: int = 3) -> str:
     """Latest CZ blog cards, used by the CZ homepage teaser."""
     return "".join(_blog_card(c) for c in _BLOG_CARDS[:n])
 
@@ -252,7 +312,7 @@ def cz_blog() -> tuple[str, str]:
     cards = "".join(_blog_card(c) for c in _BLOG_CARDS[1:])
     body = f"""
 {page_hero("Blog", "Praktické články o SEO a AI",
-           "Návody, ceny a kontrolní seznamy z praxe. Každý článek vychází z dotazů, které zákazníci reálně hledají. Nové články vycházejí každý týden.", [("Domů", "/cz/"), ("Blog", None)])}
+           "Návody, ceny a kontrolní seznamy z praxe. Každý článek vychází z dotazů, které zákazníci reálně hledají.", [("Domů", "/cz/"), ("Blog", None)])}
 <section class="section">
   <div class="container">
     <div class="blog-grid">{_blog_card(featured, featured=True)}{cards}</div>
@@ -265,6 +325,6 @@ def cz_blog() -> tuple[str, str]:
 </section>
 """
     html = base(market="cz", path="blog/", title="Blog o SEO, Mapách Google a AI vyhledávačích | Nokto Studio",
-                desc="Praktické články: SEO pro e-shop, SEO audit s cenami a postupem. Nové návody každý týden. Nokto Studio.",
+                desc="Praktické články: SEO návod krok za krokem, kolik stojí SEO v 2026, SEO test webu, linkbuilding, Firemní profil Google, Shoptet a WordPress.",
                 canonical=BASE + "/cz/blog/", body=body, prefix="../..", extra_head=ORG_SCHEMA_CZ)
     return ("cz/blog/index.html", html)

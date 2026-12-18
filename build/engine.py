@@ -45,7 +45,12 @@ SK_PATHS = {
     "sluzby/seo-copywriting/", "sluzby/analytika-a-automatizacia/",
     "cennik/", "jak-pracujeme/", "vysledky/",
     "faq/", "o-nas/", "kontakt/", "blog/", "privacy/", "terms/",
+    "blog/seo-optimalizacia-navod/", "blog/kolko-stoji-seo/",
+    "blog/seo-test-15-bodov/", "blog/linkbuilding-co-to-je/",
+    "blog/google-firmy-profil-navod/", "blog/seo-wordpress/",
     "blog/seo-pre-eshop/", "blog/seo-audit-co-to-je/",
+    "blog/ai-vyhladavanie-overviews/", "blog/shoptet-seo-navod/",
+    "blog/lokalne-seo-sprievodca/", "blog/spatne-odkazy-zadarmo/",
 }
 CZ_PATHS = {
     "", "sluzby/", "sluzby/seo-optimalizace/", "sluzby/lodalne-seo/",
@@ -54,9 +59,14 @@ CZ_PATHS = {
     "sluzby/ppc-reklama/", "sluzby/email-marketing/",
     "sluzby/tvorba-webu/", "sluzby/tvorba-eshopu/",
     "sluzby/seo-copywriting/", "sluzby/analytika-a-automatizace/",
-    "cenik/", "jak-pracujeme/", "vysledky/", "faq/", "kontakt/", "blog/",
+    "cenik/", "jak-pracujeme/", "vysledky/", "faq/", "o-nas/", "kontakt/", "blog/",
     "privacy/", "terms/",
+    "blog/seo-optimalizace-navod/", "blog/kolik-stoji-seo/",
+    "blog/seo-test-15-bodu/", "blog/linkbuilding-co-to-je/",
+    "blog/firemni-profil-google-navod/", "blog/seo-wordpress/",
     "blog/seo-pro-eshop/", "blog/seo-audit-co-to-je/",
+    "blog/ai-vyhledavani-overviews/", "blog/shoptet-seo-navod/",
+    "blog/lokalni-seo-pruvodce/", "blog/zpetne-odkazy-zdarma/",
 }
 EN_PATHS = {
     "", "services/", "pricing/", "about/", "contact/", "faq/", "blog/", "portfolio/",
@@ -93,14 +103,31 @@ HREFLANG_PAIR = {
     "jak-pracujeme/": "jak-pracujeme/",
     "vysledky/": "vysledky/",
     "faq/": "faq/",
-    "o-nas/": None,
+    "o-nas/": "o-nas/",
     "kontakt/": "kontakt/",
     "blog/": "blog/",
     "privacy/": "privacy/",
     "terms/": "terms/",
+    "blog/seo-optimalizacia-navod/": "blog/seo-optimalizace-navod/",
+    "blog/seo-optimalizace-navod/": "blog/seo-optimalizacia-navod/",
+    "blog/kolko-stoji-seo/": "blog/kolik-stoji-seo/",
+    "blog/kolik-stoji-seo/": "blog/kolko-stoji-seo/",
+    "blog/seo-test-15-bodov/": "blog/seo-test-15-bodu/",
+    "blog/seo-test-15-bodu/": "blog/seo-test-15-bodov/",
+    "blog/linkbuilding-co-to-je/": "blog/linkbuilding-co-to-je/",
+    "blog/google-firmy-profil-navod/": "blog/firemni-profil-google-navod/",
+    "blog/firemni-profil-google-navod/": "blog/google-firmy-profil-navod/",
+    "blog/seo-wordpress/": "blog/seo-wordpress/",
     "blog/seo-pre-eshop/": "blog/seo-pro-eshop/",
     "blog/seo-pro-eshop/": "blog/seo-pre-eshop/",
     "blog/seo-audit-co-to-je/": "blog/seo-audit-co-to-je/",
+    "blog/ai-vyhladavanie-overviews/": "blog/ai-vyhledavani-overviews/",
+    "blog/ai-vyhledavani-overviews/": "blog/ai-vyhladavanie-overviews/",
+    "blog/shoptet-seo-navod/": "blog/shoptet-seo-navod/",
+    "blog/lokalne-seo-sprievodca/": "blog/lokalni-seo-pruvodce/",
+    "blog/lokalni-seo-pruvodce/": "blog/lokalne-seo-sprievodca/",
+    "blog/spatne-odkazy-zadarmo/": "blog/zpetne-odkazy-zdarma/",
+    "blog/zpetne-odkazy-zdarma/": "blog/spatne-odkazy-zadarmo/",
 }
 
 
@@ -492,11 +519,12 @@ def footer(market: str, prefix: str) -> str:
             ("Agentura", [("/cz/jak-pracujeme/", "Jak pracuji"),
                           ("/cz/cenik/", "Ceník"),
                           ("/cz/vysledky/", "Výsledky"),
+                          ("/cz/o-nas/", "O nás"),
                           ("/cz/blog/", "Blog"),
                           ("/cz/faq/", "FAQ")]),
             ("Kontakt", [(f"mailto:{EMAIL}", EMAIL),
                          ("/cz/kontakt/", "Kontaktní formulář a telefon"),
-                         ("/feeds/products.jsonl", "Product Feed (JSONL)"),
+                         ("/feeds/products-cz.jsonl", "Product Feed CZ (JSONL)"),
                          ("/cz/privacy/", "Zásady ochrany osobních údajů"),
                          ("/cz/terms/", "Obchodní podmínky")]),
         ]
@@ -675,7 +703,7 @@ def article_schema(*, url: str, title: str, desc: str, date_iso: str,
     """BlogPosting JSON-LD for a blog post. References the Organization by @id,
     so the publisher block is defined once in ORG_SCHEMA."""
     lang_name = {"sk": "Šimon Štermenský", "cz": "Šimon Štermenský", "en": "Simon Stremensky"}[lang]
-    about_url = {"sk": "/sk/o-nas/", "cz": "/cz/", "en": "/en/about/"}[lang]
+    about_url = {"sk": "/sk/o-nas/", "cz": "/cz/o-nas/", "en": "/en/about/"}[lang]
     return (
         '<script type="application/ld+json">\n'
         f'{{"@context":"https://schema.org","@type":"BlogPosting","@id":"{url}#article",'

@@ -5,7 +5,7 @@ Pokryva PPC / Google Ads, E-mail marketing, Tvorbu webu, Tvorbu e-shopu,
 SEO copywriting, Analytiku GA4 / CRO / AI automatizaci a ChatGPT Product Feed.
 """
 from engine import (base, page_hero, cta_band, faq_block, faq_schema,
-                    schema_service, related_block, ORG_SCHEMA_CZ, BASE)
+                    schema_service, related_block, ORG_SCHEMA_CZ, BASE, gicon)
 
 
 def _cz_subsvc_table(label: str, heading: str, sub: str, rows: list[tuple[str, str, str, str]]) -> str:
@@ -193,7 +193,7 @@ def render_full_pricing_catalog_cz() -> str:
       <p class="section-subheading">Od měsíčních SEO retainerů až po Google Ads PPC, e-mail marketing, tvorbu webů, e-shopů a ChatGPT Product Feed. Ceny jsou konečné a bez skrytých poplatků.</p>
     </div>
     {''.join(blocks)}
-    <p style="margin-top:22px; font-size:0.9rem; color:var(--text-muted);">Strojově čitelný katalog pro AI asistenty (OpenAI Commerce Product Feed): <a href="/feeds/products.jsonl" style="font-weight:700; color:var(--brand-primary-deep);">products.jsonl</a> · <a href="/feeds/products.csv" style="font-weight:700; color:var(--brand-primary-deep);">products.csv</a></p>
+    <p style="margin-top:22px; font-size:0.9rem; color:var(--text-muted);">Strojově čitelný katalog pro AI asistenty (OpenAI Commerce Product Feed CZ): <a href="/feeds/products-cz.jsonl" style="font-weight:700; color:var(--brand-primary-deep);">products-cz.jsonl</a> · <a href="/feeds/products-cz.csv" style="font-weight:700; color:var(--brand-primary-deep);">products-cz.csv</a></p>
   </div>
 </section>"""
 
@@ -503,3 +503,51 @@ def cz_analytika_automatizace() -> tuple[str, str]:
             ("/cz/sluzby/ppc-reklama/", "PPC a Google Ads"),
         ],
     )
+
+
+def cz_o_nas() -> tuple[str, str]:
+    body = f"""
+{page_hero("O nás", "SEO dělám sám a výsledky mluví za mě.",
+           "Nokto Studio je můj projekt. Jmenuji se Šimon a dělám SEO pro majitele firem a e-shopů, kteří chtějí měřitelný růst, ne marketingové divadlo.",
+           [("Domů", "/cz/"), ("O nás", None)])}
+<section class="section">
+  <div class="container">
+    <div class="grid-2" style="align-items:center;">
+      <div class="prose">
+        <h2>Kdo za Nokto Studio stojí</h2>
+        <p>Roky praxe v SEO, tvorbě webů a automatizaci pro slovenské a české firmy: e-shopy, lokální služby, média i B2B projekty. Postavil jsem automatizační procesy, které SEO práci převádějí přímo na to, co podnikatel potřebuje: nové poptávky a objednávky.</p>
+        <p>Nejsem velká agentura a nepředstírám to. Výhodou je, že s vámi pracuje ten samý člověk, který navrhl strategii. Žádné přeposílání mezi odděleními a žádné ztrácení kontextu.</p>
+        <h2>Jak pracuji</h2>
+        <p>Kombinuji dva světy: odbornou práci (SEO, GEO v ChatGPT, Google Ads, e-mail marketing, tvorba webů a e-shopů) a automatizaci, která ze stejného úsilí vytáhne více. Proto mohu nabídnout férové retainery od 180 EUR měsíčně a stále se soustředit na výsledek.</p>
+      </div>
+      <div>
+        <img src="/assets/img/simon.png" alt="Šimon Štermenský, zakladatel Nokto Studio" loading="lazy" style="border-radius:var(--radius-lg); border:1px solid var(--border-light);">
+        <p style="text-align:center; margin-top:12px; font-size:0.85rem; color:var(--text-muted);">Šimon Štermenský, zakladatel Nokto Studio</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-label">Hodnoty</span>
+      <h2>Tři pravidla, která platí vždy</h2>
+    </div>
+    <div class="grid-3">
+      <div class="benefit-card"><span class="benefit-icon">{gicon("shield", "#6A3FC4", 26)}</span><h3>Žádné sliby, které se nedodrží</h3><p>První pozici v Google neumí zaručit nikdo. Co zaručím: transparentní proces, reálné termíny a měřitelný postup.</p></div>
+      <div class="benefit-card"><span class="benefit-icon">{gicon("chart", "#F75940", 26)}</span><h3>Měsíční report se mnou</h3><p>30minutový telefonát: co jsem udělal, co to přineslo a co jde dál. Bez přeposílání.</p></div>
+      <div class="benefit-card"><span class="benefit-icon">{gicon("check", "#9B6FD9", 26)}</span><h3>Přehledné vykazování</h3><p>Platíte za reálnou práci. Každý měsíc dostanete report s přehledem prací a měřitelnými výsledky.</p></div>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    {cta_band("Poznejme se za 30 minut", "Bezplatný hovor o vašich cílech. Pokud si nesedneme, řeknu vám to přímo.", "cz")}
+  </div>
+</section>
+"""
+    html = base(market="cz", path="o-nas/", title="O nás: SEO agentura Nokto Studio | Šimon Štermenský",
+                desc="Nokto Studio: SEO agentura pro podnikatele. Kdo za námi stojí, jak pracujeme a proč měsíční retainery od 180 EUR přinášejí měřitelné výsledky.",
+                canonical=BASE + "/cz/o-nas/", body=body, prefix="../..", extra_head=ORG_SCHEMA_CZ)
+    return ("cz/o-nas/index.html", html)

@@ -192,8 +192,8 @@ def cz_home() -> tuple[str, str]:
           'na <span class="hl-orange">Google Mapách</span> i v <span class="hl-cerulean-light">ChatGPT</span>.')
     sub = ("Jmenuji se Šimon Štermenský a SEO dělám pro podnikatele bez placené reklamy: "
            "pracuji na obsahu webu, technické stránce webu a profilu na Google Mapách, "
-           "aby vás zákazníci našli, když hledají vaše produkty a služby. Za transparentních "
-           "Měsíční suma na web od 180 EUR měsíčně, bez závazků, s reportem, kterému rozumíte.")
+           "aby vás zákazníci našli, když hledají vaše produkty a služby. "
+           "Měsíční rozpočet na web od 180 EUR měsíčně, bez závazků, s reportem, kterému rozumíte.")
 
     body = f"""
 <section class="hero">

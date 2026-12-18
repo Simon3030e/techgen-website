@@ -29,6 +29,7 @@ import pages_sk_extra as ske   # noqa: E402
 import pages_cz as cz          # noqa: E402
 import pages_cz2 as cz2        # noqa: E402
 import pages_cz_extra as cze   # noqa: E402
+import pages_cz_blogs as czb   # noqa: E402
 import pages_en as en          # noqa: E402
 import pages_en2 as en2        # noqa: E402
 from product_feed import write_feeds  # noqa: E402
@@ -101,10 +102,21 @@ add(cz.cz_jak_pracujeme())
 add(cz.cz_vysledky())
 add(cz.cz_vysledky_redirect())
 add(cz.cz_faq())
+add(cze.cz_o_nas())
 add(cz.cz_kontakt())
 add(cz2.cz_blog())
+add(czb.cz_blog_post_navod())
+add(czb.cz_blog_post_kolik_stoji())
+add(czb.cz_blog_post_seo_test())
+add(czb.cz_blog_post_linkbuilding())
+add(czb.cz_blog_post_gbp())
+add(czb.cz_blog_post_wordpress())
 add(cz2.blog_post_eshop())
 add(cz2.blog_post_audit())
+add(czb.cz_blog_post_ai_vyhledavani())
+add(czb.cz_blog_post_shoptet_seo())
+add(czb.cz_blog_post_lokalni_seo())
+add(czb.cz_blog_post_zpetne_odkazy())
 add(cz.cz_privacy())
 add(cz.cz_terms())
 
